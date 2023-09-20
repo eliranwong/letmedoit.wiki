@@ -2,6 +2,10 @@
 
 myHand is an advanced AI assistant that brings a wide range of powerful features to enhance your virtual assistance experience. Here are some key features of myHand:
 
+## Open Source
+
+myHand is not just a powerful AI assistant, but it is also an open-source project. This means that you have access to the source code and can modify and customize it according to your own requirements. As an open-source project, myHand encourages collaboration and community participation, allowing users to contribute new features, improvements, and fixes. By being open source, myHand fosters transparency, innovation, and a sense of ownership among its users. Join the community, contribute, and shape the future of myHand.
+
 ## Cross-Platform Compatibility
 
 With myHand, you can enjoy a seamless virtual assistant experience on any platform that supports Python. Whether you're using Windows, macOS, Linux, ChromeOS, Android, or iOS, myHand is your versatile companion that can be easily integrated and run on your device.
