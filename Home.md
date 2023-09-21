@@ -12,6 +12,10 @@ Developed by: [Eliran Wong](https://github.com/eliranwong)
 
 # Wiki Pages
 
+[Installation](https://github.com/eliranwong/myHand.ai/wiki/Installation)
+
+[Quick Guide](https://github.com/eliranwong/myHand.ai/wiki/Quick-Guide)
+
 [ChatGPT API Key](https://github.com/eliranwong/myHand.ai/wiki/ChatGPT-API-Key)
 
 [Features](https://github.com/eliranwong/myHand.ai/wiki/Features)
