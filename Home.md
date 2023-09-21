@@ -1,5 +1,4 @@
-# Welcome
-
+# myHand.ai
 Welcome to the myHand.ai wiki!
 
 "myHand" is AI assistant, powered by ChatGPT, that can both chat and run tasks on local devices.
