@@ -19,3 +19,5 @@ Developed by: [Eliran Wong](https://github.com/eliranwong)
 [Compare with ChatGPT](https://github.com/eliranwong/myHand.ai/wiki/Compare-with-ChatGPT)
 
 [Comparison with Siri and Others](https://github.com/eliranwong/myHand.ai/wiki/Compare-with-Siri-and-Others)
+
+[Save Chart Content Locally](https://github.com/eliranwong/myHand.ai/wiki/Save-Chart-Content-Locally)
