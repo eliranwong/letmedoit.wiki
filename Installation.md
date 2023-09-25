@@ -6,6 +6,10 @@
 
 ## macOS or Linux Users
 
+> python3 -m venv venv
+
+> source venv/bin/activate
+
 > chmod +x setup.sh
 
 > ./setup.sh
@@ -15,10 +19,6 @@
 Double-click the file "setup.bat"
 
 ## Others
-
-> python3 -m venv venv
-
-> source venv/bin/activate
 
 > pip3 install -r requirements.txt
 
