@@ -33,3 +33,5 @@ You may try:
 > tell me what is the current directory
 
 > read g...
+
+Remarks: directory is changed to myHand.ai directory every time when a new chat is started.
