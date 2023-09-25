@@ -10,16 +10,10 @@
 
 > source venv/bin/activate
 
-> chmod +x setup.sh
+> pip3 install -r requirements.txt
 
-> ./setup.sh
+> python3 myHand.py
 
 ## Windows Users
 
 Double-click the file "setup.bat"
-
-## Others
-
-> pip3 install -r requirements.txt
-
-> python3 myHand.py
