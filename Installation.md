@@ -17,3 +17,7 @@
 ## Windows Users
 
 Double-click the file "setup.bat"
+
+## Android Users
+
+Read https://github.com/eliranwong/myHand.ai/wiki/Android-Support
