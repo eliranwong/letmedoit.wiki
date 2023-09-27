@@ -30,7 +30,7 @@ For examples, users can run on Android:
 
 ![chrome1](https://github.com/eliranwong/myHand.ai/assets/25262722/d590341d-910b-4d65-a26f-9ab806ef839e)
 
-![chrome2](https://github.com/eliranwong/myHand.ai/assets/25262722/a797ab3c-c917-4aff-a380-8a71142f5f55)
+![chrome](https://github.com/eliranwong/myHand.ai/assets/25262722/6d43f9b8-dbd9-4019-8c4b-14e66c34af40)
 
 # What is Termux
 
