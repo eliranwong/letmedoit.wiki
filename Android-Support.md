@@ -28,6 +28,10 @@ For examples, users can run on Android:
 
 > share text "Hello World!" on Android
 
+![chrome1](https://github.com/eliranwong/myHand.ai/assets/25262722/d590341d-910b-4d65-a26f-9ab806ef839e)
+
+![chrome2](https://github.com/eliranwong/myHand.ai/assets/25262722/a797ab3c-c917-4aff-a380-8a71142f5f55)
+
 # What is Termux
 
 Termux is an Android terminal emulator and Linux environment app that allows you to run command-line utilities and scripts on your Android device. It provides a full Linux distribution with access to a wide range of tools and packages. With Termux, you can use many command-line programs and even install additional software packages to enhance your Android device's functionality. It is a powerful tool for developers, hackers, and enthusiasts who want to have a Linux-like environment on their Android devices.
