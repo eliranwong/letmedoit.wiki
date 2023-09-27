@@ -27,3 +27,17 @@ For examples, users can run on Android:
 > open Google Chrome and perform a search for "ChatGPT"
 
 > share text "Hello World!" on Android
+
+# What is Termux
+
+Termux is an Android terminal emulator and Linux environment app that allows you to run command-line utilities and scripts on your Android device. It provides a full Linux distribution with access to a wide range of tools and packages. With Termux, you can use many command-line programs and even install additional software packages to enhance your Android device's functionality. It is a powerful tool for developers, hackers, and enthusiasts who want to have a Linux-like environment on their Android devices.
+
+# What is Termux API
+
+Termux:API is an additional plugin for the Termux app on Android. It allows you to access various Android API functions directly from the command line or by writing scripts in languages like Bash, Python, or Ruby. With Termux:API, you can interact with the camera, microphone, sensors, and other hardware components of your Android device. It also provides access to system features like SMS/MMS handling, contacts, call logs, and more.
+
+Termux:API extends the functionality of the Termux app and enables you to create more advanced scripts and automation tasks using the capabilities of your Android device. It is particularly useful for developers and power users who want to integrate Android features into their command-line workflows or create custom applications that interact with the device's hardware and system functions.
+
+# Set up Termux on Android
+
+Our note: https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android
