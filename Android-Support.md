@@ -14,7 +14,7 @@ To enable Termux API Integration:
 
 3. Select "enable"
 
-![termux_api_1](https://github.com/eliranwong/myHand.ai/assets/25262722/f5be5855-11d6-4f8a-8fc4-d58a104d7df4)
+![termux_api_1](https://github.com/eliranwong/myHand.ai/assets/25262722/10fd5f7e-4db5-4444-9019-06734816100a)
 
 ![termux_api_2](https://github.com/eliranwong/myHand.ai/assets/25262722/5c26eaad-3969-4f00-be8a-37716e24c69b)
 
