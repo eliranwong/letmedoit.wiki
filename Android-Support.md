@@ -24,6 +24,8 @@ With Termux API Integration, myHand.ai can work with other Android apps, e.g.
 
 For examples, users can run on Android:
 
+> open VLC player
+
 > open Google Chrome and perform a search for "ChatGPT"
 
 > share text "Hello World!" on Android
