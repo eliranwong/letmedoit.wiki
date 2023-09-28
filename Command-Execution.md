@@ -2,6 +2,22 @@
 
 myHand.ai goes beyond just being a chatbot by offering a unique and powerful capability - the ability to execute commands and perform computing tasks on your behalf. Unlike a mere chatbot, myHand.ai can interact with your computer system and carry out specific commands to accomplish various computing tasks. This feature allows you to leverage the expertise and efficiency of myHand.ai to automate processes, streamline workflows, and perform complex tasks with ease. However, it is essential to remember that with great power comes great responsibility, and users should exercise caution and use this feature at their own risk.
 
+# Examples
+
+Command execution helps:
+
+1. to get the requested information, e.g.
+
+> tell me the current time
+
+2. to execute computing task on user device, e.g.
+
+> go to my Desktop
+
+> list all files with names started with "Screenshot"
+
+> remove them
+
 # Disclaimer
 
 Please be aware that myHand.ai is a virtual assistant that has the ability to execute commands and perform computing tasks on your behalf. While this feature can be powerful and convenient, it is important to understand that any changes made to your computer's system or data are done at your own risk.
