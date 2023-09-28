@@ -25,6 +25,8 @@ Developed by: [Eliran Wong](https://github.com/eliranwong)
 
 [Comparison with Siri and Others](https://github.com/eliranwong/myHand.ai/wiki/Compare-with-Siri-and-Others)
 
+[Command Execution](https://github.com/eliranwong/myHand.ai/wiki/Command-Execution)
+
 [Save Chart Content Locally](https://github.com/eliranwong/myHand.ai/wiki/Save-Chart-Content-Locally)
 
 [Android Support](https://github.com/eliranwong/myHand.ai/wiki/Android-Support)
