@@ -18,6 +18,12 @@ Command execution helps:
 
 > remove them
 
+3. to interact with third-party applications, e.g.
+
+> open "my_music.mp3" with VLC player
+
+> open Safari and search for "ChatGPT"
+
 # Disclaimer
 
 Please be aware that myHand.ai is a virtual assistant that has the ability to execute commands and perform computing tasks on your behalf. While this feature can be powerful and convenient, it is important to understand that any changes made to your computer's system or data are done at your own risk.
@@ -28,7 +34,7 @@ By using the command execution feature of myHand.ai, you acknowledge and accept 
 
 # Two Command Execution Mode
 
-myHand.ai has two modes of command execution, "enhanced" and "auto"
+myHand.ai has two modes of command execution, "enhanced" and "auto". The major difference between the two modes is that the "enhanced" mode always prioritizes command execution over a chat response.
 
 In the "enhanced" mode, command execution is given the highest priority. Whenever a user enters a request, myHand.ai screens for available commands and executes them if possible. This ensures that commands are executed promptly.
 
