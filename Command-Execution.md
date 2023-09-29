@@ -46,6 +46,18 @@ In the "auto" mode, ChatGPT automatically decides whether command execution may 
 
 These two levels of command execution allow myHand.ai to effectively respond to user requests, both through chat-based interactions and by executing relevant commands when appropriate.
 
+## How to Change Command Execution Mode?
+
+To make a change:
+
+1. enter a "blank" entry, by pressing the "Enter" key
+
+2. select "change command execution mode
+
+3. select either "enhanced" or "auto"
+
+4. click "ok"
+
 # Confirmation Prompt Options for Command Execution
 
 myHand.ai offers three different options to manage the risk associated with using the command execution feature. These options determine when a confirmation prompt is prompted before a command is executed. Understanding these options will help users choose the level of control they prefer while using myHand.ai.
