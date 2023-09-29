@@ -16,7 +16,7 @@ Command execution helps:
 
 > list all files with names started with "Screenshot"
 
-> remove them
+> delete them
 
 3. to interact with third-party applications, e.g.
 
