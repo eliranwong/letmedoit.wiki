@@ -10,7 +10,7 @@ Command execution helps:
 
 > tell me the current time
 
-2. to execute computing task on user device, e.g.
+2. to execute computing tasks on local device, e.g.
 
 > go to my Desktop
 
@@ -23,6 +23,10 @@ Command execution helps:
 > open "my_music.mp3" with VLC player
 
 > open Safari and search for "ChatGPT"
+
+4. to interact with os assistant, e.g.
+
+> open Siri
 
 # Disclaimer
 
