@@ -26,6 +26,16 @@ The developer of myHand.ai cannot be held liable for any negative impact or cons
 
 By using the command execution feature of myHand.ai, you acknowledge and accept full responsibility for any potential risks or consequences that may arise from the execution of these commands.
 
+# Two Command Execution Mode
+
+myHand.ai has two modes of command execution, "enhanced" and "auto"
+
+In the "enhanced" mode, command execution is given the highest priority. Whenever a user enters a request, myHand.ai screens for available commands and executes them if possible. This ensures that commands are executed promptly.
+
+In the "auto" mode, ChatGPT automatically decides whether command execution may be helpful. This means that myHand.ai uses its internal intelligence to determine if executing a command can provide assistance or additional information to the user.
+
+These two levels of command execution allow myHand.ai to effectively respond to user requests, both through chat-based interactions and by executing relevant commands when appropriate.
+
 # Confirmation Prompt Options for Command Execution
 
 myHand.ai offers three different options to manage the risk associated with using the command execution feature. These options determine when a confirmation prompt is prompted before a command is executed. Understanding these options will help users choose the level of control they prefer while using myHand.ai.
