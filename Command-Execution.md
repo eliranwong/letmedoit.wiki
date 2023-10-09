@@ -107,3 +107,6 @@ To make a change:
 3. select one of the options
 
 4. click "ok"
+
+<img width="567" alt="user_confirmation" src="https://github.com/eliranwong/myHand.ai/assets/25262722/85cd23da-8e32-4b3b-bda8-3290a8e2df1a">
+
