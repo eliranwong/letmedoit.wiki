@@ -112,3 +112,12 @@ To make a change:
 
 <img width="567" alt="user_confirmation" src="https://github.com/eliranwong/myHand.ai/assets/25262722/85cd23da-8e32-4b3b-bda8-3290a8e2df1a">
 
+# Command Display
+
+You may also choose to display the command before they are executed.
+
+To view the code before execution, enable either 'command display' or 'developer mode'.
+
+<img width="748" alt="options" src="https://github.com/eliranwong/myHand.ai/assets/25262722/8b28c2ca-36fc-4c04-b929-b404dd16cee5">
+
+<img width="603" alt="display_command" src="https://github.com/eliranwong/myHand.ai/assets/25262722/ebb74fba-1e4d-4380-8d14-9fb03b1193de">
