@@ -60,21 +60,41 @@ To make a change:
 
 # Confirmation Prompt Options for Command Execution
 
-myHand.ai offers three different options to manage the risk associated with using the command execution feature. These options determine when a confirmation prompt is prompted before a command is executed. Understanding these options will help users choose the level of control they prefer while using myHand.ai.
+myHand.ai offers a command execution feature that allows users to execute system commands and Python code through the assistant. However, executing commands can carry certain risks, such as file deletions or other significant impacts. To provide users with control over these risks, myHand.ai offers four different options to manage the risk associated with command execution. These options determine when a confirmation prompt is displayed before a command is executed.
 
-## Option 1: "Always" [default]
+## Risk Assessment Levels
 
-When the "always" option is selected, a confirmation prompt will always appear before a command is executed. This provides an extra layer of security and ensures that users have the opportunity to review and confirm each command before it is carried out. This option is recommended for users who want maximum control and prefer to have a confirmation step for every command, regardless of the potential impact.
+Before diving into the options, it's important to understand the risk assessment levels used by myHand.ai. The risk assessment levels are categorized as follows:
 
-## Option 2: "Only at Risk of Negative Impacts"
+- **High Risk**: This level includes commands that have the potential to cause significant impacts, such as file deletions or other irreversible actions.
 
-With the "only at risk of negative impacts" option, the confirmation prompt is activated only when there is a potential risk of negative impacts, such as file deletion or system modification. This option strikes a balance between convenience and risk management by prompting for confirmation only when there is a higher possibility of unintended consequences. It allows users to streamline their workflow while still having control over critical commands.
+- **Medium Risk**: This level includes commands that may have some potential risks or impacts, but they are not as severe as high-risk commands.
 
-## Option 3: "None"
+- **Low Risk**: This level includes commands that have minimal or no potential risks or impacts.
 
-The "none" option removes the confirmation prompt entirely, meaning that commands are executed without any additional confirmation step. This option is suitable for users who are comfortable with the command execution feature and want to expedite their workflow without interruptions. However, it is important to exercise caution and ensure that the commands being executed are safe and intended, as there is no prompt to verify the action.
+## Options for Managing Risk
 
-It is crucial for users to carefully consider their own level of expertise and comfort with the command execution feature when choosing one of these options. Users should assess the potential risks involved and select the option that aligns with their preferences and risk tolerance. Remember that myHand.ai provides these options to empower users with flexibility and control, but it is ultimately the user's responsibility to use this feature judiciously and at their own risk.
+1. **Always**: With this option, a confirmation prompt is displayed for every command execution, regardless of the risk level. Users are required to confirm the execution of the command every time.
+
+2. **Medium Risk or Above**: This option prompts a confirmation prompt only when the risk level of the command is medium or high. If the risk level is low, the command is executed without any prompt.
+
+3. **High Risk Only**: With this option, a confirmation prompt is displayed only when the risk level of the command is high. If the risk level is medium or low, the command is executed without any prompt.
+
+4. **None**: This option disables the confirmation prompt entirely. Users can execute commands without any prompts, regardless of the risk level. It is important to note that choosing this option means users take full responsibility for the potential risks associated with command execution.
+
+## Choosing the Right Option
+
+The choice of the risk management option depends on the user's preference for control and their comfort level with potential risks. Here are some considerations for choosing the right option:
+
+- **High Level of Control**: If users want maximum control over command execution and want to review and confirm every command, they should choose the "Always" option.
+
+- **Balanced Control**: If users want to have control over medium and high-risk commands but are comfortable with low-risk commands executing without prompts, they should choose the "Medium Risk or Above" option.
+
+- **Minimal Control**: If users want to minimize prompts and are only concerned about high-risk commands, they should choose the "High Risk Only" option.
+
+- **Full Trust**: If users fully trust the commands they execute and want a seamless experience without any prompts, they can choose the "None" option. However, it is important to exercise caution and ensure the commands being executed are safe.
+
+It is recommended to carefully consider the risks associated with command execution and choose the option that aligns with the user's preferences and level of comfort.
 
 ## How to Change Confirmation Prompt Option?
 
@@ -82,7 +102,7 @@ To make a change:
 
 1. enter a "blank" entry, by pressing the "Enter" key
 
-2. select "change execution confirmation
+2. select "change user confirmation
 
 3. select one of the options
 
