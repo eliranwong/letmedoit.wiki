@@ -11,6 +11,16 @@ Repository: https://github.com/eliranwong/myHand.ai
 
 Developed by: [Eliran Wong](https://github.com/eliranwong)
 
+# Video Tutorials
+
+> Actions Speak Louder than Words
+
+[![Watch the video](https://img.youtube.com/vi/4iVM6vM325Y/maxresdefault.jpg)](https://youtu.be/4iVM6vM325Y)
+
+> Plugin showcase: Study the Bible Easily
+
+[![Watch the video](https://img.youtube.com/vi/CfhmceKvKi8/maxresdefault.jpg)](https://youtu.be/CfhmceKvKi8)
+
 # Wiki Pages
 
 [Installation](https://github.com/eliranwong/myHand.ai/wiki/Installation)
