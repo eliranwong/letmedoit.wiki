@@ -39,6 +39,8 @@ Developed by: [Eliran Wong](https://github.com/eliranwong)
 
 [Save Chart Content Locally](https://github.com/eliranwong/myHand.ai/wiki/Save-Chart-Content-Locally)
 
+[myHand Speaks](https://github.com/eliranwong/myHand.ai/wiki/myHand-Speaks)
+
 [Android Support](https://github.com/eliranwong/myHand.ai/wiki/Android-Support)
 
 [Developer Option](https://github.com/eliranwong/myHand.ai/wiki/Developer-Option)
