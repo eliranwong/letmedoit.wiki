@@ -4,6 +4,14 @@ myHand.ai is tested on Android with [Termux terminal application](https://termux
 
 ![share_text_on_Android](https://github.com/eliranwong/myHand.ai/assets/25262722/2a4189da-10c9-4356-aeb1-8e9bacd74561)
 
+# Requirements:
+
+1. [Install Termux on Android](https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android)
+
+2. On Termux, install package 'which', by running:
+
+> pkg install 'which'
+
 # Termux API Integration
 
 To enable Termux API Integration:
@@ -44,6 +52,3 @@ Termux:API is an additional plugin for the Termux app on Android. It allows you 
 
 Termux:API extends the functionality of the Termux app and enables you to create more advanced scripts and automation tasks using the capabilities of your Android device. It is particularly useful for developers and power users who want to integrate Android features into their command-line workflows or create custom applications that interact with the device's hardware and system functions.
 
-# Set up Termux on Android
-
-Our note: https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android
