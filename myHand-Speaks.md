@@ -18,20 +18,6 @@ myHand.ai can speak as you enter your input. To enable / disable this feature, g
 
 You can speak to myHand.ai via voice typing:
 
-## How can I use voice typing on Ubuntu?
-
-To enable voice typing on Ubuntu, you'll need to follow these steps:
-
-1. Open the "Settings" application on your Ubuntu system. You can usually find it in the launcher or by searching for it in the overview.
-
-2. In the Settings window, look for the "Universal Access" category and click on it.
-
-3. In the Universal Access settings, you should see an option called "Typing Assistive Technologies." Click on it to open the typing settings.
-
-4. In the typing settings, you'll find an option called "Enable Screen Keyboard." Make sure this option is turned ON.
-
-5. Once you have enabled the screen keyboard, you can click on the microphone icon on the keyboard to start voice typing.
-
 ## How to use voice typing on Windows?
 
 Ah, I see you're interested in voice typing on Windows. Windows also has a built-in feature that allows you to use voice recognition for typing. Let me guide you through the process:
@@ -67,3 +53,17 @@ On macOS, voice typing is known as dictation. It allows you to speak instead of 
 7. Start speaking, and macOS will convert your speech into text in real-time. You can dictate entire paragraphs or dictate specific commands, such as punctuation or formatting.
 
 Dictation on macOS supports various languages, so make sure you have selected the desired language in the Dictation settings.
+
+## How can I use voice typing on Ubuntu?
+
+To enable voice typing on Ubuntu, you'll need to follow these steps:
+
+1. Open the "Settings" application on your Ubuntu system. You can usually find it in the launcher or by searching for it in the overview.
+
+2. In the Settings window, look for the "Universal Access" category and click on it.
+
+3. In the Universal Access settings, you should see an option called "Typing Assistive Technologies." Click on it to open the typing settings.
+
+4. In the typing settings, you'll find an option called "Enable Screen Keyboard." Make sure this option is turned ON.
+
+5. Once you have enabled the screen keyboard, you can click on the microphone icon on the keyboard to start voice typing.
