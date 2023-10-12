@@ -4,6 +4,8 @@ Users can use voice typing to talk to myHand.ai.
 
 myHand.ai can speak to response.
 
+![response_audio](https://github.com/eliranwong/myHand.ai/assets/25262722/eb5541e5-ef86-4aa6-a4c7-0028350b47c9)
+
 # Response Audio
 
 myHand.ai can speak as chat responses are streamed. To enable / disable this feature, go to action menu and select "toggle response audio".
