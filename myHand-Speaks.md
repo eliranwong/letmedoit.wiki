@@ -72,21 +72,24 @@ For examples:
 
 * on macOS ['say -v "?"' to check voices]:<br>
 Simply enter:<br>
-> say<br>
+> say
+
 To specify voice and speaking rate, eg.:<br>
 > say -v Daniel -r 200<br>
 [leave suffix command 'blank']
 
 * on Ubuntu ['espeak --voices' to check voices]:<br>
 Simply enter:<br>
-> espeak<br>
+> espeak
+
 To specify voice and speaking rate, eg.:<br>
 > espeak -v en-gb -s 175<br>
 [leave suffix command 'blank']
 
 * on Windows, try:<br>
 Command:<br>
-> Add-Type -TypeDefinition 'using System.Speech.Synthesis; class TTS { static void Main(string[] args) { using (SpeechSynthesizer synth = new SpeechSynthesizer()) { synth.Speak(args[0]); } } }'; [TTS]::Main(<br>
+> Add-Type -TypeDefinition 'using System.Speech.Synthesis; class TTS { static void Main(string[] args) { using (SpeechSynthesizer synth = new SpeechSynthesizer()) { synth.Speak(args[0]); } } }'; [TTS]::Main(
+
 Suffix:<br>
 > )
 
