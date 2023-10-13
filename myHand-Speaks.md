@@ -4,15 +4,101 @@ Users can use voice typing to talk to myHand.ai.
 
 myHand.ai can speak to response.
 
+# Requirements
+
+On Windows / macOS / Linux
+
+> pip3 istall gTTS google-cloud-texttospeech pygame
+
+On Termux (Android)
+
+> pip3 istall gTTS google-cloud-texttospeech
+
+## Install VLC player
+
+VLC player is required on Termux (Android) and optional on Windows / macOS / Linux, as [pygame](https://pypi.org/project/pygame/) is used audio playing but pygame is not available on Termux.
+
+With VLC player, you can control speaking rate via setting 'vlcSpeed' in config.py
+
+To install on Termux (Android), run:
+
+> pkg install which vlc
+
+For other platforms, read https://www.videolan.org/vlc/
+
+# Input and Response Audio
+
 ![response_audio](https://github.com/eliranwong/myHand.ai/assets/25262722/eb5541e5-ef86-4aa6-a4c7-0028350b47c9)
 
-# Response Audio
+## Response Audio
 
 myHand.ai can speak as chat responses are streamed. To enable / disable this feature, go to action menu and select "toggle response audio".
 
-# Input Audio
+## Input Audio
 
 myHand.ai can speak as you enter your input. To enable / disable this feature, go to action menu and select "toggle input audio".
+
+# Text-to-Speech Engine
+
+You can choose a text-to-speech engine for the audio features.
+
+myHand.ai uses [gTTS](https://pypi.org/project/gTTS/) by default for text-to-speech engine.
+
+There are two other options:
+
+1. Official Google Cloud Text-to-speech, which offers more language support and allows speed control.
+
+2. Customised text-to-speech command, which supports offline text-to-speech engine that may run faster than the cloud-based ones.
+
+## Setup of official Google Cloud Text-to-speech
+
+1. Create a credential key for Google Cloud text-to-speech service and download it. Read for details at https://cloud.google.com/text-to-speech/docs/before-you-begin
+
+2. Rename the credential key file to "credentials_GoogleCloudTextToSpeech.json"
+
+3. Place the credential key file "credentials_GoogleCloudTextToSpeech.json" in 'myHand.ai' folder.
+
+## Setup of Customised Text-to-speech Command
+
+1. Press 'Enter' to enter a blank entry.
+
+2. Select 'Configure text-to-speech command' from the opened action menu.
+
+3. Enter a command of your own choice
+
+4. Enter a command suffix (optional, leave it blank if not applicable)
+
+For examples:
+
+* on macOS ['say -v "?"' to check voices]:<br>
+Simply enter:<br>
+> say<br>
+To specify voice and speaking rate, eg.:<br>
+> say -v Daniel -r 200<br>
+[leave suffix command 'blank']
+
+* on Ubuntu ['espeak --voices' to check voices]:<br>
+Simply enter:<br>
+> espeak<br>
+To specify voice and speaking rate, eg.:<br>
+> espeak -v en-gb -s 175<br>
+[leave suffix command 'blank']
+
+* on Windows, try:<br>
+Command:<br>
+> Add-Type -TypeDefinition 'using System.Speech.Synthesis; class TTS { static void Main(string[] args) { using (SpeechSynthesizer synth = new SpeechSynthesizer()) { synth.Speak(args[0]); } } }'; [TTS]::Main(<br>
+Suffix:<br>
+> )
+
+Notes:
+
+* default tts engine is used when both google-cloud tts engine or customised tts command is blank.
+
+* google-cloud tts engine is used if 'credentials_GoogleCloudTextToSpeech.json' is in place and tts command is blank.
+
+* customised tts command is used if it is set up and 'credentials_GoogleCloudTextToSpeech.json' does not exist.
+
+* google-cloud tts is used if google-cloud tts engine and customised tts command are set up
 
 # Speak to myHand.ai
 
