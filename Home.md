@@ -41,6 +41,8 @@ Developed by: [Eliran Wong](https://github.com/eliranwong)
 
 [myHand Speaks](https://github.com/eliranwong/myHand.ai/wiki/myHand-Speaks)
 
+[Google and Outlook Calendars](https://github.com/eliranwong/myHand.ai/wiki/Google-and-Outlook-Calendars)
+
 [Android Support](https://github.com/eliranwong/myHand.ai/wiki/Android-Support)
 
 [Developer Option](https://github.com/eliranwong/myHand.ai/wiki/Developer-Option)
