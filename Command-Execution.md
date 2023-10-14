@@ -60,6 +60,10 @@ To make a change:
 
 <img width="705" alt="execution_mode" src="https://github.com/eliranwong/myHand.ai/assets/25262722/ba016de2-dfeb-4508-a168-38e84bfe08ef">
 
+## Tips! Quick Swap between "Enhanced" and "Auto" Modes
+
+You can use keyboard shortcuts, "ctrl + e", to quickly swap between the "enhanced" and the "auto modes.
+
 # Confirmation Prompt Options for Command Execution
 
 myHand.ai offers a command execution feature that allows users to execute system commands and Python code through the assistant. However, executing commands can carry certain risks, such as file deletions or other significant impacts. To provide users with control over these risks, myHand.ai offers four different options to manage the risk associated with command execution. These options determine when a confirmation prompt is displayed before a command is executed.
