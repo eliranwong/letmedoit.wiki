@@ -4,6 +4,10 @@ Users can use voice typing to talk to myHand.ai.
 
 myHand.ai can speak to response.
 
+# Video Demonstration
+
+[![Watch the video](https://img.youtube.com/vi/Dfsl-Cxx0bQ/maxresdefault.jpg)](https://youtu.be/Dfsl-Cxx0bQ)
+
 # Requirements
 
 On Windows / macOS / Linux
