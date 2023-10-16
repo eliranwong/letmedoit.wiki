@@ -11,6 +11,10 @@ Repository: https://github.com/eliranwong/myHand.ai
 
 Developed by: [Eliran Wong](https://github.com/eliranwong)
 
+# Watch this Video! myHand AI introduces itself!
+
+[![Watch the video](https://img.youtube.com/vi/Dfsl-Cxx0bQ/maxresdefault.jpg)](https://youtu.be/Dfsl-Cxx0bQ)
+
 # Video Tutorials
 
 > Actions Speak Louder than Words
@@ -20,6 +24,12 @@ Developed by: [Eliran Wong](https://github.com/eliranwong)
 > Plugin showcase: Study the Bible Easily
 
 [![Watch the video](https://img.youtube.com/vi/CfhmceKvKi8/maxresdefault.jpg)](https://youtu.be/CfhmceKvKi8)
+
+# Demo
+
+> myHand AI speaks multi-dialects
+
+[![Watch the video](https://img.youtube.com/vi/XxZCYKk0E0Q/maxresdefault.jpg)](https://youtu.be/XxZCYKk0E0Q)
 
 # Wiki Pages
 
