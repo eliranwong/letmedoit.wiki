@@ -26,7 +26,7 @@ You may work with virtual environment with examples below:
 
 ## Windows Users
 
-Double-click the file "setup.bat"
+Double-click file "setup.bat"
 
 ## Android Users
 
