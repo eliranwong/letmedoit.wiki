@@ -6,11 +6,9 @@ myHand.ai is tested on Android with [Termux terminal application](https://termux
 
 # Requirements:
 
-1. [Install Termux on Android](https://github.com/eliranwong/UniqueBible/wiki/Install-Termux-on-Android)
+Install Termux and myHand.ai on Android, read:
 
-2. On Termux, install package 'which', by running:
-
-> pkg install 'which'
+https://github.com/eliranwong/myHand.ai/wiki/Install-myHand-AI-on-Android-Termux-App
 
 # Termux API Integration
 
