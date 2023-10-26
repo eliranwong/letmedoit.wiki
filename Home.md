@@ -55,4 +55,6 @@ Developed by: [Eliran Wong](https://github.com/eliranwong)
 
 [Android Support](https://github.com/eliranwong/myHand.ai/wiki/Android-Support)
 
+[Install myHand AI on Android Termux App](https://github.com/eliranwong/myHand.ai/wiki/Install-myHand-AI-on-Android-Termux-App)
+
 [Developer Option](https://github.com/eliranwong/myHand.ai/wiki/Developer-Option)
