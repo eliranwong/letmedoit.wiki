@@ -53,3 +53,75 @@ Read more at https://wiki.termux.com/wiki/Sharing_Data
 * Run on Termux App:
 
 > pkg install termux-api
+
+7. Turn off 'Allow from this source' for 'Chrome'
+
+At this point, we finished downloading and installing apk files with Chrome, we can now turn off 'Allow from this source' for 'Chrome'.
+
+* Open 'Settings > Apps > Social app access > Install unknown apps' (alternately, search for 'Install unknown apps' in 'Settings')
+
+* Select 'Chrome' and turn off 'Allow from this source'
+
+8. Install Basic Packages on Termux
+
+* Run on Termux App:
+
+> pkg install which git python rust binutils libxslt libjpeg-turbo libpng build-essential clang make pkg-config curl wget lynx w3m elinks vlc xclip xsel vim libxml2 libxslt python-apsw nano micro
+
+9. Download and Set up myHand.ai
+
+* Run on Termux App:
+
+> git clone https://github.com/eliranwong/myHand.ai
+
+> cd myHand.ai
+
+> python -m venv venv
+
+> python myHand.ai
+
+It takes some time in the first run, as it install required packages automatically.
+
+After myHand.ai is launched, run in myHand.ai input:
+
+- Enter 'ChatGPT API key' (read https://github.com/eliranwong/myHand.ai/wiki/ChatGPT-API-Key)
+
+- Enable Termux API integration
+
+To enable Termux API Integration:
+
+* run a blank entry to open up "actions"
+
+* select "change Termux API Integration"
+
+* select "enable"
+
+Exit myHand.ai by pressing key combo 'ctrl+q' or running:
+
+> .quit
+
+New changes are saved on exit.
+
+10. Run myHand.ai
+
+> cd myHand.ai
+
+> python myHand.py
+
+You may set up an alias 'myhand' to run myHand.ai quickly:
+
+On Termux app, run:
+
+> cd
+
+> micro .bashrc
+
+Enter the following line at the end of the file:
+
+alias myhand="python ~/myHand.ai/myHand.py"
+
+save and close the file by pressing 'ctrl+s', followed by 'ctrl+q'
+
+With alias setup, simply run the alias to launch myHand.ai
+
+> myhand
