@@ -118,7 +118,7 @@ On Termux app, run:
 
 Enter the following line at the end of the file:
 
-alias myhand="python ~/myHand.ai/myHand.py"
+> alias myhand="python ~/myHand.ai/myHand.py"
 
 save and close the file by pressing 'ctrl+s', followed by 'ctrl+q'
 
