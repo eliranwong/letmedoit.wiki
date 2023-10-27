@@ -48,10 +48,12 @@ Check your your by running:
 
 Copy the following lines at the end of file '.bashrc' if your shell is bash; '.zshrc' if your shell is zsh:
 
-export PYENV_ROOT="$HOME/.pyenv"<br>
-command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"<br>
-eval "$(pyenv init -)"<br>
-eval "$(pyenv virtualenv-init -)"
+> export PYENV_ROOT="$HOME/.pyenv"<br>
+> command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"<br>
+> eval "$(pyenv init -)"<br>
+> eval "$(pyenv virtualenv-init -)"
+
+Start a new terminal session, then:
 
 Install Python v3.11.6, run in terminal:
 
@@ -87,10 +89,10 @@ Install pyenv, run in terminal:
 
 copy the following lines at the end of the file:
 
-export PYENV_ROOT="$HOME/.pyenv"<br>
-command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"<br>
-eval "$(pyenv init -)"<br>
-eval "$(pyenv virtualenv-init -)"
+> export PYENV_ROOT="$HOME/.pyenv"<br>
+> command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"<br>
+> eval "$(pyenv init -)"<br>
+> eval "$(pyenv virtualenv-init -)"
 
 Press "ctrl+s" & "ctrl+q" to save and close the file
 
@@ -99,6 +101,8 @@ More about pyenv at: https://github.com/pyenv/pyenv/wiki
 More about pyenv-virtualenv at: https://github.com/pyenv/pyenv-virtualenv
 
 More about pyenv plugins at: https://github.com/pyenv/pyenv/wiki/Plugins
+
+Start a new terminal session, then:
 
 Install Python v3.11.6, run in terminal:
 
