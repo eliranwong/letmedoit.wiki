@@ -35,6 +35,12 @@ Developed by: [Eliran Wong](https://github.com/eliranwong)
 
 [Installation](https://github.com/eliranwong/myHand.ai/wiki/Installation)
 
+[Install a Supported Python Version](https://github.com/eliranwong/myHand.ai/wiki/Install-a-Supported-Python-Version)
+
+[Android Support](https://github.com/eliranwong/myHand.ai/wiki/Android-Support)
+
+[Install myHand AI on Android Termux App](https://github.com/eliranwong/myHand.ai/wiki/Install-myHand-AI-on-Android-Termux-App)
+
 [Quick Guide](https://github.com/eliranwong/myHand.ai/wiki/Quick-Guide)
 
 [ChatGPT API Key](https://github.com/eliranwong/myHand.ai/wiki/ChatGPT-API-Key)
@@ -52,9 +58,5 @@ Developed by: [Eliran Wong](https://github.com/eliranwong)
 [myHand Speaks](https://github.com/eliranwong/myHand.ai/wiki/myHand-Speaks)
 
 [Google and Outlook Calendars](https://github.com/eliranwong/myHand.ai/wiki/Google-and-Outlook-Calendars)
-
-[Android Support](https://github.com/eliranwong/myHand.ai/wiki/Android-Support)
-
-[Install myHand AI on Android Termux App](https://github.com/eliranwong/myHand.ai/wiki/Install-myHand-AI-on-Android-Termux-App)
 
 [Developer Option](https://github.com/eliranwong/myHand.ai/wiki/Developer-Option)
