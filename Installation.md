@@ -1,3 +1,7 @@
+# Install a Supported Python Version
+
+https://github.com/eliranwong/myHand.ai/wiki/Install-a-Supported-Python-Version
+
 # Download
 
 > git clone https://github.com/eliranwong/myHand.ai.git
