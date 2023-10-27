@@ -42,7 +42,7 @@ Install 'pyenv' with 'brew'
 
 > brew install pyenv pyenv-virtualenv
 
-Check your your by running:
+Check your SHELL by running:
 
 > echo $SHELL
 
