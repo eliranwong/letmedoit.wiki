@@ -81,8 +81,6 @@ Install pyenv, run in terminal:
 
 > curl https://pyenv.run | bash
 
-> git clone https://github.com/pyenv/pyenv-virtualenv.git $(pyenv root)/plugins/pyenv-virtualenv
-
 (edit file '.bashrc' with an editor of your choice. we use 'micro' in example below)
 
 > micro .bashrc
