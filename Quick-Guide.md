@@ -18,6 +18,26 @@ Alternately, run in terminal:
 
 * Enter ".quit" to quit
 
+# Download
+
+> git clone https://github.com/eliranwong/myHand.ai.git
+
+# Quick Start
+
+> cd myHand.ai
+
+> python3 myHand.py
+
+# Quick Operations
+
+* Enter "" (blank entry) to change open action menu
+
+* Enter ".cancel" or press "ctrl+c" to cancel
+
+* Enter ".quit" or press "ctrl+q" to exit
+
+* Press "ctrl+k" to display keyboard shortcuts
+
 # Update
 
 > git pull
