@@ -56,14 +56,14 @@ Simply enter python script and run, e.g.:
 
 Alternately, including triple backquote works as well, e.g.
 
-'''python
-print("Hello World!")
+'''python<br>
+print("Hello World!")<br>
 '''
 
 or 
 
-'''
-print("Hello World!")
+'''<br>
+print("Hello World!")<br>
 '''
 
 # Run System Command Directly
