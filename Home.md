@@ -15,7 +15,7 @@ Developed by: [Eliran Wong](https://github.com/eliranwong)
 
 [![Watch the video](https://img.youtube.com/vi/Dfsl-Cxx0bQ/maxresdefault.jpg)](https://youtu.be/Dfsl-Cxx0bQ)
 
-# Video Tutorials
+# Video Demo
 
 > Actions Speak Louder than Words
 
@@ -25,11 +25,9 @@ https://youtu.be/4iVM6vM325Y
 
 https://youtu.be/CfhmceKvKi8
 
-# Demo
-
 > myHand AI speaks multi-dialects
 
-[![Watch the video](https://img.youtube.com/vi/XxZCYKk0E0Q/maxresdefault.jpg)](https://youtu.be/XxZCYKk0E0Q)
+https://youtu.be/XxZCYKk0E0Q
 
 # Wiki Pages
 
