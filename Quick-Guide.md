@@ -54,6 +54,18 @@ Simply enter python script and run, e.g.:
 
 > print("Hello World!")
 
+Alternately, including triple backquote works as well, e.g.
+
+'''python
+print("Hello World!")
+'''
+
+or 
+
+'''
+print("Hello World!")
+'''
+
 # Run System Command Directly
 
 Start with your entry with "!", e.g. to run "ls":
