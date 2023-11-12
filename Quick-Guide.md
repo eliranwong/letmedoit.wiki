@@ -38,6 +38,28 @@ Alternately, run in terminal:
 
 * Press "ctrl+k" to display keyboard shortcuts
 
+# Multiline Input
+
+Press "ctrl+r" to insert a linebreak
+
+Alternately, switch between single and multiline input by pressing "ctrl+l"
+
+In multiline input, press "escape+enter" to complete an entry.
+
+If you like our built-in text editor "eTextEdit", you may edit your entry by pressing "ctrl+o".  After you finish editing, press "ctrl+s" to save and "ctrl+q" to return to myHand AI.
+
+# Run Python Code Directly
+
+Simply enter python script and run, e.g.:
+
+> print("Hello World!")
+
+# Run System Command Directly
+
+Start with your entry with "!", e.g. to run "ls":
+
+> !ls
+
 # Update
 
 > git pull
