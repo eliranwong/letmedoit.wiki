@@ -2,10 +2,11 @@
 
 MyHand AI is now equipped with an auto-healing feature for Python code. It is designed to automatically fix broken Python code.
 
-The auto-heal feature enables myHand AI to automatically fix broken Python code if it was not executed properly.")
-
+The auto-heal feature enables myHand AI to automatically fix broken Python code if it was not executed properly. It is helpful to have auto-correction for code when a task fails to execute.
 
 # Customise maximum number of auto-heal attempts
+
+To customise:
 
 1. Enter a blank '' entry to launch myHand AI action menu.
 
