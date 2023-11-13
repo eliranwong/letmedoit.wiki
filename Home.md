@@ -51,6 +51,8 @@ https://youtu.be/XxZCYKk0E0Q
 
 [Command Execution](https://github.com/eliranwong/myHand.ai/wiki/Command-Execution)
 
+[Python Code Auto-heal Feature](https://github.com/eliranwong/myHand.ai/wiki/Python-Code-Auto%E2%80%90heal-Feature)
+
 [Save Chart Content Locally](https://github.com/eliranwong/myHand.ai/wiki/Save-Chart-Content-Locally)
 
 [myHand Speaks](https://github.com/eliranwong/myHand.ai/wiki/myHand-Speaks)
