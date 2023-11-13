@@ -48,13 +48,17 @@ In multiline input, press "escape+enter" to complete an entry.
 
 If you like our built-in text editor "eTextEdit", you may edit your entry by pressing "ctrl+o".  After you finish editing, press "ctrl+s" to save and "ctrl+q" to return to myHand AI.
 
+# Enhanced Code Execution
+
+Swap between "enhanced" and "auto" code execution mode, by pressing "ctrl+e"
+
 # Run Python Code Directly
 
 Simply enter python script and run, e.g.:
 
 > print("Hello World!")
 
-Alternately, including triple backquote works as well, e.g.
+Alternately, including triple backquote works as well (with auto-heal feature enabled), e.g.
 
 '''python<br>
 print("Hello World!")<br>
