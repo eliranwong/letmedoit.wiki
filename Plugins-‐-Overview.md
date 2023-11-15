@@ -34,6 +34,8 @@ myHand AI executes enabled plugins when it starts and when plugin selection is c
 
 myHand AI utilizes 'config' modules to interact with plugins. Developers can write plugins in Python to modify or add functionalities to myHand AI by working with the following variables:
 
+* config.aliases [read more](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Add-Aliases)
+
 * config.inputSuggestions [read more](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Input-Suggestions)
 
 * config.chatGPTTransformers [read more](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Transform-Text-Output)
