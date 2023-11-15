@@ -75,6 +75,10 @@ config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["generate_image"] = generate_image
 ```
 
+# Related Post
+
+[Plugin - anaylze image](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Analyze-Image)
+
 # More about myHand AI Plugins
 
 https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview
