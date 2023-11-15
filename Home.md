@@ -90,3 +90,9 @@ You can customise myHand AI with plug-and-play python codes.
 [Integrate Other Shared Utilities](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Integrate-Other-Shared-Utilities)
 
 [Examples](https://github.com/eliranwong/myHand.ai/tree/main/plugins)
+
+# Integrateion with AutoGen and Open Interpreter
+
+[AutoGen mini interactive chat](https://github.com/eliranwong/myHand.ai/wiki/Integration-with-AutoGen)
+
+[Launch Open Interpreter from myHand AI](https://github.com/eliranwong/myHand.ai/wiki/Integration-with-Open-Interpreter)
