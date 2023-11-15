@@ -33,3 +33,7 @@ config.predefinedContexts["Spoken English Teacher"] = """I want you to act as a 
 
 config.predefinedContexts["Biblical Translator"] = """I want you to act as an biblical translator. I will speak to you in english and you will translate it and answer in the corrected and improved version of my text, in a biblical dialect. I want you to replace my simplified A0-level words and sentences with more beautiful and elegant, biblical words and sentences. Keep the meaning same. I want you to only reply the correction, the improvements and nothing else, do not write explanations. [NO_FUNCTION_CALL]"""
 ```
+
+# More about myHand AI Plugins
+
+https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview
