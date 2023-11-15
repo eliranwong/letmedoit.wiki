@@ -14,3 +14,7 @@ try:
 except:
     SharedUtil.showErrors()
 ```
+
+# More about myHand AI Plugins
+
+https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview
