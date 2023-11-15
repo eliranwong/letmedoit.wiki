@@ -12,7 +12,7 @@ Tailor myHand to suit your unique needs and preferences. With support for Python
 
 myHand AI executes enabled plugins when it starts and when plugin selection is changed.
 
-# Enable / Diable Individual Plugins
+# Enable / Disable Individual Plugins
 
 1. Enter a blank entry '' to launch action menu.
 
