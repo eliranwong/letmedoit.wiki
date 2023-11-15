@@ -2,6 +2,12 @@
 
 Tailor myHand to suit your unique needs and preferences. With support for Python plugins, you can extend and customize myHand's functionalities. Build plugins that integrate with external services, automate repetitive tasks, or enhance specific features. The possibilities are endless, allowing you to create a truly personalized virtual assistant experience.
 
+# Recent Addition - Analyze Image
+
+https://github.com/eliranwong/myHand.ai/blob/main/plugins/analyze%20image.py
+
+![analyze_image_demo](https://github.com/eliranwong/myHand.ai/assets/25262722/e8767d02-bcc7-47f7-8169-29a0325e9ef9)
+
 # How to Create a Plugin?
 
 1. Write python code in a file
