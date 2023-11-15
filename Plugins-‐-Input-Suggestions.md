@@ -1,5 +1,7 @@
 # Plugins - Input Suggestions
 
+![integration_open_interpreter2](https://github.com/eliranwong/myHand.ai/assets/25262722/4233b3c8-364e-466b-8218-c2dca7c134e5)
+
 You can customize input suggestions by modifying 'config.inputSuggestions' with use of plugins.
 
 For example:
