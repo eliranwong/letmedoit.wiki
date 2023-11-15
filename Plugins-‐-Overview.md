@@ -2,15 +2,15 @@
 
 Tailor myHand to suit your unique needs and preferences. With support for Python plugins, you can extend and customize myHand's functionalities. Build plugins that integrate with external services, automate repetitive tasks, or enhance specific features. The possibilities are endless, allowing you to create a truly personalized virtual assistant experience.
 
-# How to make a plugin?
+# How to Create a Plugin?
 
-1. Write a python file
+1. Write python code in a file
 
 2. Save the file in *.py extension
 
 3. Place the file in directory "plugins"
 
-myHand AI execute enabled plugins when it starts and when plugin selection is changed.
+myHand AI executes enabled plugins when it starts and when plugin selection is changed.
 
 # Enable / Diable Individual Plugins
 
@@ -24,7 +24,7 @@ myHand AI execute enabled plugins when it starts and when plugin selection is ch
 
 <img width="859" alt="enable_disable_plugins" src="https://github.com/eliranwong/myHand.ai/assets/25262722/14440c0b-f49b-4558-b712-caa08cb207a9">
 
-# How does plugins work?
+# How does Plugins Work?
 
 myHand AI utilizes 'config' modules to interact with plugins. Developers can write plugins in Python to modify or add functionalities to myHand AI by working with the following variables:
 
