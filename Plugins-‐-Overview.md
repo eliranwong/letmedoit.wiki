@@ -8,6 +8,10 @@ https://github.com/eliranwong/myHand.ai/blob/main/plugins/analyze%20image.py
 
 ![analyze_image_demo](https://github.com/eliranwong/myHand.ai/assets/25262722/e8767d02-bcc7-47f7-8169-29a0325e9ef9)
 
+https://github.com/eliranwong/myHand.ai/blob/main/plugins/pronunce%20words.py
+
+[![Watch the video](https://img.youtube.com/vi/XxZCYKk0E0Q/maxresdefault.jpg)](https://youtu.be/XxZCYKk0E0Q)
+
 # How to Create a Plugin?
 
 1. Write python code in a file
