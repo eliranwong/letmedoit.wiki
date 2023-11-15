@@ -67,6 +67,8 @@ You can customise myHand AI with plug-and-play python codes.
 
 [Overview](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview)
 
+[Add Aliases](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Add-Aliases)
+
 [Input Suggestions](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Input-Suggestions)
 
 [Transform Text Output](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Transform-Text-Output)
