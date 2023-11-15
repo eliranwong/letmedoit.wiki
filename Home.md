@@ -60,3 +60,31 @@ https://youtu.be/XxZCYKk0E0Q
 [Google and Outlook Calendars](https://github.com/eliranwong/myHand.ai/wiki/Google-and-Outlook-Calendars)
 
 [Developer Option](https://github.com/eliranwong/myHand.ai/wiki/Developer-Option)
+
+# Plugins
+
+You can customise myHand AI with plug-and-play python codes.
+
+[Overview](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview)
+
+[Input Suggestions](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Input-Suggestions)
+
+[Transform Text Output](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Transform-Text-Output)
+
+[Predefined Contexts](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Predefined-Contexts)
+
+[Predefined Instructions](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Predefined-Instructions)
+
+[Function Calling](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Function-Calling)
+
+[Install Additional Packages](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Install-Additional-Packages)
+
+[Work with myHand AI Configurations](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Work-with-myHand-AI-Configurations)
+
+[Work with Non-conversational Models](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Work-with-Non%E2%80%90conversational-Model)
+
+[Integrate Text-to-speech Features](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Integrate-Text%E2%80%90to%E2%80%90speech-Feature)
+
+[Integrate Other Shared Utilities](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Integrate-Other-Shared-Utilities)
+
+[Examples](https://github.com/eliranwong/myHand.ai/tree/main/plugins)
