@@ -44,6 +44,10 @@ myHand AI utilizes 'config' modules to interact with plugins. Developers can wri
 
 https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Install-Additional-Packages
 
+# Integrate Text-to-speech Feature
+
+https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Integrate-Text%E2%80%90to%E2%80%90speech-Feature
+
 # Other Shared Utilities
 
 Developers may also make use of other shared utilities, such as https://github.com/eliranwong/myHand.ai/blob/main/utils/shared_utils.py
