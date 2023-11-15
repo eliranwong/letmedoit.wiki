@@ -1,0 +1,195 @@
+# Plugins - Function Calling
+
+[The function calling features of ChatGPT](https://platform.openai.com/docs/guides/function-calling) in myHand AI make it very powerful because they allow you to execute various tasks and access a wide range of functionalities. Here are some ways in which these features make myHand AI powerful:
+
+1. **System Commands**: You can use system commands to perform actions on your device, such as executing shell commands, managing files and directories, and interacting with the operating system. This gives you control over your device and allows you to automate tasks.
+
+2. **Python Code Execution**: With the ability to execute Python code, myHand AI can perform complex computations, manipulate data, and interact with external libraries and APIs. This opens up a world of possibilities for data analysis, machine learning, web scraping, and more.
+
+3. **Plugin Integration**: You can extend the functionality of myHand AI by adding plugins. These plugins can provide additional capabilities, such as searching the internet, accessing calendars, downloading media, editing text files, generating images, pronouncing words, sending emails, and more. This allows myHand AI to assist you in a wide range of tasks and workflows.
+
+4. **Error Handling and Debugging**: If you encounter errors or issues while executing commands or code, myHand AI can help you diagnose and fix them. It can analyze error messages, suggest solutions, and even automatically fix Python 
+code based on traceback errors.
+
+5. **Security and Risk Assessment**: Before executing potentially risky commands or code, myHand AI can assess the risk level and inform you about the potential impacts. This helps you make informed decisions and avoid unintended consequences.
+
+Overall, the function calling features of ChatGPT in myHand AI empower you to perform a wide range of tasks, automate workflows, access external resources, and leverage the power of Python programming. It combines the capabilities of a virtual assistant and a code execution environment, making it a powerful tool for both productivity and development purposes.
+
+# How to write a plugin with function calls?
+
+To work with function calling, modify config.chatGPTApiFunctionSignatures and config.chatGPTApiAvailableFunctions in your plugins.
+
+We modified the official example at https://platform.openai.com/docs/guides/gpt/function-calling as an example to write a ChatGPT-GUI plugin that work with ChatGPT function calling.
+
+Each function call plugin has two essential elements:
+
+1. Write a function signature and add to config.chatGPTApiFunctionSignatures
+
+2. Write a function method and add to config.chatGPTApiAvailableFunctions
+
+# For example
+
+In our plugin "[edit text](https://github.com/eliranwong/myHand.ai/blob/main/plugins/edit%20text.py)", we have a function signature named "edit_text" and a function method "edit_text". Function arguments, "filename" in this case, specified in the function signature are passed to the function method as a dictionary.
+
+```
+import config, os, re, sys
+from utils.shared_utils import SharedUtil
+
+# persistent
+# users can customise 'textEditor' and 'textFileExtensions' in config.py
+persistentConfigs = (
+    #("textEditor", "micro -softwrap true -wordwrap true"), # read options at https://github.com/zyedidia/micro/blob/master/runtime/help/options.md
+    ("textFileExtensions", ['txt', 'md', 'py']), # edit this option to support more or less extensions
+)
+config.setConfig(persistentConfigs)
+
+if config.customTextEditor:
+    textEditor = re.sub(" .*?$", "", config.customTextEditor)
+    if not textEditor or not SharedUtil.isPackageInstalled(textEditor):
+        config.customTextEditor = ""
+
+def edit_text(function_args):
+    customTextEditor = config.customTextEditor if config.customTextEditor else f"{sys.executable} {os.path.join(config.myHandAIFolder, 'eTextEdit.py')}"
+    filename = function_args.get("filename") # required
+    # in case folder name is mistaken
+    if os.path.isdir(filename):
+        os.system(f"""{config.open} {filename}""")
+        return "Finished! Directory opened!"
+    else:
+        command = f"{customTextEditor} {filename}" if filename else customTextEditor
+        config.stopSpinning()
+        os.system(command)
+        return "Finished! Text editor closed!"
+
+functionSignature = {
+    "name": "edit_text",
+    "description": f'''Edit text files with extensions: '*.{"', '*.".join(config.textFileExtensions)}'.''',
+    "parameters": {
+        "type": "object",
+        "properties": {
+            "filename": {
+                "type": "string",
+                "description": "Text file path given by user. Return an empty string if not given.",
+            },
+        },
+        "required": ["filename"],
+    },
+}
+
+config.chatGPTApiFunctionSignatures.append(functionSignature)
+config.chatGPTApiAvailableFunctions["edit_text"] = edit_text
+```
+
+# Another Example - Working with Both Required and Optional Arguments
+
+You can see there are both required and optional arguments specified in the function signature named "add_calendar_event". Required arguments are "calendar", "title", "description" and "start_time". Optional arguments are "url", "end_time" and "location". As all arguments are passed to the function method "add_calendar_event", developers can work with arguments with standard python dictionary methods.
+
+```
+import config, datetime
+from utils.shared_utils import SharedUtil
+import urllib.parse
+
+def add_calendar_event(function_args):
+    calendar = function_args.get("calendar") # required
+    title = function_args.get("title") # required
+    description = function_args.get("description") # required
+    url = function_args.get("url", "") # optional
+    start_time = function_args.get("start_time") # required
+    end_time = function_args.get("end_time", "") # optional
+    location = function_args.get("location", "") # optional
+
+    title = urllib.parse.quote(title)
+    description = urllib.parse.quote(description)
+    location = urllib.parse.quote(location)
+
+    def getGoogleLink():
+        link = "https://calendar.google.com/calendar/render?action=TEMPLATE"
+        if title:
+            link += f"&text={title}"
+        if start_time:
+            link += f"&dates={start_time}"
+        if end_time:
+            link += f"/{end_time}"
+        if description:
+            link += f"&details={description}"
+        if url:
+            link += f"%20with%20URL:%20{url}"
+        if location:
+            link += f"&location={location}"
+        return link
+
+    def getOutlookLink():
+
+        def datetime_to_ISO8601(datetime_str):
+            # Parse the input string using the specified format
+            datetime_obj = datetime.datetime.strptime(datetime_str, '%Y%m%dT%H%M%S')
+            # ISO8601
+            formatted_str = datetime_obj.strftime('%Y-%m-%dT%H%%3A%M%%3A%S')
+            return formatted_str
+
+        link = "https://outlook.office.com/owa/?path=/calendar/action/compose&rru=addevent"
+        if title:
+            link += f"&subject={title}"
+        if start_time:
+            link += f"&startdt={datetime_to_ISO8601(start_time)}%2B00%3A00"
+        if end_time:
+            link += f"&enddt={datetime_to_ISO8601(end_time)}%2B00%3A00"
+        if description:
+            link += f"&body={description}"
+        if url:
+            link += f"%20with%20URL:%20{url}"
+        if location:
+            link += f"&location={location}"
+        return link
+
+    SharedUtil.openURL(getOutlookLink() if calendar == "outlook" else getGoogleLink())
+
+    return "Done!"
+
+functionSignature = {
+    "name": "add_calendar_event",
+    "description": "add calendar event",
+    "parameters": {
+        "type": "object",
+        "properties": {
+            "calendar": {
+                "type": "string",
+                "description": "The calendar application. Return 'google' if not given.",
+                "enum": ['google', 'outlook'],
+            },
+            "title": {
+                "type": "string",
+                "description": "The title of the event.",
+            },
+            "description": {
+                "type": "string",
+                "description": "The description of the event.",
+            },
+            "url": {
+                "type": "string",
+                "description": "Event url",
+            },
+            "start_time": {
+                "type": "string",
+                "description": "The start date and time of the event in the format `YYYYMMDDTHHmmss`. For example, `20220101T100000` represents January 1, 2022, at 10:00 AM.",
+            },
+            "end_time": {
+                "type": "string",
+                "description": "The end date and time of the event in the format `YYYYMMDDTHHmmss`. For example, `20220101T100000` represents January 1, 2022, at 10:00 AM. If not given, return 1 hour later than the start_time",
+            },
+            "location": {
+                "type": "string",
+                "description": "The location or venue of the event.",
+            },
+        },
+        "required": ["calendar", "title", "description", "start_time", "end_time"],
+    },
+}
+
+config.chatGPTApiFunctionSignatures.append(functionSignature)
+config.chatGPTApiAvailableFunctions["add_calendar_event"] = add_calendar_event
+```
+
+# More about myHand AI Plugins
+
+https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview
