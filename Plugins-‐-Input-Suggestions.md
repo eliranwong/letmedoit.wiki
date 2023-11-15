@@ -13,6 +13,6 @@ import config
 config.inputSuggestions = config.inputSuggestions + ["Write a summary", "Write an outline", "Write a letter"]
 ```
 
-Read More
+# More about myHand AI Plugins
 
 https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview
