@@ -1,11 +1,16 @@
 # Integration with AutoGen
 
-We have created a mini interactive chat built with AutoGen at: https://github.com/eliranwong/myHand.ai/blob/main/autogen_mini.py
+We have created two interactive chat powered by AutoGen, "AutoGen Assistant" and "AutoGen Retriever"
 
-To launch the AutoGen mini interactive chat, run in myHand.ai:
+To launch "AutoGen Assistant" from myHand AI, run:
 
 > !autogen
 
-# Screenshot
+To launch "AutoGen Retriever" from myHand AI, run:
 
-<img width="632" alt="integration_autogen" src="https://github.com/eliranwong/myHand.ai/assets/25262722/ee94d1c8-f592-46d2-b75a-f6822ec3a48f">
+> !retriever
+
+# Screenshots
+
+![integrate_autogen_retriever_1](https://github.com/eliranwong/myHand.ai/assets/25262722/9ab39e40-d51e-44d4-9266-eba1dd3b5f97)
+![integrate_autogen_retriever_2](https://github.com/eliranwong/myHand.ai/assets/25262722/d2908166-15b1-41f4-9f34-6d9d77464549)
