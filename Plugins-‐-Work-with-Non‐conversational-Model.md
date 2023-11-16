@@ -77,7 +77,7 @@ config.chatGPTApiAvailableFunctions["generate_image"] = generate_image
 
 # Related Post
 
-[Plugin - anaylze image](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Analyze-Image)
+[Plugin - anaylze image](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Analyze-Images)
 
 # More about myHand AI Plugins
 
