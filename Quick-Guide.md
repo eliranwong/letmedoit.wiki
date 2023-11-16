@@ -76,6 +76,10 @@ Start with your entry with "!", e.g. to run "ls":
 
 > !ls
 
+Alternately, use our full-featured integrated system command prompt by pressing "escape+t" or "escape+!"
+
+![system_command_prompt](https://github.com/eliranwong/myHand.ai/assets/25262722/3ddd1987-0304-4ee3-ab06-49ef5d2a65de)
+
 # Update
 
 > git pull
