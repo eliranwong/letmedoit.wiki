@@ -4,11 +4,11 @@ Tailor myHand to suit your unique needs and preferences. With support for Python
 
 # Recent Additions
 
-[Analyze Image](https://github.com/eliranwong/myHand.ai/blob/main/plugins/analyze%20image.py)
+[Analyze Image](https://github.com/eliranwong/myhand/blob/main/plugins/analyze%20image.py)
 
-![analyze_image_demo](https://github.com/eliranwong/myHand.ai/assets/25262722/e8767d02-bcc7-47f7-8169-29a0325e9ef9)
+![analyze_image_demo](https://github.com/eliranwong/myhand/assets/25262722/e8767d02-bcc7-47f7-8169-29a0325e9ef9)
 
-[Speak in Multiple Dialects](https://github.com/eliranwong/myHand.ai/blob/main/plugins/pronunce%20words.py)
+[Speak in Multiple Dialects](https://github.com/eliranwong/myhand/blob/main/plugins/pronunce%20words.py)
 
 [![Watch the video](https://img.youtube.com/vi/XxZCYKk0E0Q/maxresdefault.jpg)](https://youtu.be/XxZCYKk0E0Q)
 
@@ -32,46 +32,46 @@ myHand AI executes enabled plugins when it starts and when plugin selection is c
 
 4. Select "OK" to make changes effective.
 
-<img width="859" alt="enable_disable_plugins" src="https://github.com/eliranwong/myHand.ai/assets/25262722/14440c0b-f49b-4558-b712-caa08cb207a9">
+<img width="859" alt="enable_disable_plugins" src="https://github.com/eliranwong/myhand/assets/25262722/14440c0b-f49b-4558-b712-caa08cb207a9">
 
 # How does Plugins Work with myHand AI?
 
 myHand AI utilizes 'config' modules to interact with plugins. Developers can write plugins in Python to modify or add functionalities to myHand AI by working with the following variables:
 
-* config.aliases [read more](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Add-Aliases)
+* config.aliases [read more](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Add-Aliases)
 
-* config.inputSuggestions [read more](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Input-Suggestions)
+* config.inputSuggestions [read more](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Input-Suggestions)
 
-* config.chatGPTTransformers [read more](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Transform-Text-Output)
+* config.chatGPTTransformers [read more](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Transform-Text-Output)
 
-* config.predefinedContexts [read more](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Predefined-Contexts)
+* config.predefinedContexts [read more](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Predefined-Contexts)
 
-* config.predefinedInstructions [read more](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Predefined-Instructions)
+* config.predefinedInstructions [read more](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Predefined-Instructions)
 
-* config.chatGPTApiFunctionSignatures [read more](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Function-Calling)
+* config.chatGPTApiFunctionSignatures [read more](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Function-Calling)
 
-* config.chatGPTApiAvailableFunctions [read more](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Function-Calling)
+* config.chatGPTApiAvailableFunctions [read more](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Function-Calling)
 
 # Install Additional Packages with Plugins
 
-https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Install-Additional-Packages
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Install-Additional-Packages
 
 # Work with myHand AI Configurations
 
-https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Work-with-myHand-AI-Configurations
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Work-with-myHand-AI-Configurations
 
 # Work with Non-conversational Model
 
-https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Work-with-Non%E2%80%90conversational-Model
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Work-with-Non%E2%80%90conversational-Model
 
 # Integrate Text-to-speech Feature
 
-https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Integrate-Text%E2%80%90to%E2%80%90speech-Feature
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Integrate-Text%E2%80%90to%E2%80%90speech-Feature
 
 # Integrate Other Shared Utilities
 
-https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Integrate-Other-Shared-Utilities
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Integrate-Other-Shared-Utilities
 
 # Cookbook
 
-Check our built-in plugins at https://github.com/eliranwong/myHand.ai/tree/main/plugins
+Check our built-in plugins at https://github.com/eliranwong/myhand/tree/main/plugins
