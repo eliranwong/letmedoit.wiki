@@ -2,10 +2,12 @@
 
 ## Automatic Saving
 
-All notes are automatically saved. They are saved in directory "chats".
+All chats are automatically saved, in directory "files/chats".
+
+If startup directory is specified, notes are saved in "\<startup_directory\>/chats" instead.
 
 ## Manual Saving
 
-You may also manually saved chat content, by entering:
+You may also manually saved chat content, by pressing "ctrl+s" or running:
 
 > .share
