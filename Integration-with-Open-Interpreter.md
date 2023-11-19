@@ -14,23 +14,19 @@ For example, we have installed open interpreter in home directory "~"
 
 > cd ~
 
-> mkdir open-interpreter
-
-> cd open-interpreter
-
-> python3 -m venv venv
+> python3 -m venv open-interpreter
 
 > pip install open-interpreter
 
 Check the path of the interpreter command:
 
-> source venv/bin/activate
+> source open-interpreter/bin/activate
 
 > which interpreter
 
 In this case,
 
-> "~/open-interpreter/venv/bin/interpreter"
+> "~/open-interpreter/bin/interpreter"
 
 # Create a simple plugin to add an alias
 
@@ -38,7 +34,7 @@ Open a text editor, add the following content and save it plugin folder, e.g. my
 
 ```
 import config
-config.aliases["!interpreter"] = f"!env OPENAI_API_KEY={config.openaiApiKey} ~/open-interpreter/venv/bin/interpreter"
+config.aliases["!interpreter"] = f"!env OPENAI_API_KEY={config.openaiApiKey} ~/open-interpreter/bin/interpreter"
 ```
 
 These two simple lines enables you to run open interpreter from myHand AI by entering "!interpreter"
@@ -47,7 +43,7 @@ You may also add a few more words, to make it a cross-platform plugin, so that i
 
 ```
 import config, os
-config.aliases["!interpreter"] = os.path.join(os.path.expanduser("~"), "open-interpreter", "venv", "Scripts", "interpreter.EXE") if config.thisPlatform == "Windows" else f"!env OPENAI_API_KEY={config.openaiApiKey} ~/open-interpreter/venv/bin/interpreter"
+config.aliases["!interpreter"] = os.path.join(os.path.expanduser("~"), "open-interpreter", "Scripts", "interpreter.EXE") if config.thisPlatform == "Windows" else f"!env OPENAI_API_KEY={config.openaiApiKey} ~/open-interpreter/bin/interpreter"
 config.inputSuggestions += ["!interpreter"]
 ```
 
