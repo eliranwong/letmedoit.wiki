@@ -19,7 +19,7 @@ config.predefinedContexts["Summary"] = """Write a summary pertaining to the foll
 
 You may even use awesome prompts suggested at https://github.com/f/awesome-chatgpt-prompts 
 
-For example, in our plugin "[awesome prompts](https://github.com/eliranwong/myHand.ai/blob/main/plugins/awesome%20prompts.py)":
+For example, in our plugin "[awesome prompts](https://github.com/eliranwong/myhand/blob/main/plugins/awesome%20prompts.py)":
 
 ```
 import config
@@ -36,4 +36,4 @@ config.predefinedContexts["Biblical Translator"] = """I want you to act as an bi
 
 # More about myHand AI Plugins
 
-https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Overview
