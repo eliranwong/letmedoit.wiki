@@ -17,3 +17,11 @@ Introducing myHand, the ultimate AI assistant that surpasses all others in the m
 7. **Natural Language Support:** Communicate with myHand using the natural language you're comfortable with. As myHand is built on ChatGPT, it supports a wide range of natural languages, providing you with unparalleled flexibility in interacting with your assistant.
 
 Experience the next level of virtual assistance with myHand, the AI companion that surpasses all expectations.
+
+# Integration with AutoGen
+
+https://github.com/eliranwong/myhand/wiki/Integration-with-AutoGen
+
+# Integration with Open-interpreter
+
+https://github.com/eliranwong/myhand/wiki/Integration-with-Open-Interpreter
