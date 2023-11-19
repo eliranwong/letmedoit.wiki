@@ -2,7 +2,7 @@
 
 Input suggestion feature provides automated suggestions or completions for user input based on the context.
 
-![integration_open_interpreter2](https://github.com/eliranwong/myHand.ai/assets/25262722/4233b3c8-364e-466b-8218-c2dca7c134e5)
+![integration_open_interpreter2](https://github.com/eliranwong/myhand/assets/25262722/4233b3c8-364e-466b-8218-c2dca7c134e5)
 
 # Customize it!
 
@@ -21,4 +21,4 @@ config.inputSuggestions = config.inputSuggestions + ["Write a summary", "Write a
 
 # More about myHand AI Plugins
 
-https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Overview
