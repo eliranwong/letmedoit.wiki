@@ -4,7 +4,7 @@ myHand.ai goes beyond just being a chatbot by offering a unique and powerful cap
 
 # Latest - Auto-healing feature for Python code
 
-MyHand AI is now equipped with an [auto-healing feature for Python code](https://github.com/eliranwong/myHand.ai/wiki/Python-Code-Auto%E2%80%90heal-Feature).
+MyHand AI is now equipped with an [auto-healing feature for Python code](https://github.com/eliranwong/myhand/wiki/Python-Code-Auto%E2%80%90heal-Feature).
 
 It is helpful to have auto-correction for code when a task fails to execute.
 
@@ -64,7 +64,7 @@ To make a change:
 
 4. click "ok"
 
-<img width="705" alt="execution_mode" src="https://github.com/eliranwong/myHand.ai/assets/25262722/ba016de2-dfeb-4508-a168-38e84bfe08ef">
+<img width="705" alt="execution_mode" src="https://github.com/eliranwong/myhand/assets/25262722/ba016de2-dfeb-4508-a168-38e84bfe08ef">
 
 ## Tips! Quick Swap between "Enhanced" and "Auto" Modes
 
@@ -120,7 +120,7 @@ To make a change:
 
 4. click "ok"
 
-<img width="567" alt="user_confirmation" src="https://github.com/eliranwong/myHand.ai/assets/25262722/85cd23da-8e32-4b3b-bda8-3290a8e2df1a">
+<img width="567" alt="user_confirmation" src="https://github.com/eliranwong/myhand/assets/25262722/85cd23da-8e32-4b3b-bda8-3290a8e2df1a">
 
 # Command Display
 
@@ -128,6 +128,6 @@ You may also choose to display the command before they are executed.
 
 To view the code before execution, enable either 'command display' or 'developer mode'.
 
-<img width="748" alt="options" src="https://github.com/eliranwong/myHand.ai/assets/25262722/8b28c2ca-36fc-4c04-b929-b404dd16cee5">
+<img width="748" alt="options" src="https://github.com/eliranwong/myhand/assets/25262722/8b28c2ca-36fc-4c04-b929-b404dd16cee5">
 
-<img width="603" alt="display_command" src="https://github.com/eliranwong/myHand.ai/assets/25262722/ebb74fba-1e4d-4380-8d14-9fb03b1193de">
+<img width="603" alt="display_command" src="https://github.com/eliranwong/myhand/assets/25262722/ebb74fba-1e4d-4380-8d14-9fb03b1193de">
