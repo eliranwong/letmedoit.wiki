@@ -2,13 +2,13 @@
 
 myHand.ai is tested on Android with [Termux terminal application](https://termux.dev/en/).
 
-![share_text_on_Android](https://github.com/eliranwong/myHand.ai/assets/25262722/2a4189da-10c9-4356-aeb1-8e9bacd74561)
+![share_text_on_Android](https://github.com/eliranwong/myhand/assets/25262722/2a4189da-10c9-4356-aeb1-8e9bacd74561)
 
 # Requirements:
 
 Install Termux and myHand.ai on Android, read:
 
-https://github.com/eliranwong/myHand.ai/wiki/Install-myHand-AI-on-Android-Termux-App
+https://github.com/eliranwong/myhand/wiki/Install-myHand-AI-on-Android-Termux-App
 
 # Termux API Integration
 
@@ -20,9 +20,9 @@ To enable Termux API Integration:
 
 3. Select "enable"
 
-![termux_api_1](https://github.com/eliranwong/myHand.ai/assets/25262722/10fd5f7e-4db5-4444-9019-06734816100a)
+![termux_api_1](https://github.com/eliranwong/myhand/assets/25262722/10fd5f7e-4db5-4444-9019-06734816100a)
 
-![termux_api_2](https://github.com/eliranwong/myHand.ai/assets/25262722/5c26eaad-3969-4f00-be8a-37716e24c69b)
+![termux_api_2](https://github.com/eliranwong/myhand/assets/25262722/5c26eaad-3969-4f00-be8a-37716e24c69b)
 
 # Examples
 
@@ -36,9 +36,9 @@ For examples, users can run on Android:
 
 > share text "Hello World!" on Android
 
-![chrome1](https://github.com/eliranwong/myHand.ai/assets/25262722/d590341d-910b-4d65-a26f-9ab806ef839e)
+![chrome1](https://github.com/eliranwong/myhand/assets/25262722/d590341d-910b-4d65-a26f-9ab806ef839e)
 
-![chrome](https://github.com/eliranwong/myHand.ai/assets/25262722/6d43f9b8-dbd9-4019-8c4b-14e66c34af40)
+![chrome](https://github.com/eliranwong/myhand/assets/25262722/6d43f9b8-dbd9-4019-8c4b-14e66c34af40)
 
 # What is Termux
 
