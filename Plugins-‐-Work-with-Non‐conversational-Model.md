@@ -2,11 +2,11 @@
 
 myHand AI main UI is based on conversational models, e.g. gpt-3, gpt-4.
 
-Developers can utilise [function calls in plugins](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Function-Calling) to work with non-conversational models.
+Developers can utilise [function calls in plugins](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Function-Calling) to work with non-conversational models.
 
 # For example - Generate Image with DALL-E-3
 
-In our plugin "[generate images](https://github.com/eliranwong/myHand.ai/blob/main/plugins/generate%20image.py)", we utilise a function call to pass the prompt to work with DALL-E-3 for image generation.
+In our plugin "[generate images](https://github.com/eliranwong/myhand/blob/main/plugins/generate%20image.py)", we utilise a function call to pass the prompt to work with DALL-E-3 for image generation.
 
 ```
 import config, json, openai, os
@@ -77,8 +77,8 @@ config.chatGPTApiAvailableFunctions["generate_image"] = generate_image
 
 # Related Post
 
-[Plugin - anaylze image](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Analyze-Images)
+[Plugin - anaylze image](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Analyze-Images)
 
 # More about myHand AI Plugins
 
-https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Overview
