@@ -8,11 +8,11 @@ There may be different ways to install Termux App, we share briefly below what w
 
 * Open 'Settings > Apps > Social app access > Install unknown apps' (alternately, search for 'Install unknown apps' in 'Settings')
 
-![SpecialAppAccess](https://github.com/eliranwong/myHand.ai/assets/25262722/8347ff75-33be-4b35-8bc5-e6b5259f976d)
+![SpecialAppAccess](https://github.com/eliranwong/myhand/assets/25262722/8347ff75-33be-4b35-8bc5-e6b5259f976d)
 
 * Select 'Chrome' and turn on 'Allow from this source'
 
-![AllowChrome](https://github.com/eliranwong/myHand.ai/assets/25262722/3a2103e7-6b33-476d-8bbc-a9c25859ed04)
+![AllowChrome](https://github.com/eliranwong/myhand/assets/25262722/3a2103e7-6b33-476d-8bbc-a9c25859ed04)
 
 Remarks: We will turn off this option later for security reasons.
 
@@ -74,7 +74,7 @@ Remarks: some packages above are required for installing some packages, e.g. rus
 
 * Run on Termux App:
 
-> git clone https://github.com/eliranwong/myHand.ai
+> git clone https://github.com/eliranwong/myhand
 
 > cd myHand.ai
 
@@ -86,7 +86,7 @@ It takes some time in the first run, as it install required packages automatical
 
 After myHand.ai is launched, run in myHand.ai input:
 
-- Enter 'ChatGPT API key' (read https://github.com/eliranwong/myHand.ai/wiki/ChatGPT-API-Key)
+- Enter 'ChatGPT API key' (read https://github.com/eliranwong/myhand/wiki/ChatGPT-API-Key)
 
 - Enable Termux API integration
 
@@ -120,7 +120,7 @@ On Termux app, run:
 
 Enter the following line at the end of the file:
 
-> alias myhand="python ~/myHand.ai/myHand.py"
+> alias myhand="python ~/myhand/myHand.py"
 
 save and close the file by pressing 'ctrl+s', followed by 'ctrl+q'
 
