@@ -1,37 +1,25 @@
 # Install a Supported Python Version
 
-https://github.com/eliranwong/myHand.ai/wiki/Install-a-Supported-Python-Version
+https://github.com/eliranwong/myhand/wiki/Install-a-Supported-Python-Version
 
-# Download
+# Install
 
-> git clone https://github.com/eliranwong/myHand.ai.git
+## Install with pip
 
-# Quick Start
+> pip install myhand
 
-> cd myHand.ai
+> myhand
 
-> python3 myHand.py
+## Install with pip and venv (recommended)
 
-Remarks: myHand.ai installs all dependencies on its first startup.
+> python3 -m venv myhand
 
-# Installation with Virtual Environment
+> source myhand/bin/activate
 
-You may work with virtual environment with examples below:
+> pip install myhand
 
-> git clone https://github.com/eliranwong/myHand.ai.git
-
-> cd myHand.ai
-
-## macOS or Linux Users
-
-> chmod +x setup.sh
-
-> ./setup.sh
-
-## Windows Users
-
-Double-click file "setup.bat"
+> myhand
 
 ## Android Users
 
-Read https://github.com/eliranwong/myHand.ai/wiki/Android-Support
+Read https://github.com/eliranwong/myhand/wiki/Android-Support
