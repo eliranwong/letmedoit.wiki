@@ -10,7 +10,7 @@ You may enable developer option to activate advanced features designed for devel
 
 3. Select "enable" and click "Ok"
 
-<img width="439" alt="enable_developer_option" src="https://github.com/eliranwong/myHand.ai/assets/25262722/87adaa16-1f2d-4a5a-aab7-88c1f1d66557">
+<img width="439" alt="enable_developer_option" src="https://github.com/eliranwong/myhand/assets/25262722/87adaa16-1f2d-4a5a-aab7-88c1f1d66557">
 
 # Developer Features
 
@@ -20,7 +20,7 @@ You may enable developer option to activate advanced features designed for devel
 
 * file / folder names in the current directory are automatically loaded as input suggestions, so suggestions changes as users change to different directories
 
-<img width="449" alt="filename_suggestions" src="https://github.com/eliranwong/myHand.ai/assets/25262722/f0742c12-b1d1-45e9-a82a-ce861930684b">
+<img width="449" alt="filename_suggestions" src="https://github.com/eliranwong/myhand/assets/25262722/f0742c12-b1d1-45e9-a82a-ce861930684b">
 
 You may try:
 
