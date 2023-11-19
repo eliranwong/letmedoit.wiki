@@ -32,7 +32,7 @@ For other platforms, read https://www.videolan.org/vlc/
 
 # Input and Response Audio
 
-![response_audio](https://github.com/eliranwong/myHand.ai/assets/25262722/eb5541e5-ef86-4aa6-a4c7-0028350b47c9)
+![response_audio](https://github.com/eliranwong/myhand/assets/25262722/eb5541e5-ef86-4aa6-a4c7-0028350b47c9)
 
 ## Response Audio
 
