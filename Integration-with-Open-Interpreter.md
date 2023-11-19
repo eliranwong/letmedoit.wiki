@@ -47,10 +47,10 @@ config.aliases["!interpreter"] = os.path.join(os.path.expanduser("~"), "open-int
 config.inputSuggestions += ["!interpreter"]
 ```
 
-The last line "config.inputSuggestions += ["!interpreter"]" is optional. It adds an [input suggestion](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Input-Suggestions), so that "!interpreter" appears in suggestion menu when you type "!"
+The last line "config.inputSuggestions += ["!interpreter"]" is optional. It adds an [input suggestion](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Input-Suggestions), so that "!interpreter" appears in suggestion menu when you type "!"
 
 # Screenshot
 
-![integration_open_interpreter2](https://github.com/eliranwong/myHand.ai/assets/25262722/4233b3c8-364e-466b-8218-c2dca7c134e5)
+![integration_open_interpreter2](https://github.com/eliranwong/myhand/assets/25262722/4233b3c8-364e-466b-8218-c2dca7c134e5)
 
-![integration_open_interpreter](https://github.com/eliranwong/myHand.ai/assets/25262722/9d4f89ee-e9f5-4cde-b806-089eba6850b6)
+![integration_open_interpreter](https://github.com/eliranwong/myhand/assets/25262722/9d4f89ee-e9f5-4cde-b806-089eba6850b6)
