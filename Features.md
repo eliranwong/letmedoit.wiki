@@ -30,6 +30,8 @@ Tailor myHand to suit your unique needs and preferences. With support for Python
 
 Take advantage of myHand's ability to seamlessly interact with other virtual assistants installed on your device. Instruct Siri, Google Assistant, or any other assistant to perform specific tasks, leveraging the combined capabilities of multiple AI assistants. This level of integration opens up new possibilities and enhances the overall functionality of your virtual assistant ecosystem.
 
+[Integration with AutoGen](https://github.com/eliranwong/myhand/wiki/Integration-with-AutoGen) [Integration with Open-interpreter](https://github.com/eliranwong/myhand/wiki/Integration-with-Open-Interpreter)
+
 ## Natural Language Support
 
 Communicate naturally and effortlessly with myHand. As myHand is built on ChatGPT, it supports a wide range of natural languages. You can interact with myHand using the language you're most comfortable with, making the virtual assistant experience more intuitive and user-friendly.
