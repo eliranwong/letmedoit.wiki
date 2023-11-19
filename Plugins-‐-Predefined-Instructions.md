@@ -4,7 +4,7 @@ Predefined instructions save users from typing frequently used commands. For exa
 
 You can write predefined instructions in a plugin.
 
-For example, in plugins "[instructions](https://github.com/eliranwong/myHand.ai/blob/main/plugins/instructions.py)":
+For example, in plugins "[instructions](https://github.com/eliranwong/myhand/blob/main/plugins/instructions.py)":
 
 ```
 import config
@@ -24,4 +24,4 @@ config.predefinedInstructions["Explain its Meaning"] = "Explain its meaning to m
 
 # More about myHand AI Plugins
 
-https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Overview
