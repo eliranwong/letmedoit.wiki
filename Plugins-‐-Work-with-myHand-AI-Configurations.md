@@ -26,7 +26,7 @@ config.setConfig(temporaryConfigs, temporary=True)
 
 # Example
 
-In our plugin "[bible](https://github.com/eliranwong/myHand.ai/blob/main/plugins/bible.py)", we hand configurations in the following code block, in which onfiguration variables "runMode" and "bibleDataCurrent" are temporary and the rest are persistent ones:
+In our plugin "[bible](https://github.com/eliranwong/myhand/blob/main/plugins/bible.py)", we hand configurations in the following code block, in which onfiguration variables "runMode" and "bibleDataCurrent" are temporary and the rest are persistent ones:
 
 ```
 # configs particular to this plugin
@@ -51,4 +51,4 @@ config.setConfig(temporaryConfigs, temporary=True)
 
 # More about myHand AI Plugins
 
-https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Overview
