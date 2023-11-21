@@ -6,7 +6,7 @@ Developers can utilise [function calls in plugins](https://github.com/eliranwong
 
 # For example - Generate Image with DALL-E-3
 
-In our plugin "[generate images](https://github.com/eliranwong/myhand/blob/main/plugins/generate%20image.py)", we utilise a function call to pass the prompt to work with DALL-E-3 for image generation.
+In our plugin "[create images](https://github.com/eliranwong/myhand/blob/main/pip/myhand/plugins/create%20images.py)", we utilise a function call to pass the prompt to work with DALL-E-3 for image generation.
 
 ```
 import config, json, openai, os
