@@ -11,7 +11,7 @@
 # Basics
 
 [ChatGPT API Key](https://github.com/eliranwong/myhand/wiki/ChatGPT-API-Key)<br>
-[Quick Guide](https://github.com/eliranwong/myhand/wiki/Quick-Guide)
+[Quick Guide](https://github.com/eliranwong/myhand/wiki/Quick-Guide)<br>
 [Command Execution](https://github.com/eliranwong/myhand/wiki/Command-Execution)<br>
 [Developer Option](https://github.com/eliranwong/myhand/wiki/Developer-Option)<br>
 [Save Chart Content Locally](https://github.com/eliranwong/myhand/wiki/Save-Chart-Content-Locally)<br>
