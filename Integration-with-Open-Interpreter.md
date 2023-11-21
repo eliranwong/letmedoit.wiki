@@ -2,7 +2,7 @@
 
 Users can run system command directly with myHand AI, by adding "!" at the beginning.
 
-Therefore, assuming you have open interpreter installed on their system, you can launch open interpreter by running in myHand AI:
+Therefore, assuming you have open interpreter installed on their system, you can launch open interpreter by running in myHand Bot:
 
 > !interpreter
 
