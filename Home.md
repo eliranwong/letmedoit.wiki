@@ -106,4 +106,4 @@ You can customise myHand AI with plug-and-play python codes.
 
 [AutoGen mini interactive chat](https://github.com/eliranwong/myHand.ai/wiki/Integration-with-AutoGen)
 
-[Launch Open Interpreter from myHand AI](https://github.com/eliranwong/myHand.ai/wiki/Integration-with-Open-Interpreter)
+[Launch Open Interpreter from MyHand Bot](https://github.com/eliranwong/myHand.ai/wiki/Integration-with-Open-Interpreter)
