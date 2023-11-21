@@ -8,13 +8,7 @@ In our plugin [dates and times](https://github.com/eliranwong/myhand/blob/main/p
 
 Particularly, on line 23, we wrote "Python code that integrates package pendulum to resolve my query ..."
 
-'''
-"""
-My Hand Bot Plugin - dates and times
-
-Retrieve information about dates and times
-"""
-
+```
 from myhand import config
 from myhand.utils.shared_utils import SharedUtil
 
@@ -40,7 +34,7 @@ functionSignature = {
 
 config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["datetimes"] = datetimes
-'''
+```
 
 # Create Maps
 
@@ -48,7 +42,7 @@ In our plugin [create maps](https://github.com/eliranwong/myhand/blob/main/pip/m
 
 Particularly, on line 31, we wrote "Python code that integrates package folium to resolve my request. ..."
 
-'''
+```
 from myhand import config
 from myhand.utils.shared_utils import SharedUtil
 import re, os
@@ -82,4 +76,4 @@ functionSignature = {
 
 config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["create_map"] = create_map
-'''
+```
