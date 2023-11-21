@@ -21,6 +21,8 @@
 
 # Selective Features
 
+[Analyze Files](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Analyze-Files)<br>
+[Analyze Images](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Analyze-Images)<br>
 [Google and Outlook Calendars](https://github.com/eliranwong/myhand/wiki/Google-and-Outlook-Calendars)<br>
 [myHand Speaks](https://github.com/eliranwong/myhand/wiki/myHand-Speaks)<br>
 [Python Code Auto‐heal Feature](https://github.com/eliranwong/myhand/wiki/Python-Code-Auto%E2%80%90heal-Feature)<br>
@@ -31,19 +33,17 @@
 # Plugins<br>
 [Plugins ‐ Overview](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Overview)<br>
 [Plugins ‐ Add Aliases](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Add-Aliases)<br>
-[Plugins ‐ Analyze Files](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Analyze-Files)<br>
-[Plugins ‐ Analyze Images](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Analyze-Images)<br>
-[Plugins ‐ Function Calling](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Function-Calling)<br>
 [Plugins ‐ Input Suggestions](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Input-Suggestions)<br>
 [Plugins ‐ Install Additional Packages](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Install-Additional-Packages)<br>
-[Plugins ‐ Integrate Other Shared Utilities](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Integrate-Other-Shared-Utilities)<br>
-[Plugins ‐ Integrate Text‐to‐speech Feature](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Integrate-Text%E2%80%90to%E2%80%90speech-Feature)<br>
 [Plugins ‐ Predefined Contexts](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Predefined-Contexts)<br>
 [Plugins ‐ Predefined Instructions](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Predefined-Instructions)<br>
-[Plugins ‐ Run Codes with Specific Packages](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Run-Codes-with-Specific-Packages)<br>
 [Plugins ‐ Transform Text Output](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Transform-Text-Output)<br>
 [Plugins ‐ Work with MyHand Bot Configurations](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Work-with-MyHand-Bot-Configurations)<br>
+[Plugins ‐ Function Calling](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Function-Calling)<br>
+[Plugins ‐ Run Codes with Specific Packages](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Run-Codes-with-Specific-Packages)<br>
 [Plugins ‐ Work with Non‐conversational Model](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Work-with-Non%E2%80%90conversational-Model)<br>
+[Plugins ‐ Integrate Text‐to‐speech Feature](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Integrate-Text%E2%80%90to%E2%80%90speech-Feature)<br>
+[Plugins ‐ Integrate Other Shared Utilities](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Integrate-Other-Shared-Utilities)<br>
 
 # Comparison
 
