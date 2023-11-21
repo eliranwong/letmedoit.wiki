@@ -1,7 +1,6 @@
-# Introduction
+# [Home](https://github.com/eliranwong/myhand/wiki)<br>
 
-## [Home](https://github.com/eliranwong/myhand/wiki)<br>
-## [Features](https://github.com/eliranwong/myhand/wiki/Features)<br>
+# [Features](https://github.com/eliranwong/myhand/wiki/Features)<br>
 
 # Installation
 [Installation](https://github.com/eliranwong/myhand/wiki/Installation)<br>
