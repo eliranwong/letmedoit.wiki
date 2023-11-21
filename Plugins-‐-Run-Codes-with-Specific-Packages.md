@@ -77,3 +77,7 @@ functionSignature = {
 config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["create_map"] = create_map
 ```
+
+# More about myHand AI Plugins
+
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Overview
