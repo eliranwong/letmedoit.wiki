@@ -1,6 +1,6 @@
 # Plugins - Overview
 
-Tailor myHand to suit your unique needs and preferences. With support for Python plugins, you can extend and customize myHand's functionalities. Build plugins that integrate with external services, automate repetitive tasks, or enhance specific features. The possibilities are endless, allowing you to create a truly personalized virtual assistant experience.
+Tailor myHand to suit your unique needs and preferences. With support for Python plugins, you can extend and customize MyHand's functionalities. Build plugins that integrate with external services, automate repetitive tasks, or enhance specific features. The possibilities are endless, allowing you to create a truly personalized virtual assistant experience.
 
 # Recent Additions
 
@@ -34,9 +34,9 @@ myHand AI executes enabled plugins when it starts and when plugin selection is c
 
 <img width="859" alt="enable_disable_plugins" src="https://github.com/eliranwong/myhand/assets/25262722/14440c0b-f49b-4558-b712-caa08cb207a9">
 
-# How does Plugins Work with myHand AI?
+# How does Plugins Work with MyHand Bot?
 
-myHand AI utilizes 'config' modules to interact with plugins. Developers can write plugins in Python to modify or add functionalities to myHand AI by working with the following variables:
+MyHand Bot utilizes 'config' modules to interact with plugins. Developers can write plugins in Python to modify or add functionalities to MyHand Bot by working with the following variables:
 
 * config.aliases [read more](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Add-Aliases)
 
@@ -56,9 +56,13 @@ myHand AI utilizes 'config' modules to interact with plugins. Developers can wri
 
 https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Install-Additional-Packages
 
-# Work with myHand AI Configurations
+# Work with MyHand Bot Configurations
 
 https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Work-with-myHand-AI-Configurations
+
+# Run Codes with Specific Packages
+
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Run-Codes-with-Specific-Packages
 
 # Work with Non-conversational Model
 
@@ -74,4 +78,4 @@ https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Integrate-Other-Shar
 
 # Cookbook
 
-Check our built-in plugins at https://github.com/eliranwong/myhand/tree/main/plugins
+Check our built-in plugins at https://github.com/eliranwong/myhand/tree/main/pip/myhand/plugins
