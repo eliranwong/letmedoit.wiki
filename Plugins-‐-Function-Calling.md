@@ -29,7 +29,7 @@ Each function call plugin has two essential elements:
 
 # For example
 
-In our plugin "[edit text](https://github.com/eliranwong/myHand.ai/blob/main/plugins/edit%20text.py)", we have a function signature named "edit_text" and a function method "edit_text". Function arguments, "filename" in this case, specified in the function signature are passed to the function method as a dictionary.
+In our plugin "[edit text](https://github.com/eliranwong/myhand/tree/main/pip/myhand/plugins/edit%20text.py)", we have a function signature named "edit_text" and a function method "edit_text". Function arguments, "filename" in this case, specified in the function signature are passed to the function method as a dictionary.
 
 ```
 import config, os, re, sys
@@ -82,7 +82,7 @@ config.chatGPTApiAvailableFunctions["edit_text"] = edit_text
 
 # Another Example - Working with Both Required and Optional Arguments
 
-You can see there are both required and optional arguments specified in the function signature named "add_calendar_event". Required arguments are "calendar", "title", "description" and "start_time". Optional arguments are "url", "end_time" and "location". As all arguments are passed to the function method "add_calendar_event", developers can work with arguments with standard python dictionary methods.
+In our plugin "[add calendar event](https://github.com/eliranwong/myhand/blob/main/pip/myhand/plugins/add%20calendar%20event.py)", you can see there are both required and optional arguments specified in the function signature named "add_calendar_event". Required arguments are "calendar", "title", "description" and "start_time". Optional arguments are "url", "end_time" and "location". As all arguments are passed to the function method "add_calendar_event", developers can work with arguments with standard python dictionary methods.
 
 ```
 import config, datetime
