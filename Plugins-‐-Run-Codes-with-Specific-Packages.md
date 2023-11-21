@@ -2,7 +2,7 @@
 
 Some tasks can be accomplished by executing code using various packages. You have the option to specify a particular package in the plugins to run the code with your preferred package.
 
-# Get Information about Dates and Times
+# Example: Get Information about Dates and Times
 
 In our plugin [dates and times](https://github.com/eliranwong/myhand/blob/main/pip/myhand/plugins/dates%20and%20times.py), we instruct MyHand Bot to use package "pendulum" for retrieval of information about dates and times.
 
@@ -36,7 +36,7 @@ config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["datetimes"] = datetimes
 ```
 
-# Create Maps
+# Example: Create Maps
 
 In our plugin [create maps](https://github.com/eliranwong/myhand/blob/main/pip/myhand/plugins/create%20maps.py), we instruct MyHand Bot to use package "folium" for map creation.
 
