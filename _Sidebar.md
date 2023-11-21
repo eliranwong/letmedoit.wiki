@@ -1,9 +1,5 @@
 # [Home](https://github.com/eliranwong/myhand/wiki)
 
-# Introduction
-
-[Features](https://github.com/eliranwong/myhand/wiki/Features)
-
 # Installation
 [Installation](https://github.com/eliranwong/myhand/wiki/Installation)<br>
 [Install a Supported Python Version](https://github.com/eliranwong/myhand/wiki/Install-a-Supported-Python-Version)<br>
@@ -21,6 +17,7 @@
 
 # Selective Features
 
+[Features](https://github.com/eliranwong/myhand/wiki/Features)
 [Analyze Files](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Analyze-Files)<br>
 [Analyze Images](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Analyze-Images)<br>
 [Google and Outlook Calendars](https://github.com/eliranwong/myhand/wiki/Google-and-Outlook-Calendars)<br>
