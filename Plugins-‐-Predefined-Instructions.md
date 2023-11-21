@@ -4,7 +4,7 @@ Predefined instructions save users from typing frequently used commands. For exa
 
 You can write predefined instructions in a plugin.
 
-For example, in plugins "[instructions](https://github.com/eliranwong/myhand/blob/main/plugins/instructions.py)":
+For example, in plugins "[instructions](https://github.com/eliranwong/myhand/tree/main/pip/myhand/plugins/instructions.py)":
 
 ```
 import config
