@@ -6,6 +6,7 @@
 [Install ffmpeg](https://github.com/eliranwong/myhand/wiki/Install-ffmpeg)<br>
 [Android Support](https://github.com/eliranwong/myhand/wiki/Android-Support)<br>
 [Install MyHand Bot on Android Termux App](https://github.com/eliranwong/myhand/wiki/Install-myHand-AI-on-Android-Termux-App)
+[Automatic Upgrade Option](https://github.com/eliranwong/myhand/wiki/Automatic-Upgrade-Option)
 
 # Basics
 
