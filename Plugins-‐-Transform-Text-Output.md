@@ -21,7 +21,7 @@ config.chatGPTTransformers.append(convertToUpperCases)
 
 Another example, ChatGPT modals is currently weak to produce responses in traditional Chinese characters. When ChatGPT is asked to answer in traditional Chinese, the output is usually mixed with some simplified Chinese characters.  The following plugin ensure that all simplified Chinese characters are converted into traditional Chinese characters before they are displayed:
 
-https://github.com/eliranwong/myhand/blob/main/plugins/simplified%20Chinese%20to%20traditional%20Chinese.py
+https://github.com/eliranwong/myhand/tree/main/pip/myhand/plugins/simplified%20Chinese%20to%20traditional%20Chinese.py
 
 ```
 import config
