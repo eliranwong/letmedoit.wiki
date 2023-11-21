@@ -19,6 +19,8 @@ import config
 config.inputSuggestions = config.inputSuggestions + ["Write a summary", "Write an outline", "Write a letter"]
 ```
 
+This is exactly what we did in our plugin [input suggestions](https://github.com/eliranwong/myhand/blob/main/pip/myhand/plugins/input%20suggestions.py).
+
 # More about myHand AI Plugins
 
 https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Overview
