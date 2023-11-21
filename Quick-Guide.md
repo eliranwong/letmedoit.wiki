@@ -82,6 +82,10 @@ Alternately, use our full-featured integrated system command prompt by pressing 
 
 ![system_command_prompt](https://github.com/eliranwong/myhand/assets/25262722/3ddd1987-0304-4ee3-ab06-49ef5d2a65de)
 
-# Update
+# Upgrade
 
-> git pull
+You can manually upgrade by running:
+
+> pip install --upgrade myhand
+
+You can also enable [Automatic Upgrade Option](https://github.com/eliranwong/myhand/wiki/Automatic-Upgrade-Option)
