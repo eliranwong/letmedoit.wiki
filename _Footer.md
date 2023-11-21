@@ -1,1 +1,1 @@
-[Website](https://myhand.bot) [Installation](https://github.com/eliranwong/myhand/wiki/Installation) [Source Code](https://github.com/eliranwong/myhand) [Documentation](https://github.com/eliranwong/myhand/wiki) [Support Us](https://www.paypal.me/MarvelBible)
+[WWW](https://myhand.bot) [Installation](https://github.com/eliranwong/myhand/wiki/Installation) [Source Code](https://github.com/eliranwong/myhand) [Documentation](https://github.com/eliranwong/myhand/wiki) [Support Us](https://www.paypal.me/MarvelBible)
