@@ -14,8 +14,6 @@ https://github.com/eliranwong/myhand/wiki/Install-a-Supported-Python-Version
 
 ## macOS / Linux Users
 
-> cd ~
-
 > python3 -m venv myhand
 
 > source myhand/bin/activate
@@ -25,8 +23,6 @@ https://github.com/eliranwong/myhand/wiki/Install-a-Supported-Python-Version
 > myhand
 
 ## Windows Users
-
-> cd ~
 
 > python -m venv myhand
 
