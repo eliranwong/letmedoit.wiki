@@ -12,7 +12,7 @@ TTSUtil.play("你好！", "zh")
 
 Read our plugin "pronunce words" at
 
-https://github.com/eliranwong/myhand/blob/main/plugins/pronunce%20words.py
+https://github.com/eliranwong/myhand/tree/main/pip/myhand/plugins/pronunce%20words.py
 
 # More about myHand AI Plugins
 
