@@ -1,8 +1,8 @@
-# Plugins - Work with myHand AI Configurations
+# Plugins - Work with MyHand Bot Configurations
 
-myHand AI uses config module to handle configurations and communications with plugins.
+MyHand Bot uses config module to handle configurations and communications with plugins.
 
-Developers can set both persistent and temporary variables. Persistent variables are saved when myHand AI is closed by running ".exit" or by pressing "ctrl+q".
+Developers can set both persistent and temporary variables. Persistent variables are saved when MyHand Bot is closed by running ".exit" or by pressing "ctrl+q".
 
 To define persistent variables in plugins, e.g.:
 
@@ -26,7 +26,7 @@ config.setConfig(temporaryConfigs, temporary=True)
 
 # Example
 
-In our plugin "[bible](https://github.com/eliranwong/myhand/blob/main/plugins/bible.py)", we hand configurations in the following code block, in which onfiguration variables "runMode" and "bibleDataCurrent" are temporary and the rest are persistent ones:
+In our plugin "[bible](https://github.com/eliranwong/myhand/tree/main/pip/myhand/plugins/bible.py)", we hand configurations in the following code block, in which onfiguration variables "runMode" and "bibleDataCurrent" are temporary and the rest are persistent ones:
 
 ```
 # configs particular to this plugin
