@@ -19,7 +19,7 @@ config.predefinedContexts["Summary"] = """Write a summary pertaining to the foll
 
 You may even use awesome prompts suggested at https://github.com/f/awesome-chatgpt-prompts 
 
-For example, in our plugin "[awesome prompts](https://github.com/eliranwong/myhand/blob/main/plugins/awesome%20prompts.py)":
+For example, in our plugin "[awesome prompts](https://github.com/eliranwong/myhand/tree/main/pip/myhand/plugins/awesome%20prompts.py)":
 
 ```
 import config
