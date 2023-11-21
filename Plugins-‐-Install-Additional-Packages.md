@@ -2,7 +2,7 @@
 
 You can install additional packages to add more functionalities to myHand AI
 
-For example, in plugin "[simplified Chinese to traditional Chinese](https://github.com/eliranwong/myhand/blob/main/plugins/simplified%20Chinese%20to%20traditional%20Chinese.py)", package "opencc" is installed when import is failed.
+For example, in plugin "[simplified Chinese to traditional Chinese](https://github.com/eliranwong/myhand/tree/main/pip/myhand/plugins/simplified%20Chinese%20to%20traditional%20Chinese.py)", package "opencc" is installed when import is failed.
 
 ```
 try:
