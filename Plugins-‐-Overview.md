@@ -4,9 +4,13 @@ Tailor myHand to suit your unique needs and preferences. With support for Python
 
 # Recent Additions
 
-[Analyze Image](https://github.com/eliranwong/myhand/blob/main/plugins/analyze%20image.py)
+[Plugin - anaylze images](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Analyze-Images)
 
 ![analyze_image_demo](https://github.com/eliranwong/myhand/assets/25262722/e8767d02-bcc7-47f7-8169-29a0325e9ef9)
+
+[Plugin - anaylze files](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Analyze-Files)
+
+![integration_autogen_retriever](https://github.com/eliranwong/myhand/assets/25262722/0e31735c-5126-41ac-881c-eb8abce2aace)
 
 [Speak in Multiple Dialects](https://github.com/eliranwong/myhand/blob/main/plugins/pronunce%20words.py)
 
@@ -58,7 +62,7 @@ https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Install-Additional-P
 
 # Work with MyHand Bot Configurations
 
-https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Work-with-myHand-AI-Configurations
+https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Work-with-MyHand-Bot-Configurations
 
 # Run Codes with Specific Packages
 
