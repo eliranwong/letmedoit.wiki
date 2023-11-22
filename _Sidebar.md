@@ -19,6 +19,7 @@
 # Selective Features
 
 [Features](https://github.com/eliranwong/myhand/wiki/Features)
+[Memory Capabilities](https://github.com/eliranwong/myhand/wiki/Memory-Capabilities)
 [Analyze Files](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Analyze-Files)<br>
 [Analyze Images](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Analyze-Images)<br>
 [Google and Outlook Calendars](https://github.com/eliranwong/myhand/wiki/Google-and-Outlook-Calendars)<br>
