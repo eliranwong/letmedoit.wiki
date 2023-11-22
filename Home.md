@@ -66,6 +66,8 @@ https://youtu.be/XxZCYKk0E0Q
 
 [Save Chart Content Locally](https://github.com/eliranwong/myHand.ai/wiki/Save-Chart-Content-Locally)
 
+[Memory Capabilities](https://github.com/eliranwong/myhand/wiki/Memory-Capabilities)
+
 [myHand Speaks](https://github.com/eliranwong/myHand.ai/wiki/myHand-Speaks)
 
 [Google and Outlook Calendars](https://github.com/eliranwong/myHand.ai/wiki/Google-and-Outlook-Calendars)
