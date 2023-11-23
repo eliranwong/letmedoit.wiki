@@ -54,7 +54,7 @@ Explore the rich features of TaskWiz and discover a whole new level of virtual a
 
 # Examples of Plugin Features (selective only):
 
-Latest TaskWiz Plugins allow you to:
+Latest TaskWiz Plugins allow you to acheive variety of tasks with natural language:
 
 * execute python codes with auto-healing feature and risk assessment
 
