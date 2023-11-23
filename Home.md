@@ -1,6 +1,6 @@
 # TaskWiz AI
 
-TaskWiz AI is an advanced AI assistant, leveraging the capabilities of ChatGPT API, capable of engaging in conversations, executing codes with auto-healing, and assisting you with a wide range of tasks.
+TaskWiz AI, formerly known as MyHand Bot, is an advanced AI assistant, leveraging the capabilities of ChatGPT API, capable of engaging in conversations, executing codes with auto-healing, and assisting you with a wide range of tasks.
 
 Website: https://TaskWiz.ai
 
