@@ -4,13 +4,13 @@ Some tasks can be accomplished by executing code using various packages. You hav
 
 # Example: Get Information about Dates and Times
 
-In our plugin [dates and times](https://github.com/eliranwong/myhand/blob/main/pip/myhand/plugins/dates%20and%20times.py), we instruct MyHand Bot to use package "pendulum" for retrieval of information about dates and times.
+In our plugin [dates and times](https://github.com/eliranwong/taskwiz/blob/main/pip/taskwiz/plugins/dates%20and%20times.py), we instruct TaskWiz AI to use package "pendulum" for retrieval of information about dates and times.
 
 Particularly, on line 23, we wrote "Python code that integrates package pendulum to resolve my query ..."
 
 ```
-from myhand import config
-from myhand.utils.shared_utils import SharedUtil
+from taskwiz import config
+from taskwiz.utils.shared_utils import SharedUtil
 
 def datetimes(function_args):
     code = function_args.get("code") # required
@@ -38,13 +38,13 @@ config.chatGPTApiAvailableFunctions["datetimes"] = datetimes
 
 # Example: Create Maps
 
-In our plugin [create maps](https://github.com/eliranwong/myhand/blob/main/pip/myhand/plugins/create%20maps.py), we instruct MyHand Bot to use package "folium" for map creation.
+In our plugin [create maps](https://github.com/eliranwong/taskwiz/blob/main/package/taskwiz/plugins/create%20maps.py), we instruct TaskWiz AI to use package "folium" for map creation.
 
 Particularly, on line 31, we wrote "Python code that integrates package folium to resolve my request. ..."
 
 ```
-from myhand import config
-from myhand.utils.shared_utils import SharedUtil
+from taskwiz import config
+from taskwiz.utils.shared_utils import SharedUtil
 import re, os
 
 def create_map(function_args):
@@ -78,6 +78,6 @@ config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["create_map"] = create_map
 ```
 
-# More about myHand AI Plugins
+# More about TaskWiz AI Plugins
 
-https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Overview
