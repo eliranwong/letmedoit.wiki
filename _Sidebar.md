@@ -18,8 +18,8 @@
 
 # Selective Features
 
-[Features](https://github.com/eliranwong/taskwiz/wiki/Features)
-[Memory Capabilities](https://github.com/eliranwong/taskwiz/wiki/Memory-Capabilities)
+[Features](https://github.com/eliranwong/taskwiz/wiki/Features)<br>
+[Memory Capabilities](https://github.com/eliranwong/taskwiz/wiki/Memory-Capabilities)<br>
 [Analyze Files](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Analyze-Files)<br>
 [Analyze Images](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Analyze-Images)<br>
 [Google and Outlook Calendars](https://github.com/eliranwong/taskwiz/wiki/Google-and-Outlook-Calendars)<br>
