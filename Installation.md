@@ -1,41 +1,41 @@
 # Install a Supported Python Version
 
-https://github.com/eliranwong/myhand/wiki/Install-a-Supported-Python-Version
+https://github.com/eliranwong/taskwiz/wiki/Install-a-Supported-Python-Version
 
 # Install
 
 ## Install with pip
 
-> pip install myhand
+> pip install taskwiz
 
-> myhand
+> taskwiz
 
 # Install with pip and venv (recommended)
 
 ## macOS / Linux Users
 
-> python3 -m venv myhand
+> python3 -m venv taskwiz
 
-> source myhand/bin/activate
+> source taskwiz/bin/activate
 
-> pip install --upgrade myhand
+> pip install --upgrade taskwiz
 
-> myhand
+> taskwiz
 
 ## Windows Users
 
-> python -m venv myhand
+> python -m venv taskwiz
 
-> .\myhand\Scripts\activate
+> .\taskwiz\Scripts\activate
 
-> pip install --upgrade myhand
+> pip install --upgrade taskwiz
 
-> myhand
+> taskwiz
 
 # Quick Quide
 
-https://github.com/eliranwong/myhand/wiki/Quick-Guide
+https://github.com/eliranwong/taskwiz/wiki/Quick-Guide
 
 ## Android Users
 
-Read https://github.com/eliranwong/myhand/wiki/Android-Support
+Read https://github.com/eliranwong/taskwiz/wiki/Android-Support
