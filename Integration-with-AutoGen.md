@@ -1,16 +1,26 @@
 # Integration with AutoGen
 
-We have created two interactive chat powered by AutoGen, "AutoGen Assistant" and "AutoGen Retriever"
+We have created a few interactive chat powered by AutoGen, "AutoGen Assistant", "AutoGen Retriever" "Autogen Teachable", and "Autogen Math"
 
-To launch "AutoGen Assistant" from myHand AI, run:
+To launch "AutoGen Assistant" from TaskWiz AI, run:
 
 > !autogen
 
-To launch "AutoGen Retriever" from myHand AI, run:
+To launch "AutoGen Retriever" from TaskWiz AI, run:
 
 > !retriever
 
+To launch "AutoGen Teachable" from TaskWiz AI, run:
+
+> !teachable
+
+To launch "AutoGen Math" from TaskWiz AI, run:
+
+> !math
+
+Tips: Enter "!" to get related input suggestion
+
 # Screenshots
 
-![integrate_autogen_retriever_1](https://github.com/eliranwong/myhand/assets/25262722/9ab39e40-d51e-44d4-9266-eba1dd3b5f97)
-![integrate_autogen_retriever_2](https://github.com/eliranwong/myhand/assets/25262722/d2908166-15b1-41f4-9f34-6d9d77464549)
+![integrate_autogen_retriever_1](https://github.com/eliranwong/taskwiz/assets/25262722/9ab39e40-d51e-44d4-9266-eba1dd3b5f97)
+![integrate_autogen_retriever_2](https://github.com/eliranwong/taskwiz/assets/25262722/d2908166-15b1-41f4-9f34-6d9d77464549)
