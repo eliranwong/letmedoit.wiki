@@ -4,7 +4,7 @@ Some tasks can be accomplished by executing code using various packages. You hav
 
 # Example: Get Information about Dates and Times
 
-In our plugin [dates and times](https://github.com/eliranwong/taskwiz/blob/main/pip/taskwiz/plugins/dates%20and%20times.py), we instruct TaskWiz AI to use package "pendulum" for retrieval of information about dates and times.
+In our plugin [dates and times](https://github.com/eliranwong/taskwiz/blob/main/package/taskwiz/plugins/dates%20and%20times.py), we instruct TaskWiz AI to use package "pendulum" for retrieval of information about dates and times.
 
 Particularly, on line 23, we wrote "Python code that integrates package pendulum to resolve my query ..."
 
