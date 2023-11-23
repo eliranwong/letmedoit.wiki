@@ -1,1 +1,1 @@
-[Website](https://myhand.bot) [Installation](https://github.com/eliranwong/myhand/wiki/Installation) [Source Code](https://github.com/eliranwong/myhand) [Documentation](https://github.com/eliranwong/myhand/wiki) [Support Us](https://www.paypal.me/MarvelBible)
+[Website](https://taskwiz.ai) [Installation](https://github.com/eliranwong/taskwiz/wiki/Installation) [Source Code](https://github.com/eliranwong/taskwiz) [Documentation](https://github.com/eliranwong/taskwiz/wiki) [Support Us](https://www.paypal.me/MarvelBible)
