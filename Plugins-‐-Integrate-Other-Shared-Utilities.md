@@ -1,6 +1,6 @@
 # Plugins - Integrate Other Shared Utilities
 
-Developers may also make use of other shared utilities, such as shared methods in https://github.com/eliranwong/myhand/blob/main/utils/shared_utils.py
+Developers may also make use of other shared utilities, such as shared methods in https://github.com/eliranwong/taskwiz/blob/main/utils/shared_utils.py
 
 # For example,
 
@@ -15,6 +15,6 @@ except:
     SharedUtil.showErrors()
 ```
 
-# More about myHand AI Plugins
+# More about TaskWiz AI Plugins
 
-https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Overview
