@@ -1,6 +1,6 @@
 # ChatGPT API Key
 
-To utilize myHand, users are required to obtain a ChatGPT API key. This API key is essential as myHand operates on the ChatGPT platform.
+To utilize TaskWiz AI, users are required to obtain a ChatGPT API key. This API key is essential as TaskWiz AI operates on the ChatGPT platform.
 
 # How to Obtain?
 
