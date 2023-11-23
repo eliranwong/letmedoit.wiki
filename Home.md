@@ -1,10 +1,10 @@
-# MyHand Bot
+# TaskWiz AI
 
-MyHand Bot is an advanced AI assistant, leveraging the capabilities of ChatGPT API, capable of engaging in conversations, executing codes with auto-healing, and assisting you with a wide range of tasks.
+TaskWiz AI is an advanced AI assistant, leveraging the capabilities of ChatGPT API, capable of engaging in conversations, executing codes with auto-healing, and assisting you with a wide range of tasks.
 
-Website: https://myhand.bot
+Website: https://TaskWiz.ai
 
-Source: https://github.com/eliranwong/myhand
+Source: https://github.com/eliranwong/taskwiz
 
 Developed by: [Eliran Wong](https://github.com/eliranwong)
 
@@ -22,7 +22,7 @@ I am an advanced AI assistant uniquely equipped with direct execution capabiliti
 
 3. **Expandability through Plugins**: My functionality is not static; it can be expanded through the addition of plugins. This means that as new tools and capabilities are developed, they can be integrated into my system, giving me new abilities and allowing me to provide even more personalized assistance. This adaptability ensures that I can evolve and cater to your specific needs over time.
 
-## Watch this Video! MyHand speaks for itself!
+## Watch this Video! TaskWiz speaks for itself!
 
 [![Watch the video](https://img.youtube.com/vi/Dfsl-Cxx0bQ/maxresdefault.jpg)](https://youtu.be/Dfsl-Cxx0bQ)
 
@@ -36,76 +36,76 @@ https://youtu.be/4iVM6vM325Y
 
 https://youtu.be/CfhmceKvKi8
 
-> myHand AI speaks multi-dialects
+> TaskWiz AI speaks multi-dialects
 
 https://youtu.be/XxZCYKk0E0Q
 
 # Wiki Pages
 
-[Installation](https://github.com/eliranwong/myHand.ai/wiki/Installation)
+[Installation](https://github.com/eliranwong/taskwiz/wiki/Installation)
 
-[Install a Supported Python Version](https://github.com/eliranwong/myHand.ai/wiki/Install-a-Supported-Python-Version)
+[Install a Supported Python Version](https://github.com/eliranwong/taskwiz/wiki/Install-a-Supported-Python-Version)
 
-[Android Support](https://github.com/eliranwong/myHand.ai/wiki/Android-Support)
+[Android Support](https://github.com/eliranwong/taskwiz/wiki/Android-Support)
 
-[Install myHand AI on Android Termux App](https://github.com/eliranwong/myHand.ai/wiki/Install-myHand-AI-on-Android-Termux-App)
+[Install TaskWiz AI on Android Termux App](https://github.com/eliranwong/taskwiz/wiki/Install-TaskWiz-AI-on-Android-Termux-App)
 
-[Quick Guide](https://github.com/eliranwong/myHand.ai/wiki/Quick-Guide)
+[Quick Guide](https://github.com/eliranwong/taskwiz/wiki/Quick-Guide)
 
-[ChatGPT API Key](https://github.com/eliranwong/myHand.ai/wiki/ChatGPT-API-Key)
+[ChatGPT API Key](https://github.com/eliranwong/taskwiz/wiki/ChatGPT-API-Key)
 
-[Features](https://github.com/eliranwong/myHand.ai/wiki/Features)
+[Features](https://github.com/eliranwong/taskwiz/wiki/Features)
 
-[Compare with ChatGPT](https://github.com/eliranwong/myHand.ai/wiki/Compare-with-ChatGPT)
+[Compare with ChatGPT](https://github.com/eliranwong/taskwiz/wiki/Compare-with-ChatGPT)
 
-[Comparison with Siri and Others](https://github.com/eliranwong/myHand.ai/wiki/Compare-with-Siri-and-Others)
+[Comparison with Siri and Others](https://github.com/eliranwong/taskwiz/wiki/Compare-with-Siri-and-Others)
 
-[Command Execution](https://github.com/eliranwong/myHand.ai/wiki/Command-Execution)
+[Command Execution](https://github.com/eliranwong/taskwiz/wiki/Command-Execution)
 
-[Python Code Auto-heal Feature](https://github.com/eliranwong/myHand.ai/wiki/Python-Code-Auto%E2%80%90heal-Feature)
+[Python Code Auto-heal Feature](https://github.com/eliranwong/taskwiz/wiki/Python-Code-Auto%E2%80%90heal-Feature)
 
-[Save Chart Content Locally](https://github.com/eliranwong/myHand.ai/wiki/Save-Chart-Content-Locally)
+[Save Chart Content Locally](https://github.com/eliranwong/taskwiz/wiki/Save-Chart-Content-Locally)
 
-[Memory Capabilities](https://github.com/eliranwong/myhand/wiki/Memory-Capabilities)
+[Memory Capabilities](https://github.com/eliranwong/taskwiz/wiki/Memory-Capabilities)
 
-[myHand Speaks](https://github.com/eliranwong/myHand.ai/wiki/myHand-Speaks)
+[TaskWiz Speaks](https://github.com/eliranwong/taskwiz/wiki/TaskWiz-Speaks)
 
-[Google and Outlook Calendars](https://github.com/eliranwong/myHand.ai/wiki/Google-and-Outlook-Calendars)
+[Google and Outlook Calendars](https://github.com/eliranwong/taskwiz/wiki/Google-and-Outlook-Calendars)
 
-[Developer Option](https://github.com/eliranwong/myHand.ai/wiki/Developer-Option)
+[Developer Option](https://github.com/eliranwong/taskwiz/wiki/Developer-Option)
 
 # Plugins
 
-You can customise myHand AI with plug-and-play python codes.
+You can customise TaskWiz AI with plug-and-play python codes.
 
-[Overview](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview)
+[Overview](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Overview)
 
-[Add Aliases](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Add-Aliases)
+[Add Aliases](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Add-Aliases)
 
-[Input Suggestions](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Input-Suggestions)
+[Input Suggestions](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Input-Suggestions)
 
-[Transform Text Output](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Transform-Text-Output)
+[Transform Text Output](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Transform-Text-Output)
 
-[Predefined Contexts](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Predefined-Contexts)
+[Predefined Contexts](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Predefined-Contexts)
 
-[Predefined Instructions](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Predefined-Instructions)
+[Predefined Instructions](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Predefined-Instructions)
 
-[Function Calling](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Function-Calling)
+[Function Calling](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Function-Calling)
 
-[Install Additional Packages](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Install-Additional-Packages)
+[Install Additional Packages](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Install-Additional-Packages)
 
-[Work with myHand AI Configurations](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Work-with-myHand-AI-Configurations)
+[Work with TaskWiz AI Configurations](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Work-with-TaskWiz-AI-Configurations)
 
-[Work with Non-conversational Models](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Work-with-Non%E2%80%90conversational-Model)
+[Work with Non-conversational Models](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Work-with-Non%E2%80%90conversational-Model)
 
-[Integrate Text-to-speech Features](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Integrate-Text%E2%80%90to%E2%80%90speech-Feature)
+[Integrate Text-to-speech Features](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Integrate-Text%E2%80%90to%E2%80%90speech-Feature)
 
-[Integrate Other Shared Utilities](https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Integrate-Other-Shared-Utilities)
+[Integrate Other Shared Utilities](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Integrate-Other-Shared-Utilities)
 
-[Examples](https://github.com/eliranwong/myHand.ai/tree/main/plugins)
+[Examples](https://github.com/eliranwong/taskwiz/tree/main/plugins)
 
 # Integrateion with AutoGen and Open Interpreter
 
-[AutoGen mini interactive chat](https://github.com/eliranwong/myHand.ai/wiki/Integration-with-AutoGen)
+[AutoGen mini interactive chat](https://github.com/eliranwong/taskwiz/wiki/Integration-with-AutoGen)
 
-[Launch Open Interpreter from MyHand Bot](https://github.com/eliranwong/myHand.ai/wiki/Integration-with-Open-Interpreter)
+[Launch Open Interpreter from TaskWiz AI](https://github.com/eliranwong/taskwiz/wiki/Integration-with-Open-Interpreter)
