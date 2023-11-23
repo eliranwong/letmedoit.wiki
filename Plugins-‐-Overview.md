@@ -4,6 +4,16 @@ Tailor TaskWiz AI to suit your unique needs and preferences. With support for Py
 
 # Recent Additions
 
+TaskWiz AI just got smarter with memory retention!
+
+[Plugin - memory](https://github.com/eliranwong/taskwiz/blob/main/pip/taskwiz/plugins/memory.py)
+
+![memory_after_restarted](https://github.com/eliranwong/taskwiz/assets/25262722/6bd4a839-89fe-4691-b7af-8150209f082b)
+
+[Plugin - create statistical graphics](https://github.com/eliranwong/taskwiz/wiki/Create-Statistical-Graphics)
+
+![create_statistical_graphics](https://github.com/eliranwong/taskwiz/assets/25262722/3b7337ad-5eba-4761-8037-b245b9d78311)
+
 [Plugin - anaylze images](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Analyze-Images)
 
 ![analyze_image_demo](https://github.com/eliranwong/taskwiz/assets/25262722/e8767d02-bcc7-47f7-8169-29a0325e9ef9)
@@ -22,7 +32,7 @@ Tailor TaskWiz AI to suit your unique needs and preferences. With support for Py
 
 2. Save the file in *.py extension
 
-3. Place the file in directory "plugins"
+3. Place the file in directory "~/taskwiz/plugins", where "~" is your home directory.
 
 TaskWiz AI executes enabled plugins when it starts and when plugin selection is changed.
 
