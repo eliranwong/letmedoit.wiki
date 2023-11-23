@@ -2,7 +2,7 @@
 
 myHand AI currently support python version 3.8 - 3.11.  This wiki page describes how to install a specific python version easily.
 
-Remarks: Python version 3.12 is yet to be fully supported, as v3.12 has issues with package "openai" and "tiktoken".  You may still run myHand.ai with python 3.12, but some features may not work.
+Remarks: Python version 3.12 is yet to be fully supported, as v3.12 has issues with package "openai" and "tiktoken".  You may still run taskwiz with python 3.12, but some features may not work.
 
 # Example: Install Python 3.11.6
 
@@ -21,12 +21,6 @@ To install Python 3.11.6, open PowerShell terminal app and run:
 > scoop bucket add versions
 
 > scoop install python311
-
-To run myHand.ai with Python 3.11.6, open PowerShell terminal app and run:
-
-> cd myHand.ai
-
-> python311 myHand.py
 
 ## on macOS
 
@@ -59,17 +53,11 @@ Install Python v3.11.6, run in terminal:
 
 > pyenv install 3.11.6
 
-Set Python 3.11.6 as the executable for running myHand.ai
+Set Python 3.11.6 as the executable for running taskwiz
 
-> cd myHand.ai
+> cd taskwiz
 
 > pyenv local 3.11.6
-
-Run myHand.ai with Python 3.11.6
-
-> cd myHand.ai
-
-> python3 myHand.py
 
 ## on Ubuntu / Debian / ChromeOS
 
@@ -106,14 +94,8 @@ Install Python v3.11.6, run in terminal:
 
 > pyenv install 3.11.6
 
-Set Python 3.11.6 as the executable for running myHand.ai
+Set Python 3.11.6 as the executable for running taskwiz
 
-> cd myHand.ai
+> cd taskwiz
 
 > pyenv local 3.11.6
-
-Run myHand.ai with Python 3.11.6
-
-> cd myHand.ai
-
-> python3 myHand.py
