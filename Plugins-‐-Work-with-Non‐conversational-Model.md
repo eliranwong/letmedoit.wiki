@@ -1,12 +1,12 @@
 # Plugins - Work with Non-conversational Model
 
-myHand AI main UI is based on conversational models, e.g. gpt-3, gpt-4.
+TaskWiz AI main UI is based on conversational models, e.g. gpt-3, gpt-4.
 
-Developers can utilise [function calls in plugins](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Function-Calling) to work with non-conversational models.
+Developers can utilise [function calls in plugins](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Function-Calling) to work with non-conversational models.
 
 # For example - Generate Image with DALL-E-3
 
-In our plugin "[create images](https://github.com/eliranwong/myhand/blob/main/pip/myhand/plugins/create%20images.py)", we utilise a function call to pass the prompt to work with DALL-E-3 for image generation.
+In our plugin "[create images](https://github.com/eliranwong/taskwiz/blob/main/package/taskwiz/plugins/create%20images.py)", we utilise a function call to pass the prompt to work with DALL-E-3 for image generation.
 
 ```
 import config, json, openai, os
@@ -29,10 +29,10 @@ def generate_image(function_args):
         )
         # open image
         #imageUrl = response.data[0].url
-        #jsonFile = os.path.join(config.myHandAIFolder, "temp", "openai_image.json")
+        #jsonFile = os.path.join(config.taskWizAIFolder, "temp", "openai_image.json")
         #with open(jsonFile, mode="w", encoding="utf-8") as fileObj:
         #    json.dump(response.data[0].b64_json, fileObj)
-        imageFile = os.path.join(config.myHandAIFolder, "temp", f"{SharedUtil.getCurrentDateTime()}.png")
+        imageFile = os.path.join(config.taskWizAIFolder, "temp", f"{SharedUtil.getCurrentDateTime()}.png")
         image_data = b64decode(response.data[0].b64_json)
         with open(imageFile, mode="wb") as pngObj:
             pngObj.write(image_data)
@@ -77,8 +77,8 @@ config.chatGPTApiAvailableFunctions["generate_image"] = generate_image
 
 # Related Post
 
-[Plugin - anaylze image](https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Analyze-Images)
+[Plugin - anaylze image](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Analyze-Images)
 
-# More about myHand AI Plugins
+# More about taskWiz AI Plugins
 
-https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Overview
