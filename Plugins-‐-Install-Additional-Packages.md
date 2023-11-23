@@ -1,8 +1,8 @@
 # Plugins - Install Additional Packages
 
-You can install additional packages to add more functionalities to myHand AI
+You can install additional packages to add more functionalities to TaskWiz AI
 
-For example, in plugin "[simplified Chinese to traditional Chinese](https://github.com/eliranwong/myhand/tree/main/pip/myhand/plugins/simplified%20Chinese%20to%20traditional%20Chinese.py)", package "opencc" is installed when import is failed.
+For example, in plugin "[simplified Chinese to traditional Chinese](https://github.com/eliranwong/taskwiz/tree/main/pip/taskwiz/plugins/simplified%20Chinese%20to%20traditional%20Chinese.py)", package "opencc" is installed when import is failed.
 
 ```
 try:
@@ -12,6 +12,6 @@ except:
     installmodule(f"--upgrade opencc")
 ```
 
-# More about myHand AI Plugins
+# More about TaskWiz AI Plugins
 
-https://github.com/eliranwong/myhand/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Overview
