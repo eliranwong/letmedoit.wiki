@@ -19,7 +19,7 @@ import config
 config.inputSuggestions = config.inputSuggestions + ["Write a summary", "Write an outline", "Write a letter"]
 ```
 
-This is exactly what we did in our plugin [input suggestions](https://github.com/eliranwong/taskwiz/blob/main/pip/taskwiz/plugins/input%20suggestions.py).
+This is exactly what we did in our plugin [input suggestions](https://github.com/eliranwong/taskwiz/tree/main/package/taskwiz/plugins/input%20suggestions.py).
 
 # More about TaskWiz AI Plugins
 
