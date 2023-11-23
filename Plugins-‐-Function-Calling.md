@@ -1,19 +1,19 @@
 # Plugins - Function Calling
 
-[The function calling features of ChatGPT](https://platform.openai.com/docs/guides/function-calling) in myHand AI make it very powerful because they allow you to execute various tasks and access a wide range of functionalities. Here are some ways in which these features make myHand AI powerful:
+[The function calling features of ChatGPT](https://platform.openai.com/docs/guides/function-calling) in TaskWiz AI make it very powerful because they allow you to execute various tasks and access a wide range of functionalities. Here are some ways in which these features make TaskWiz AI powerful:
 
 1. **System Commands**: You can use system commands to perform actions on your device, such as executing shell commands, managing files and directories, and interacting with the operating system. This gives you control over your device and allows you to automate tasks.
 
-2. **Python Code Execution**: With the ability to execute Python code, myHand AI can perform complex computations, manipulate data, and interact with external libraries and APIs. This opens up a world of possibilities for data analysis, machine learning, web scraping, and more.
+2. **Python Code Execution**: With the ability to execute Python code, TaskWiz AI can perform complex computations, manipulate data, and interact with external libraries and APIs. This opens up a world of possibilities for data analysis, machine learning, web scraping, and more.
 
-3. **Plugin Integration**: You can extend the functionality of myHand AI by adding plugins. These plugins can provide additional capabilities, such as searching the internet, accessing calendars, downloading media, editing text files, generating images, pronouncing words, sending emails, and more. This allows myHand AI to assist you in a wide range of tasks and workflows.
+3. **Plugin Integration**: You can extend the functionality of TaskWiz AI by adding plugins. These plugins can provide additional capabilities, such as searching the internet, accessing calendars, downloading media, editing text files, generating images, pronouncing words, sending emails, and more. This allows TaskWiz AI to assist you in a wide range of tasks and workflows.
 
-4. **Error Handling and Debugging**: If you encounter errors or issues while executing commands or code, myHand AI can help you diagnose and fix them. It can analyze error messages, suggest solutions, and even automatically fix Python 
+4. **Error Handling and Debugging**: If you encounter errors or issues while executing commands or code, TaskWiz AI can help you diagnose and fix them. It can analyze error messages, suggest solutions, and even automatically fix Python 
 code based on traceback errors.
 
-5. **Security and Risk Assessment**: Before executing potentially risky commands or code, myHand AI can assess the risk level and inform you about the potential impacts. This helps you make informed decisions and avoid unintended consequences.
+5. **Security and Risk Assessment**: Before executing potentially risky commands or code, TaskWiz AI can assess the risk level and inform you about the potential impacts. This helps you make informed decisions and avoid unintended consequences.
 
-Overall, the function calling features of ChatGPT in myHand AI empower you to perform a wide range of tasks, automate workflows, access external resources, and leverage the power of Python programming. It combines the capabilities of a virtual assistant and a code execution environment, making it a powerful tool for both productivity and development purposes.
+Overall, the function calling features of ChatGPT in TaskWiz AI empower you to perform a wide range of tasks, automate workflows, access external resources, and leverage the power of Python programming. It combines the capabilities of a virtual assistant and a code execution environment, making it a powerful tool for both productivity and development purposes.
 
 # How to write a plugin with function calls?
 
@@ -29,7 +29,7 @@ Each function call plugin has two essential elements:
 
 # For example
 
-In our plugin "[edit text](https://github.com/eliranwong/myhand/tree/main/pip/myhand/plugins/edit%20text.py)", we have a function signature named "edit_text" and a function method "edit_text". Function arguments, "filename" in this case, specified in the function signature are passed to the function method as a dictionary.
+In our plugin "[edit text](https://github.com/eliranwong/taskwiz/tree/main/package/taskwiz/plugins/edit%20text.py)", we have a function signature named "edit_text" and a function method "edit_text". Function arguments, "filename" in this case, specified in the function signature are passed to the function method as a dictionary.
 
 ```
 import config, os, re, sys
@@ -49,7 +49,7 @@ if config.customTextEditor:
         config.customTextEditor = ""
 
 def edit_text(function_args):
-    customTextEditor = config.customTextEditor if config.customTextEditor else f"{sys.executable} {os.path.join(config.myHandAIFolder, 'eTextEdit.py')}"
+    customTextEditor = config.customTextEditor if config.customTextEditor else f"{sys.executable} {os.path.join(config.taskWizAIFolder, 'eTextEdit.py')}"
     filename = function_args.get("filename") # required
     # in case folder name is mistaken
     if os.path.isdir(filename):
@@ -82,7 +82,7 @@ config.chatGPTApiAvailableFunctions["edit_text"] = edit_text
 
 # Another Example - Working with Both Required and Optional Arguments
 
-In our plugin "[add calendar event](https://github.com/eliranwong/myhand/blob/main/pip/myhand/plugins/add%20calendar%20event.py)", you can see there are both required and optional arguments specified in the function signature named "add_calendar_event". Required arguments are "calendar", "title", "description" and "start_time". Optional arguments are "url", "end_time" and "location". As all arguments are passed to the function method "add_calendar_event", developers can work with arguments with standard python dictionary methods.
+In our plugin "[add calendar event](https://github.com/eliranwong/taskwiz/blob/main/pip/taskwiz/plugins/add%20calendar%20event.py)", you can see there are both required and optional arguments specified in the function signature named "add_calendar_event". Required arguments are "calendar", "title", "description" and "start_time". Optional arguments are "url", "end_time" and "location". As all arguments are passed to the function method "add_calendar_event", developers can work with arguments with standard python dictionary methods.
 
 ```
 import config, datetime
@@ -190,6 +190,6 @@ config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["add_calendar_event"] = add_calendar_event
 ```
 
-# More about myHand AI Plugins
+# More about TaskWiz AI Plugins
 
-https://github.com/eliranwong/myHand.ai/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Overview
