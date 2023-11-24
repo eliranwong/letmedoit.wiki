@@ -56,6 +56,8 @@ https://youtu.be/XxZCYKk0E0Q
 
 [Features](https://github.com/eliranwong/taskwiz/wiki/Features)
 
+[Change Assistant Name](https://github.com/eliranwong/taskwiz/wiki/Change-Assistant-Name)
+
 [Compare with ChatGPT](https://github.com/eliranwong/taskwiz/wiki/Compare-with-ChatGPT)
 
 [Comparison with Siri and Others](https://github.com/eliranwong/taskwiz/wiki/Compare-with-Siri-and-Others)
