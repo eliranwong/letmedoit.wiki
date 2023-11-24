@@ -6,9 +6,17 @@ https://github.com/eliranwong/taskwiz/wiki/Install-a-Supported-Python-Version
 
 ## Install with pip
 
-> pip install taskwiz
+> pip install --upgrade taskwiz
 
 > taskwiz
+
+Alternately, you may install "myhand" for a more friendly name:
+
+> pip install --upgrade myhand
+
+> myhand
+
+Tips: You can change the assistant's name regardless of the package you choose to install. For example, the "myhand" package is designed to showcase this flexibility.
 
 # Install with pip and venv (recommended)
 
