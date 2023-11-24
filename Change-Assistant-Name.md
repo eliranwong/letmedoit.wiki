@@ -54,7 +54,9 @@ provides a more comprehensive and efficient assistant experience.
 
 * You may enable or disable different plugins in different assistants.  It helps to improve efficiency and save token cost. 
 
-* You may enable enhanced command execution in one assistant to focus on code execution with it and disable this feature in another one to work on with function callings automatically.
+* You may enable enhanced command execution in one assistant to focus on code execution with it and disable this feature in another assistant to work on with function callings automatically.
+
+* Use one assistant for storing memory about work and another one for a different purpose.
 
 # Suggestion on Setup of Multiple Assistants
 
