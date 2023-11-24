@@ -50,9 +50,11 @@ device allows for specialization, improved memory and context, multitasking,
 scalability, and redundancy. It enhances the capabilities of your device and 
 provides a more comprehensive and efficient assistant experience.
 
-# Tips
+# Ideas
 
-You may enable or disable different plugins in different assistants.  It helps to improve efficiency and save token cost. 
+* You may enable or disable different plugins in different assistants.  It helps to improve efficiency and save token cost. 
+
+* You may enable enhanced command execution in one assistant to focus on code execution with it and disable this feature in another one to work on with function callings automatically.
 
 # Suggestion on Setup of Multiple Assistants
 
