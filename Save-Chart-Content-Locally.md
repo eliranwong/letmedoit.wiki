@@ -2,7 +2,7 @@
 
 ## Automatic Saving
 
-All chats are automatically saved, in directory "~/taskwiz/chats".
+All chats are automatically saved, in directory "~/letmedoit/chats".
 
 If startup directory is specified, notes are saved in "\<startup_directory\>/chats" instead.
 
