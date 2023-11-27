@@ -1,6 +1,6 @@
 # ChatGPT API Key
 
-To utilize TaskWiz AI, users are required to obtain a ChatGPT API key. This API key is essential as TaskWiz AI operates on the ChatGPT platform.
+To utilize LetMeDoIt AI, users are required to obtain a ChatGPT API key. This API key is essential as LetMeDoIt AI operates on the ChatGPT platform.
 
 # How to Obtain?
 
