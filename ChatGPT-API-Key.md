@@ -1,10 +1,10 @@
 # ChatGPT API Key
 
-To utilize LetMeDoIt AI, users are required to obtain a ChatGPT API key. This API key is essential as LetMeDoIt AI operates on the ChatGPT platform.
+LetMeDoIt AI utilizes OpenAI API key, so to use LetMeDoItAI, you have to get a OpenAI API key.
 
 # How to Obtain?
 
-To obtain an API key for ChatGPT, you can follow these steps:
+To obtain an OpenAI API key, you can follow these steps:
 
 1. Visit OpenAI’s official site via your preferred browser.
 
