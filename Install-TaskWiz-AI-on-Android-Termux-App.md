@@ -1,6 +1,6 @@
-# Install myHand AI on Android Termux App
+# Install LetMeDoIt AI on Android Termux App
 
-This wiki page describes how to install Termux App, Termux App API and myHand.ai on Android
+This wiki page describes how to install Termux App, Termux App API and LetMeDoIt AI on Android
 
 There may be different ways to install Termux App, we share briefly below what we tested fine.
 
@@ -70,21 +70,17 @@ At this point, we finished downloading and installing apk files with Chrome, we 
 
 Remarks: some packages above are required for installing some packages, e.g. rust is required for installing tiktoken on Termux
 
-9. Download and Set up myHand.ai
+9. Download and Set up LetMeDoIt AI
 
 * Run on Termux App:
 
-> git clone https://github.com/eliranwong/myhand
+> pip install letmedoit
 
-> cd myHand.ai
-
-> python -m venv venv
-
-> python myHand.ai
+> letmedoit
 
 It takes some time in the first run, as it install required packages automatically.
 
-After myHand.ai is launched, run in myHand.ai input:
+After LetMeDoIt AI is launched, run in LetMeDoIt AI input:
 
 - Enter 'ChatGPT API key' (read https://github.com/eliranwong/myhand/wiki/ChatGPT-API-Key)
 
@@ -98,32 +94,12 @@ To enable Termux API Integration:
 
 * select "enable"
 
-Exit myHand.ai by pressing key combo 'ctrl+q' or running:
+Exit LetMeDoIt AI by pressing key combo 'ctrl+q' or running:
 
 > .quit
 
 New changes are saved on exit.
 
-10. Run myHand.ai
+10. Run LetMeDoIt AI
 
-> cd myHand.ai
-
-> python myHand.py
-
-You may set up an alias 'myhand' to run myHand.ai quickly:
-
-On Termux app, run:
-
-> cd
-
-> micro .bashrc
-
-Enter the following line at the end of the file:
-
-> alias myhand="python ~/myhand/myHand.py"
-
-save and close the file by pressing 'ctrl+s', followed by 'ctrl+q'
-
-With alias setup, simply run the alias to launch myHand.ai
-
-> myhand
+> letmedoit
