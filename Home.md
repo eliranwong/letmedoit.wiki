@@ -1,10 +1,10 @@
-# TaskWiz AI
+# LetMeDoIt AI
 
-TaskWiz AI, also known as MyHand Bot, is an advanced AI assistant, leveraging the capabilities of ChatGPT API, capable of engaging in conversations, executing codes with auto-healing, and assisting you with a wide range of tasks.
+LetMeDoIt AI, also known as MyHand Bot, is an advanced AI assistant, leveraging the capabilities of ChatGPT API, capable of engaging in conversations, executing codes with auto-healing, and assisting you with a wide range of tasks.
 
-Website: https://TaskWiz.ai
+Website: https://LetMeDoIt.ai
 
-Source: https://github.com/eliranwong/taskwiz
+Source: https://github.com/eliranwong/letmedoit
 
 Developed by: [Eliran Wong](https://github.com/eliranwong)
 
@@ -22,7 +22,7 @@ I am an advanced AI assistant uniquely equipped with direct execution capabiliti
 
 3. **Expandability through Plugins**: My functionality is not static; it can be expanded through the addition of plugins. This means that as new tools and capabilities are developed, they can be integrated into my system, giving me new abilities and allowing me to provide even more personalized assistance. This adaptability ensures that I can evolve and cater to your specific needs over time.
 
-## Watch this Video! TaskWiz speaks for itself!
+## Watch this Video! LetMeDoIt speaks for itself!
 
 [![Watch the video](https://img.youtube.com/vi/Dfsl-Cxx0bQ/maxresdefault.jpg)](https://youtu.be/Dfsl-Cxx0bQ)
 
