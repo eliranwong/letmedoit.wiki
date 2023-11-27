@@ -7,6 +7,8 @@ Developers can set both persistent and temporary variables. Persistent variables
 To define persistent variables in plugins, e.g.:
 
 ```
+from letmedoit import config
+
 persistentConfigs = (
     ("var1", "hello"),
     ("var2", 1234),
@@ -29,6 +31,8 @@ config.setConfig(temporaryConfigs, temporary=True)
 In our plugin "[bible](https://github.com/eliranwong/letmedoit/tree/main/package/letmedoit/plugins/bible.py)", we hand configurations in the following code block, in which onfiguration variables "runMode" and "bibleDataCurrent" are temporary and the rest are persistent ones:
 
 ```
+from letmedoit import config
+
 # configs particular to this plugin
 # persistent
 persistentConfigs = (
