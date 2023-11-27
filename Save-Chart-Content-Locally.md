@@ -2,7 +2,7 @@
 
 ## Automatic Saving
 
-All chats are automatically saved, in directory "~/letmedoit/chats".
+All chat records are automatically saved, in directory "~/letmedoit/chats".
 
 If startup directory is specified, notes are saved in "\<startup_directory\>/chats" instead.
 
