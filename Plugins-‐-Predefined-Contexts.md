@@ -19,7 +19,7 @@ config.predefinedContexts["Summary"] = """Write a summary pertaining to the foll
 
 You may even use awesome prompts suggested at https://github.com/f/awesome-chatgpt-prompts 
 
-For example, in our plugin "[awesome prompts](https://github.com/eliranwong/taskwiz/tree/main/pip/taskwiz/plugins/awesome%20prompts.py)":
+For example, in our plugin "[awesome prompts](https://github.com/eliranwong/letmedoit/tree/main/pip/letmedoit/plugins/awesome%20prompts.py)":
 
 ```
 import config
@@ -34,6 +34,6 @@ config.predefinedContexts["Spoken English Teacher"] = """I want you to act as a 
 config.predefinedContexts["Biblical Translator"] = """I want you to act as an biblical translator. I will speak to you in english and you will translate it and answer in the corrected and improved version of my text, in a biblical dialect. I want you to replace my simplified A0-level words and sentences with more beautiful and elegant, biblical words and sentences. Keep the meaning same. I want you to only reply the correction, the improvements and nothing else, do not write explanations. [NO_FUNCTION_CALL]"""
 ```
 
-# More about TaskWiz AI Plugins
+# More about LetMeDoIt AI Plugins
 
-https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview
