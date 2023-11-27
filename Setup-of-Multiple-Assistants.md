@@ -23,7 +23,7 @@ We believe that having multiple assistants on the same device empowers you to ac
 
 We recommend setting up a virtual environment for each assistant. Since the Let MeDoIt AI assistants are capable of installing packages, it is better to run each assistant in a separate environment.
 
-There are different ways to set up multiple assistant, below is just an example.
+There are different ways to set up multiple assistant, below is one of the examples, illustrating how to install all four "LetMeDoIt AI" packages, we distributed via [PyPi.org](https://pypi.org):
 
 1. Prepare a folder for storing virtual environments [optional]
 
