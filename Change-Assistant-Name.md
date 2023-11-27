@@ -60,6 +60,10 @@ provides a more comprehensive and efficient assistant experience.
 
 # Suggestion on Setup of Multiple Assistants
 
+We recommend setting up a virtual environment for each assistant. Since the Let
+MeDoIt AI assistants are capable of installing packages, it is better to run 
+each assistant in a separate environment.
+
 > cd ~
 
 > mkdir apps
