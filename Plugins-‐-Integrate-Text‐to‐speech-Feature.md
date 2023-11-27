@@ -5,7 +5,7 @@ You may write a plugin with integration text-to-speech feature.
 For example,
 
 ```
-from utils.tts_utils import TTSUtil
+from letmedoit.utils.tts_utils import TTSUtil
 TTSUtil.play("Hello!")
 TTSUtil.play("你好！", "zh")
 ```
