@@ -212,7 +212,7 @@ def add_calendar_event(function_args):
     ...
 ```
 
-# Return Value of Called Function
+# Returning Function Call Response to ChatGPT
 
 The called function could end in several ways:
 
