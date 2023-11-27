@@ -19,61 +19,13 @@ To take advantage of this feature, simply install the desired assistant packages
 
 We believe that having multiple assistants on the same device empowers you to achieve more, stay organized, and efficiently manage your tasks. Experience the power of "LetMeDoIt AI" with the flexibility and personalization of multiple assistants today!
 
-# Installation
+# Installation - an example
 
-# Having Multiple LetMeDoIt Assistants of Different Names
+We recommend setting up a virtual environment for each assistant. Since the Let MeDoIt AI assistants are capable of installing packages, it is better to run each assistant in a separate environment.
 
-![different_memore_stores](https://github.com/eliranwong/letmedoit/assets/25262722/fba1a351-18f6-4f13-9f43-b954fff081b2)
+There are different ways to set up multiple assistant, below is just an example.
 
-What is the purpose of having multiple assistants with different names installed
- on the same device?
-
-1. Specialization: Each assistant can be designed and trained to excel in 
-specific tasks or domains. For example, LetMeDoIt can be specialized in executing 
-commands and performing system-level tasks, while MyHand Bot can be specialized 
-in natural language processing and conversation-based tasks. This specialization
-allows each assistant to handle its designated tasks more efficiently and 
-effectively.
-
-2. Memory and Context: Each assistant retains its own memory and context, which 
-means they can remember past conversations, tasks, and information specific to 
-their assigned name. This allows for a more personalized and tailored experience
-when interacting with each assistant.
-
-3. Multitasking: With multiple assistants installed, you can assign different 
-tasks to different assistants simultaneously. This enables you to perform 
-multiple tasks at once without overburdening a single assistant. For example, 
-you can ask LetMeDoIt to execute a code snippet while simultaneously asking MyHand
-Bot to search for information on the internet.
-
-4. Scalability: Installing multiple assistants provides scalability options. You
-can add or remove assistants based on your needs and the complexity of the tasks
-you want to accomplish. This flexibility allows you to adapt to changing 
-requirements and ensure optimal performance.
-
-5. Redundancy and Backup: Having multiple assistants provides redundancy and 
-backup options. If one assistant encounters an issue or becomes unavailable, you
-can rely on the other assistants to continue performing tasks and providing 
-assistance. This helps to minimize downtime and ensures continuity of service.
-
-Overall, having multiple assistants with different names installed on the same 
-device allows for specialization, improved memory and context, multitasking, 
-scalability, and redundancy. It enhances the capabilities of your device and 
-provides a more comprehensive and efficient assistant experience.
-
-# Ideas
-
-* You may enable or disable different plugins in different assistants.  It helps to improve efficiency and save token cost. 
-
-* You may enable enhanced command execution in one assistant to focus on code execution with it and disable this feature in another assistant to work on with function callings automatically.
-
-* Use one assistant for storing memory about work and another one for a different purpose.
-
-# Suggestion on Setup of Multiple Assistants
-
-We recommend setting up a virtual environment for each assistant. Since the Let
-MeDoIt AI assistants are capable of installing packages, it is better to run 
-each assistant in a separate environment.
+1. Prepare a folder for storing virtual environments [optional]
 
 > cd ~
 
@@ -81,17 +33,13 @@ each assistant in a separate environment.
 
 > cd apps
 
-> python3 -m venv myhand
+2. Create four virtual environments
 
-> python3 -m venv letmedoit
+> python3 -m venv letmedoit myhand cybertask taskwiz
+
+3. Activate each environment to install a "LetMeDoIt AI" assistant
 
 > source myhand/bin/activate
-
-> pip install --upgrade myhand
-
-> myhand
-
-> deactivate
 
 > source letmedoit/bin/activate
 
@@ -99,15 +47,33 @@ each assistant in a separate environment.
 
 > letmedoit
 
+> pip install --upgrade myhand
+
+> myhand
+
 > deactivate
 
-Remarks: Desktop shortcuts are created on when assistants are first launched.
+> source cybertask/bin/activate
 
-## To add more, e.g. add one more to name it "Eliran Wong", haha! 
+> pip install --upgrade cybertask
 
-> python3 -m venv eliran
+> cybertask
 
-> source eliran/bin/activate
+> source cybertask/bin/activate
+
+> pip install --upgrade taskwiz
+
+> taskwiz
+
+> deactivate
+
+Remarks: Desktop shortcuts are created when assistants are first launched.
+
+## To add more, add one more and name it, e.g. "My Assistant": 
+
+> python3 -m venv myassistant
+
+> source myassistant/bin/activate
 
 > pip install letmedoit
 
@@ -117,6 +83,6 @@ Remarks: Desktop shortcuts are created on when assistants are first launched.
 
 2. Select "change assistant name"
 
-3. Enter "Eliran Wong"
+3. Enter "My Assistant"
 
 4. Press Escape + r to restart.
