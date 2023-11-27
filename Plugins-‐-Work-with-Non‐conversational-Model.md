@@ -12,7 +12,7 @@ In our plugin "[create images](https://github.com/eliranwong/letmedoit/blob/main
 from letmedoit import config
 import json, openai, os
 from base64 import b64decode
-from utils.shared_utils import SharedUtil
+from letmedoit.utils.shared_utils import SharedUtil
 from openai import OpenAI
 
 def generate_image(function_args):
