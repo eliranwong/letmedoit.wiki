@@ -1,8 +1,8 @@
-# myHand Speaks
+# LetMeDoIt Speaks
 
-Users can use voice typing to talk to myHand.ai.
+Users can use voice typing to talk to LetMeDoIt AI.
 
-myHand.ai can speak to response.
+LetMeDoIt AI can speak to response.
 
 # Video Demonstration
 
@@ -32,21 +32,21 @@ For other platforms, read https://www.videolan.org/vlc/
 
 # Input and Response Audio
 
-![response_audio](https://github.com/eliranwong/myhand/assets/25262722/eb5541e5-ef86-4aa6-a4c7-0028350b47c9)
+![response_audio](https://github.com/eliranwong/letmedoit/assets/25262722/eb5541e5-ef86-4aa6-a4c7-0028350b47c9)
 
 ## Response Audio
 
-myHand.ai can speak as chat responses are streamed. To enable / disable this feature, go to action menu and select "toggle response audio".
+LetMeDoIt AI can speak as chat responses are streamed. To enable / disable this feature, go to action menu and select "toggle response audio".
 
 ## Input Audio
 
-myHand.ai can speak as you enter your input. To enable / disable this feature, go to action menu and select "toggle input audio".
+LetMeDoIt AI can speak as you enter your input. To enable / disable this feature, go to action menu and select "toggle input audio".
 
 # Text-to-Speech Engine
 
 You can choose a text-to-speech engine for the audio features.
 
-myHand.ai uses [gTTS](https://pypi.org/project/gTTS/) by default for text-to-speech engine.
+LetMeDoIt AI uses [gTTS](https://pypi.org/project/gTTS/) by default for text-to-speech engine.
 
 There are two other options:
 
@@ -60,7 +60,7 @@ There are two other options:
 
 2. Rename the credential key file to "credentials_GoogleCloudTextToSpeech.json"
 
-3. Place the credential key file "credentials_GoogleCloudTextToSpeech.json" in 'myHand.ai' folder.
+3. Place the credential key file "credentials_GoogleCloudTextToSpeech.json" in 'LetMeDoIt AI' folder.
 
 ## Setup of Customised Text-to-speech Command
 
@@ -107,9 +107,9 @@ Notes:
 
 * google-cloud tts is used if google-cloud tts engine and customised tts command are set up
 
-# Speak to myHand.ai
+# Speak to LetMeDoIt AI
 
-You can speak to myHand.ai via voice typing:
+You can speak to LetMeDoIt AI via voice typing:
 
 ## How to use voice typing on Windows?
 
