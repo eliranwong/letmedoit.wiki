@@ -9,7 +9,7 @@ For example:
 2. Add content, for example:
 
 ```
-import config
+from letmedoit import config
 
 config.predefinedContexts["Introduction"] = """Write a introduction pertaining to the following content."""
 
@@ -22,7 +22,7 @@ You may even use awesome prompts suggested at https://github.com/f/awesome-chatg
 For example, in our plugin "[awesome prompts](https://github.com/eliranwong/letmedoit/tree/main/pip/letmedoit/plugins/awesome%20prompts.py)":
 
 ```
-import config
+from letmedoit import config
 
 # examples from: https://github.com/f/awesome-chatgpt-prompts
 
