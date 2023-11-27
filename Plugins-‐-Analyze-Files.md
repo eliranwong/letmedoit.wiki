@@ -1,6 +1,6 @@
 # Plugins ‐ Analyze Files
 
-![integration_autogen_retriever](https://github.com/eliranwong/taskwiz/assets/25262722/0e31735c-5126-41ac-881c-eb8abce2aace)
+![integration_autogen_retriever](https://github.com/eliranwong/letmedoit/assets/25262722/0e31735c-5126-41ac-881c-eb8abce2aace)
 
 1. Drag your file or folder to myHand AI
 
