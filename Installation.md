@@ -1,14 +1,14 @@
 # Install a Supported Python Version
 
-https://github.com/eliranwong/taskwiz/wiki/Install-a-Supported-Python-Version
+https://github.com/eliranwong/letmedoit/wiki/Install-a-Supported-Python-Version
 
 # Install
 
 ## Install with pip
 
-> pip install --upgrade taskwiz
+> pip install --upgrade letmedoit
 
-> taskwiz
+> letmedoit
 
 Alternately, you may install "myhand" for a more friendly name:
 
@@ -22,28 +22,28 @@ Tips: You can change the assistant's name regardless of the package you choose t
 
 ## macOS / Linux Users
 
-> python3 -m venv taskwiz
+> python3 -m venv letmedoit
 
-> source taskwiz/bin/activate
+> source letmedoit/bin/activate
 
-> pip install --upgrade taskwiz
+> pip install --upgrade letmedoit
 
-> taskwiz
+> letmedoit
 
 ## Windows Users
 
-> python -m venv taskwiz
+> python -m venv letmedoit
 
-> .\taskwiz\Scripts\activate
+> .\letmedoit\Scripts\activate
 
-> pip install --upgrade taskwiz
+> pip install --upgrade letmedoit
 
-> taskwiz
+> letmedoit
 
 # Quick Quide
 
-https://github.com/eliranwong/taskwiz/wiki/Quick-Guide
+https://github.com/eliranwong/letmedoit/wiki/Quick-Guide
 
 ## Android Users
 
-Read https://github.com/eliranwong/taskwiz/wiki/Android-Support
+Read https://github.com/eliranwong/letmedoit/wiki/Android-Support
