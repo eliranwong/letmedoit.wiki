@@ -9,7 +9,7 @@ In our plugin "[aliases](https://github.com/eliranwong/letmedoit/tree/main/packa
 With this plugin enabled, entering "!etextedit" in LetMeDoIt AI launches our built-in text editor "eTextEdit".
 
 ```
-import config, sys, os
+from letmedoit import config, sys, os
 
 config.aliases["!autogen"] = f"!{sys.executable} {os.path.join(config.taskWizAIFolder, 'autogen_mini.py')}"
 config.aliases["!etextedit"] = f"!{sys.executable} {os.path.join(config.taskWizAIFolder, 'eTextEdit.py')}",
