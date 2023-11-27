@@ -11,7 +11,7 @@ You can use plugins to process responses before they are displayed.
 For example, change all characters to upper cases:
 
 ```
-import config
+from letmedoit import config
 
 def convertToUpperCases(text):
     return text.upper()
@@ -21,10 +21,10 @@ config.chatGPTTransformers.append(convertToUpperCases)
 
 Another example, ChatGPT modals is currently weak to produce responses in traditional Chinese characters. When ChatGPT is asked to answer in traditional Chinese, the output is usually mixed with some simplified Chinese characters.  The following plugin ensure that all simplified Chinese characters are converted into traditional Chinese characters before they are displayed:
 
-https://github.com/eliranwong/taskwiz/tree/main/package/taskwiz/plugins/simplified%20Chinese%20to%20traditional%20Chinese.py
+https://github.com/eliranwong/letmedoit/tree/main/package/letmedoit/plugins/simplified%20Chinese%20to%20traditional%20Chinese.py
 
 ```
-import config
+from letmedoit import config
 from opencc import OpenCC
 
 def convertToTraditionalChinese(text):
@@ -36,6 +36,6 @@ def convertToTraditionalChinese(text):
 config.chatGPTTransformers.append(convertToTraditionalChinese)
 ```
 
-# More about TaskWiz AI Plugins
+# More about LetMeDoIt AI Plugins
 
-https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview
