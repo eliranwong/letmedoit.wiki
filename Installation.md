@@ -6,19 +6,19 @@ https://github.com/eliranwong/letmedoit/wiki/Install-a-Supported-Python-Version
 
 ## Install with pip
 
+We have distributed four packages for this project, they are "letmedoit", "myhand", "cybertask" and "taskwiz".
+
+To install, e.g.
+
 > pip install --upgrade letmedoit
 
 > letmedoit
 
-Alternately, you may install "myhand" for a more friendly name:
+Tips: You can [change the assistant's name](https://github.com/eliranwong/letmedoit/wiki/Change-Assistant-Name) regardless of the package you choose to install. For example, the "myhand" package is designed to showcase this flexibility.
 
-> pip install --upgrade myhand
+# Install with pip and venv
 
-> myhand
-
-Tips: You can change the assistant's name regardless of the package you choose to install. For example, the "myhand" package is designed to showcase this flexibility.
-
-# Install with pip and venv (recommended)
+Recommendation: We recommend installing the "LetMeDoIt AI" assistant with a virtual environment. This will ensure that the code execution feature can installnew packages to enhance its functionalities. By installing the assistant in a virtual environment, the installed packages will remain independent from others.
 
 ## macOS / Linux Users
 
@@ -39,6 +39,10 @@ Tips: You can change the assistant's name regardless of the package you choose t
 > pip install --upgrade letmedoit
 
 > letmedoit
+
+# Setup of Multiple Assistant on the Same Device
+
+https://github.com/eliranwong/letmedoit/wiki/Setup-of-Multiple-Assistants
 
 # Quick Quide
 
