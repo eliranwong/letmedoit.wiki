@@ -7,7 +7,7 @@ Developers may also make use of other shared utilities, such as shared methods i
 When developer mode (toggle with 'escape+d') is enabled, SharedUtil.showErrors() displays traceback output.
 
 ```
-from utils.shared_utils import SharedUtil
+from letmedoit.utils.shared_utils import SharedUtil
 
 try:
     runSomthingHere()
