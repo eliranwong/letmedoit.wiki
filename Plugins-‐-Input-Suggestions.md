@@ -14,7 +14,7 @@ For example:
 2. Add content, for example:
 
 ```
-import config
+from letmedoit import config
 
 config.inputSuggestions = config.inputSuggestions + ["Write a summary", "Write an outline", "Write a letter"]
 ```
