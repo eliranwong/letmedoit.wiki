@@ -192,6 +192,14 @@ config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["add_calendar_event"] = add_calendar_event
 ```
 
+# Passing Arguments from ChatGPT to the called functions
+
+Required and optional arguments are first specified in "functionSignature".
+
+They are passed to the called function as a dictionary.
+
+In the example above, in our plugin "[add calendar event](https://github.com/eliranwong/letmedoit/blob/main/pip/letmedoit/plugins/add%20calendar%20event.py)", required arguments are "calendar", "title", "description" and "start_time" and optional arguments are "url", "end_time" and "location".  They are first specified in "functionSignature". 
+
 # Return Value of Called Function
 
 The called function could end in several ways:
