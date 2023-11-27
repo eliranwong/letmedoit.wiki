@@ -198,6 +198,25 @@ Function calls could return either:
 
 1. Information to extend chat conversation:
 
+For example, in our plugin [integrate google searches](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/integrate%20google%20searches.py), the searched information is passed back to ChatGPT.
+
+```
+def integrate_google_searches(function_args):
+    # retrieve argument values from a dictionary
+    #print(function_args)
+    keywords = function_args.get("keywords") # required
+    config.print("Loading internet searches ...")
+    info = {}
+    for index, item in enumerate(googlesearch.search(keywords, advanced=True, num_results=config.maximumInternetSearchResults)):
+        info[f"information {index}"] = {
+            "title": item.title,
+            "url": item.url,
+            "description": item.description,
+        }
+    config.print("Loaded!\n")
+    return json.dumps(info)
+```
+
 2. Notification of function completion
 
 For example, in plugin [pronunce words](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/pronunce%20words.py), the function "pronunce_words" simply return "Finished! Speech engine closed!".
@@ -227,6 +246,10 @@ For example, in plugin "[download YouTube media](https://github.com/eliranwong/l
 ```
 
 4. Empty string
+
+Return an empty string "" if you just want to function to be executed without extending the conversation.
+
+In our plugin "[bible](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/bible.py)", the function "search_bible" returns "" after it is executed.  No further information is passed back to ChatGPT.
 
 # More about LetMeDoIt AI Plugins
 
