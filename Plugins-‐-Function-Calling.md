@@ -192,6 +192,18 @@ config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["add_calendar_event"] = add_calendar_event
 ```
 
+# Return Value of Called Function
+
+Function calls could return either:
+
+1. Information to extend chat conversation:
+
+2. Notification of function completion
+
+3. Invalid call
+
+4. Empty string
+
 # More about LetMeDoIt AI Plugins
 
 https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview
