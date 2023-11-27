@@ -20,6 +20,7 @@
 
 [Features](https://github.com/eliranwong/letmedoit/wiki/Features)<br>
 [Change Assistant Name](https://github.com/eliranwong/letmedoit/wiki/Change-Assistant-Name)<br>
+[Setup Multiple LetMeDoIt Assistants](https://github.com/eliranwong/letmedoit/wiki/Setup-of-Multiple-Assistants)<br>
 [Memory Capabilities](https://github.com/eliranwong/letmedoit/wiki/Memory-Capabilities)<br>
 [Data Visualization](https://github.com/eliranwong/letmedoit/wiki/Create-Statistical-Graphics)<br>
 [Analyze Files](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Analyze-Files)<br>
