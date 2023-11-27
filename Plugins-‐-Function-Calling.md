@@ -200,6 +200,17 @@ Function calls could return either:
 
 2. Notification of function completion
 
+For example, in plugin [pronunce words](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/pronunce%20words.py), the function "pronunce_words" simply return "Finished! Speech engine closed!".
+
+```
+def pronunce_words(function_args):
+    words = function_args.get("words") # required
+    language = function_args.get("language") # required
+    config.print("Loading speech feature ...")
+    TTSUtil.play(words, language)
+    return "Finished! Speech engine closed!"
+```
+
 3. Invalid call
 
 Return "[INVALID]" is a function is called by mistake. The original message is then passed to ChatGPT without a function call.
