@@ -10,6 +10,8 @@ Therefore, assuming you have open interpreter installed on their system, you can
 
 In case you install open-interpreter with a virtual environment different from that of LetMeDoIt AI AI, you may create a plugin to add an alias pointing "!interpreter" to its full path.
 
+Remarks: It is recommended to install letmedoit and open-interpreter in two separate virtual environments. At the time of writing, open-interpreter is using package openai < v1 whereas letmedoit is using > v1 instead. Required versions are not compatible in the same environment.
+
 For example, we have installed open interpreter in home directory "~"
 
 > cd ~
