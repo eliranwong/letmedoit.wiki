@@ -1,24 +1,24 @@
 # Change Assistant Name
 
-From version 1.3.0 and on, you can change assistant name from TaskWiz AI or MyHand Bot to a name of your choice.
+From version 1.3.0 and on, you can change assistant name from LetMeDoIt AI or MyHand Bot to a name of your choice.
 
 To make a change:
 
-1. Enter a blank entry to launch TaskWiz action menu
+1. Enter a blank entry to launch LetMeDoIt action menu
 
 2. Select "change assistant name"
 
-![change_assistant_name](https://github.com/eliranwong/taskwiz/assets/25262722/f61de021-8ee7-49d2-8c53-a64fc795c2b7)
+![change_assistant_name](https://github.com/eliranwong/letmedoit/assets/25262722/f61de021-8ee7-49d2-8c53-a64fc795c2b7)
 
-# Having Multiple TaskWiz Assistants of Different Names
+# Having Multiple LetMeDoIt Assistants of Different Names
 
-![different_memore_stores](https://github.com/eliranwong/taskwiz/assets/25262722/fba1a351-18f6-4f13-9f43-b954fff081b2)
+![different_memore_stores](https://github.com/eliranwong/letmedoit/assets/25262722/fba1a351-18f6-4f13-9f43-b954fff081b2)
 
 What is the purpose of having multiple assistants with different names installed
  on the same device?
 
 1. Specialization: Each assistant can be designed and trained to excel in 
-specific tasks or domains. For example, TaskWiz can be specialized in executing 
+specific tasks or domains. For example, LetMeDoIt can be specialized in executing 
 commands and performing system-level tasks, while MyHand Bot can be specialized 
 in natural language processing and conversation-based tasks. This specialization
 allows each assistant to handle its designated tasks more efficiently and 
@@ -32,7 +32,7 @@ when interacting with each assistant.
 3. Multitasking: With multiple assistants installed, you can assign different 
 tasks to different assistants simultaneously. This enables you to perform 
 multiple tasks at once without overburdening a single assistant. For example, 
-you can ask TaskWiz to execute a code snippet while simultaneously asking MyHand
+you can ask LetMeDoIt to execute a code snippet while simultaneously asking MyHand
 Bot to search for information on the internet.
 
 4. Scalability: Installing multiple assistants provides scalability options. You
@@ -72,7 +72,7 @@ each assistant in a separate environment.
 
 > python3 -m venv myhand
 
-> python3 -m venv taskwiz
+> python3 -m venv letmedoit
 
 > source myhand/bin/activate
 
@@ -82,11 +82,11 @@ each assistant in a separate environment.
 
 > deactivate
 
-> source taskwiz/bin/activate
+> source letmedoit/bin/activate
 
-> pip install --upgrade taskwiz
+> pip install --upgrade letmedoit
 
-> taskwiz
+> letmedoit
 
 > deactivate
 
@@ -98,11 +98,11 @@ Remarks: Desktop shortcuts are created on when assistants are first launched.
 
 > source eliran/bin/activate
 
-> pip install taskwiz
+> pip install letmedoit
 
-> taskwiz
+> letmedoit
 
-1. Enter a blank entry to launch TaskWiz action menu
+1. Enter a blank entry to launch LetMeDoIt action menu
 
 2. Select "change assistant name"
 
