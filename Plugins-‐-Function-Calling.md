@@ -194,9 +194,9 @@ config.chatGPTApiAvailableFunctions["add_calendar_event"] = add_calendar_event
 
 # Return Value of Called Function
 
-Function calls could return either:
+The called function could end in several ways:
 
-1. Information to extend chat conversation:
+1. Return information to extend chat conversation:
 
 For example, in our plugin [integrate google searches](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/integrate%20google%20searches.py), the searched information is passed back to ChatGPT.
 
@@ -217,7 +217,7 @@ def integrate_google_searches(function_args):
     return json.dumps(info)
 ```
 
-2. Notification of function completion
+2. Return a notification about the completion of executing the function
 
 For example, in plugin [pronunce words](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/pronunce%20words.py), the function "pronunce_words" simply return "Finished! Speech engine closed!".
 
@@ -230,7 +230,7 @@ def pronunce_words(function_args):
     return "Finished! Speech engine closed!"
 ```
 
-3. Invalid call
+3. Ignore the call if the function is called by mistake
 
 Return "[INVALID]" is a function is called by mistake. The original message is then passed to ChatGPT without a function call.
 
@@ -245,7 +245,7 @@ For example, in plugin "[download YouTube media](https://github.com/eliranwong/l
             return "[INVALID]"
 ```
 
-4. Empty string
+4. Return an empty string
 
 Return an empty string "" if you just want to function to be executed without extending the conversation.
 
