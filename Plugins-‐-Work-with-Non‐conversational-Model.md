@@ -1,15 +1,16 @@
 # Plugins - Work with Non-conversational Model
 
-TaskWiz AI main UI is based on conversational models, e.g. gpt-3, gpt-4.
+LetMeDoIt AI main UI is based on conversational models, e.g. gpt-3, gpt-4.
 
-Developers can utilise [function calls in plugins](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Function-Calling) to work with non-conversational models.
+Developers can utilise [function calls in plugins](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Function-Calling) to work with non-conversational models.
 
 # For example - Generate Image with DALL-E-3
 
-In our plugin "[create images](https://github.com/eliranwong/taskwiz/blob/main/package/taskwiz/plugins/create%20images.py)", we utilise a function call to pass the prompt to work with DALL-E-3 for image generation.
+In our plugin "[create images](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/create%20images.py)", we utilise a function call to pass the prompt to work with DALL-E-3 for image generation.
 
 ```
-import config, json, openai, os
+from letmedoit import config
+import json, openai, os
 from base64 import b64decode
 from utils.shared_utils import SharedUtil
 from openai import OpenAI
@@ -77,8 +78,8 @@ config.chatGPTApiAvailableFunctions["generate_image"] = generate_image
 
 # Related Post
 
-[Plugin - anaylze image](https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Analyze-Images)
+[Plugin - anaylze image](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Analyze-Images)
 
 # More about taskWiz AI Plugins
 
-https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview
