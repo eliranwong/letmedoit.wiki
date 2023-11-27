@@ -202,6 +202,19 @@ Function calls could return either:
 
 3. Invalid call
 
+Return "[INVALID]" is a function is called by mistake. The original message is then passed to ChatGPT without a function call.
+
+For example, in plugin "[download YouTube media](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/download%20youtube%20media.py)", the function "download_youtube_media" return "[INVALID]" if the given url is not a valid YouTube link.
+
+```
+        if is_youtube_url(url):
+            ...
+            return "Finished! Youtube downloader closed!"
+        else:
+            config.print("invalid link given")
+            return "[INVALID]"
+```
+
 4. Empty string
 
 # More about LetMeDoIt AI Plugins
