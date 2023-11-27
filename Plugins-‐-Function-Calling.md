@@ -198,7 +198,19 @@ Required and optional arguments are first specified in "functionSignature".
 
 They are passed to the called function as a dictionary.
 
-In the example above, in our plugin "[add calendar event](https://github.com/eliranwong/letmedoit/blob/main/pip/letmedoit/plugins/add%20calendar%20event.py)", required arguments are "calendar", "title", "description" and "start_time" and optional arguments are "url", "end_time" and "location".  They are first specified in "functionSignature". 
+In the example above, in "[add calendar event](https://github.com/eliranwong/letmedoit/blob/main/pip/letmedoit/plugins/add%20calendar%20event.py)", required arguments are "calendar", "title", "description" and "start_time" and optional arguments are "url", "end_time" and "location".  They are first specified in "functionSignature", then passed to the function "add_calendar_event" as a dictionary "function_args".  The arguments are then handled in the called function:
+
+```
+def add_calendar_event(function_args):
+    calendar = function_args.get("calendar") # required
+    title = function_args.get("title") # required
+    description = function_args.get("description") # required
+    url = function_args.get("url", "") # optional
+    start_time = function_args.get("start_time") # required
+    end_time = function_args.get("end_time", "") # optional
+    location = function_args.get("location", "") # optional
+    ...
+```
 
 # Return Value of Called Function
 
