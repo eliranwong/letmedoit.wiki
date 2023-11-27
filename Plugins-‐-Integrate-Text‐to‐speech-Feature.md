@@ -12,8 +12,8 @@ TTSUtil.play("你好！", "zh")
 
 Read our plugin "pronunce words" at
 
-https://github.com/eliranwong/taskwiz/tree/main/package/taskwiz/plugins/pronunce%20words.py
+https://github.com/eliranwong/letmedoit/tree/main/package/letmedoit/plugins/pronunce%20words.py
 
-# More about TaskWiz AI Plugins
+# More about LetMeDoIt AI Plugins
 
-https://github.com/eliranwong/taskwiz/wiki/Plugins-%E2%80%90-Overview
+https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview
