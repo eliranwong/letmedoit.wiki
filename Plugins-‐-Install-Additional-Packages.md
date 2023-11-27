@@ -8,7 +8,7 @@ For example, in plugin "[simplified Chinese to traditional Chinese](https://gith
 try:
     from opencc import OpenCC
 except:
-    from utils.install import *
+    from letmedoit.utils.install import *
     installmodule(f"--upgrade opencc")
 ```
 
