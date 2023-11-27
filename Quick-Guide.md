@@ -1,16 +1,16 @@
 # Quick Start
 
-Double-click the desktop shortcut created when TaskWiz is first launched.
+Double-click the desktop shortcut created when LetMeDoIt is first launched.
 
 Alternately, run in terminal:
 
-> taskwiz
+> letmedoit
 
 When virtual environment is applied, e.g.
 
-> source taskwiz/bin/activate
+> source letmedoit/bin/activate
 
-> taskwiz
+> letmedoit
 
 # Quick Operations
 
@@ -38,7 +38,7 @@ Alternately, switch between single and multiline input by pressing "ctrl+l"
 
 In multiline input, press "escape+enter" to complete an entry.
 
-If you like our built-in text editor "eTextEdit", you may edit your entry by pressing "ctrl+o".  After you finish editing, press "ctrl+s" to save and "ctrl+q" to return to TaskWiz AI.
+If you like our built-in text editor "eTextEdit", you may edit your entry by pressing "ctrl+o".  After you finish editing, press "ctrl+s" to save and "ctrl+q" to return to LetMeDoIt AI.
 
 # Enhanced Code Execution
 
@@ -72,7 +72,7 @@ Alternately, use our full-featured integrated system command prompt by pressing 
 
 > .system
 
-![system_command_prompt](https://github.com/eliranwong/taskwiz/assets/25262722/3ddd1987-0304-4ee3-ab06-49ef5d2a65de)
+![system_command_prompt](https://github.com/eliranwong/letmedoit/assets/25262722/3ddd1987-0304-4ee3-ab06-49ef5d2a65de)
 
 # Special Entries
 
@@ -88,6 +88,6 @@ Tips: enter "[" to display related input suggestions
 
 You can manually upgrade by running:
 
-> pip install --upgrade taskwiz
+> pip install --upgrade letmedoit
 
-You can also enable [Automatic Upgrade Option](https://github.com/eliranwong/taskwiz/wiki/Automatic-Upgrade-Option)
+You can also enable [Automatic Upgrade Option](https://github.com/eliranwong/letmedoit/wiki/Automatic-Upgrade-Option)
