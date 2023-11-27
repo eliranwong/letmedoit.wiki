@@ -34,7 +34,7 @@ In our plugin "[edit text](https://github.com/eliranwong/letmedoit/tree/main/pac
 ```
 from letmedoit import config
 import os, re, sys
-from utils.shared_utils import SharedUtil
+from letmedoit.utils.shared_utils import SharedUtil
 
 # persistent
 # users can customise 'textEditor' and 'textFileExtensions' in config.py
@@ -88,7 +88,7 @@ In our plugin "[add calendar event](https://github.com/eliranwong/letmedoit/blob
 ```
 from letmedoit import config
 import datetime
-from utils.shared_utils import SharedUtil
+from letmedoit.utils.shared_utils import SharedUtil
 import urllib.parse
 
 def add_calendar_event(function_args):
