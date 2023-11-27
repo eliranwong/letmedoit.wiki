@@ -1,1 +1,1 @@
-[Website](https://taskwiz.ai) [Installation](https://github.com/eliranwong/taskwiz/wiki/Installation) [Source Code](https://github.com/eliranwong/taskwiz) [Documentation](https://github.com/eliranwong/taskwiz/wiki) [Support Us](https://www.paypal.me/MarvelBible)
+[Website](https://letmedoit.ai) [Installation](https://github.com/eliranwong/letmedoit/wiki/Installation) [Source Code](https://github.com/eliranwong/letmedoit) [Documentation](https://github.com/eliranwong/letmedoit/wiki) [Support Us](https://www.paypal.me/MarvelBible)
