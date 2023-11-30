@@ -15,6 +15,7 @@
 [Command Execution](https://github.com/eliranwong/letmedoit/wiki/Command-Execution)<br>
 [Developer Option](https://github.com/eliranwong/letmedoit/wiki/Developer-Option)<br>
 [Save Chart Content Locally](https://github.com/eliranwong/letmedoit/wiki/Save-Chart-Content-Locally)<br>
+[Work with Text Selection on macOS](https://github.com/eliranwong/letmedoit/wiki/Read-Selected-Text-and-Launch-LetMeDoIt-AI-on-macOS)<br>
 
 # Selective Features
 
