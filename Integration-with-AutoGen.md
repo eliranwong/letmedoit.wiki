@@ -4,19 +4,19 @@ We have created a few interactive chat powered by AutoGen, "AutoGen Assistant", 
 
 To launch "AutoGen Assistant" from LetMeDoIt AI, run:
 
-> !autogen
+> !autoassist
 
 To launch "AutoGen Retriever" from LetMeDoIt AI, run:
 
-> !retriever
+> !autoretriever
 
 To launch "AutoGen Teachable" from LetMeDoIt AI, run:
 
-> !teachable
+> !autoteachable
 
 To launch "AutoGen Math" from LetMeDoIt AI, run:
 
-> !math
+> !automath
 
 Tips: Enter "!" to get related input suggestion
 
