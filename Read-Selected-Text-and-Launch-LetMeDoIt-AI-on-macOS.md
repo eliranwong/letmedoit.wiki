@@ -25,7 +25,7 @@ osascript -e 'tell application "Terminal" to do script "~/apps/letmedoit/bin/pyt
 osascript -e 'tell application "Terminal" to activate'
 ```
 
-Remarks: Change the python path "~/apps/letmedoit/bin/python3" and the LetMeDoIt AI path "~/apps/letmedoit/lib/python3.10/site-packages/letmedoit/main.py" to your own one if you install them in other locations.
+Remarks: Change the python path "\~/apps/letmedoit/bin/python3" and the LetMeDoIt AI path "\~/apps/letmedoit/lib/python3.10/site-packages/letmedoit/main.py" to your own one if you install them in other locations.
 
 7. Save the workflow by giving it a name, such as "LetMeDoIt AI".
 
