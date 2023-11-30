@@ -22,7 +22,7 @@ Remarks: Change the python path "\~/apps/letmedoit/bin/python3" and the LetMeDoI
 
 4. Run "chmod +x ~/letmedoit.sh"
 
-5. Launch "Settubgs"
+5. Launch "Settings"
 
 6. Go to "Keyboard" > "Keyboard Shortcuts" > "View and Customise Shortcuts" > "Custom Shortcuts"
 
