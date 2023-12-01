@@ -4,6 +4,8 @@ LetMeDoIt AI is now equipped with an auto-healing feature for Python code. It is
 
 The auto-heal feature enables LetMeDoIt AI to automatically fix broken Python code if it was not executed properly. It is helpful to have auto-correction for code when a task fails to execute.
 
+![code_management](https://github.com/eliranwong/myhand/assets/25262722/fc6c4527-cf0b-47fe-b1e6-3047baf4eb86)
+
 # Customise maximum number of auto-heal attempts
 
 To customise:
