@@ -39,13 +39,15 @@ There are different ways to set up multiple assistant, below is one of the examp
 
 3. Activate each environment to install a "LetMeDoIt AI" assistant
 
-> source myhand/bin/activate
-
 > source letmedoit/bin/activate
 
 > pip install --upgrade letmedoit
 
 > letmedoit
+
+> deactivate
+
+> source myhand/bin/activate
 
 > pip install --upgrade myhand
 
@@ -59,7 +61,9 @@ There are different ways to set up multiple assistant, below is one of the examp
 
 > cybertask
 
-> source cybertask/bin/activate
+> deactivate
+
+> source taskwiz/bin/activate
 
 > pip install --upgrade taskwiz
 
