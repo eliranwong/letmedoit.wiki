@@ -80,7 +80,9 @@ Alternately, use our full-featured integrated system command prompt by pressing 
 
 [NO_FUNCTION_CALL] - run without function call even function call is enabled
 
-[CALL \<function\>] - call a particular function
+[CALL_\<function\>] - call a particular function, e.g.
+
+> Convert "Hello.docx" into pdf format [CALL_execute_python_code]
 
 Tips: enter "[" to display related input suggestions
 
