@@ -28,18 +28,26 @@
 
 Take Ubuntu as an example:
 
-1. Launch "Settings"
+When it is launch in the first time, LetMeDoIt AI creates a script to work with xsel for text selection. The script is saved in:
 
-2. Go to "Keyboard" > "Keyboard Shortcuts" > "View and Customise Shortcuts" > "Custom Shortcuts"
+> ~/letmedoit/LetMeDoIT
 
-3. Select "+" to add a custom shortcut and enter the following information:
+Install xsel and set up keyboard shortcut to work text selection:
+
+1. sudo apt install xsel
+
+2. Launch "Settings"
+
+3. Go to "Keyboard" > "Keyboard Shortcuts" > "View and Customise Shortcuts" > "Custom Shortcuts"
+
+4. Select "+" to add a custom shortcut and enter the following information:
 
 ```
 Name: LetMeDoIt AI
-Command: /usr/bin/gnome-terminal --command ~/letmedoit/letmedoit.sh
+Command: /usr/bin/gnome-terminal --command ~/letmedoit/LetMeDoIT
 Shortcut: Ctrl + Alt + L
 ```
 
 ![shortcut_on_ubuntu](https://github.com/eliranwong/letmedoit/assets/25262722/61010282-bc25-4275-8794-ef51ac415a71)
 
-4. Select text in a third-party application and press 'Ctrl+Alt+L'
+5. Select text in a third-party application and press 'Ctrl+Alt+L'
