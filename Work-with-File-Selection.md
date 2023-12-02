@@ -32,6 +32,6 @@ Take Ubuntu as an example:
 
 1. Select a file or folder
 
-2. Right-click and select "Scripts" > "LetMeDoIt AI"
+2. Right-click and select "Scripts" > "LetMeDoIt"
 
 ![work_with_file_selection](https://github.com/eliranwong/letmedoit/assets/25262722/e418624d-400b-49d7-bf50-17dd2b7601da)
