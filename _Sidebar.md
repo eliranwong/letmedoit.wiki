@@ -15,8 +15,8 @@
 [Command Execution](https://github.com/eliranwong/letmedoit/wiki/Command-Execution)<br>
 [Developer Option](https://github.com/eliranwong/letmedoit/wiki/Developer-Option)<br>
 [Save Chart Content Locally](https://github.com/eliranwong/letmedoit/wiki/Save-Chart-Content-Locally)<br>
-[Work with Text Selection on macOS](https://github.com/eliranwong/letmedoit/wiki/Read-Selected-Text-and-Launch-LetMeDoIt-AI-on-macOS)<br>
-[Work with Text Selection on Linux](https://github.com/eliranwong/letmedoit/wiki/Read-Selected-Text-and-Launch-LetMeDoIt-AI-on-Linux)
+[Work with Text Selection](https://github.com/eliranwong/letmedoit/wiki/Work-with-Text-Selection)<br>
+[Work with File Selection](https://github.com/eliranwong/letmedoit/wiki/Work-with-File-Selection)<br>
 
 # Selective Features
 
