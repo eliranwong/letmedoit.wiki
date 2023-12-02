@@ -271,6 +271,37 @@ Return an empty string "" if you just want to function to be executed without ex
 
 In our plugin "[bible](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/bible.py)", the function "search_bible" returns "" after it is executed.  No further information is passed back to ChatGPT.
 
+# Use of config.tempContent
+
+Use config.tempContent to add context to the conversation messages even an empty string is returned by a function.
+
+```
+def analyze_images(function_args):
+    query = function_args.get("query") # required
+    files = function_args.get("files") # required
+...
+...
+...
+    if content:
+        content.insert(0, {"type": "text", "text": query,})
+        #print(content)
+        try:
+            response = OpenAI().chat.completions.create(
+                model="gpt-4-vision-preview",
+                messages=[
+                    {
+                    "role": "user",
+                    "content": content,
+                    }
+                ],
+                max_tokens=4096,
+            )
+            answer = response.choices[0].message.content
+            config.print(answer)
+            config.tempContent = answer
+            return ""
+```
+
 # More about LetMeDoIt AI Plugins
 
 https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview
