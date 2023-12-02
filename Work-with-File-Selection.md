@@ -4,6 +4,8 @@ You can work with file or folder selection and launch LetMeDoIt AI with the sele
 
 # macOS Users
 
+<img width="474" alt="macOS_service1" src="https://github.com/eliranwong/letmedoit/assets/25262722/8e26c3b7-fdea-4b4b-87a8-d720f2980f63">
+
 1. Select a file or folder
 
 2. Select Service from "Finder" application menu
@@ -23,3 +25,13 @@ You can work with file or folder selection and launch LetMeDoIt AI with the sele
 <img width="827" alt="file_selection_shortcut" src="https://github.com/eliranwong/letmedoit/assets/25262722/306d2a1e-214b-4e67-a54f-ecae4a1fafe6">
 
 4. Change the kind binding to launch "LetMeDoIt Files" service
+
+# Linux
+
+Take Ubuntu as an example:
+
+1. Select a file or folder
+
+2. Right-click and select "Scripts" > "LetMeDoIt AI"
+
+![work_with_file_selection](https://github.com/eliranwong/letmedoit/assets/25262722/e418624d-400b-49d7-bf50-17dd2b7601da)
