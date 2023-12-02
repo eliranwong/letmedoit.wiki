@@ -38,7 +38,7 @@ Take Ubuntu as an example:
 
 ```
 Name: LetMeDoIt AI
-Command: /usr/bin/gnome-terminal --command ~/letmedoit.sh
+Command: /usr/bin/gnome-terminal --command ~/letmedoit/letmedoit.sh
 Shortcut: Ctrl + Alt + L
 ```
 
