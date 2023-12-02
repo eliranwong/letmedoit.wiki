@@ -281,6 +281,12 @@ When a function returns an empty string, it means that no additional information
 Take our plugin "[analyze images](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/analyze%20images.py)" as an example. The "analyze_images" function returns an empty string after it is executed, which means the conversation with ChatGPT will not be extended. However, we 
 still want to add the image analysis result to the message chain so that users can refer to it in later conversations. In this case, we store the analysis result in `config.tempContent`, which is then picked up by the main program and added to the message chain for further reference.
 
+For example, after instructing LetMeDoIt AI to describe an image, the user can refer to the description later to request new changes.
+
+> Describe the image in details
+
+> Change the background color to green
+
 ```
 def analyze_images(function_args):
     query = function_args.get("query") # required
