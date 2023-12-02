@@ -30,6 +30,8 @@ You can work with file or folder selection and launch LetMeDoIt AI with the sele
 
 Take Ubuntu as an example:
 
+When LetMeDoIt AI is launched in the first time, a nautilus script is created to work with file selection. Simply follow the following step to use it.
+
 1. Select a file or folder
 
 2. Right-click and select "Scripts" > "LetMeDoIt"
