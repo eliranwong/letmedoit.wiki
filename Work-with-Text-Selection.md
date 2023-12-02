@@ -1,10 +1,8 @@
 # Work with Text Selection
 
-<img width="844" alt="macOS_service2" src="https://github.com/eliranwong/letmedoit/assets/25262722/5253fe8d-00ee-4885-ad85-7f5a2b0d62d5">
-
 # macOS Users
 
-<img width="474" alt="macOS_service1" src="https://github.com/eliranwong/letmedoit/assets/25262722/8e26c3b7-fdea-4b4b-87a8-d720f2980f63">
+<img width="844" alt="macOS_service2" src="https://github.com/eliranwong/letmedoit/assets/25262722/5253fe8d-00ee-4885-ad85-7f5a2b0d62d5">
 
 1. Select text in a third party application, "Microsoft Word" in this example
 
