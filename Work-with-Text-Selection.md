@@ -1,6 +1,6 @@
 # Work with Text Selection
 
-You can work with text selection and launch LetMeDoIt AI with the selected text as the default entry.
+<img width="844" alt="macOS_service2" src="https://github.com/eliranwong/letmedoit/assets/25262722/5253fe8d-00ee-4885-ad85-7f5a2b0d62d5">
 
 # macOS Users
 
@@ -30,8 +30,18 @@ You can work with text selection and launch LetMeDoIt AI with the selected text 
 
 Take Ubuntu as an example:
 
-1. Select a file or folder
+1. Launch "Settings"
 
-2. Right-click and select "Scripts" > "LetMeDoIt"
+2. Go to "Keyboard" > "Keyboard Shortcuts" > "View and Customise Shortcuts" > "Custom Shortcuts"
 
-![work_with_file_selection](https://github.com/eliranwong/letmedoit/assets/25262722/e418624d-400b-49d7-bf50-17dd2b7601da)
+3. Select "+" to add a custom shortcut and enter the following information:
+
+```
+Name: LetMeDoIt AI
+Command: /usr/bin/gnome-terminal --command ~/letmedoit.sh
+Shortcut: Ctrl + Alt + L
+```
+
+![shortcut_on_ubuntu](https://github.com/eliranwong/letmedoit/assets/25262722/61010282-bc25-4275-8794-ef51ac415a71)
+
+4. Select text in a third-party application and press 'Ctrl+Alt+L'
