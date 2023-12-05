@@ -1,6 +1,18 @@
 # Integration with AutoGen
 
-We have created a few interactive chat powered by AutoGen, "AutoGen Assistant", "AutoGen Retriever" "Autogen Teachable", and "Autogen Math"
+We have created a few interactive chat powered by AutoGen:
+
+* "AutoGen Assistant": a simple chat to run task with AutoGen assistant
+
+* "AutoGen Retriever": a simple chat to extract information from documents
+
+* "Autogen Teachable": a simple chat to interact with AutoGen teachable
+
+* "Autogen Math": a simple math chat
+
+* "AutoGen Agent Builder": build a group of AI assistants to accomplish a task
+
+# Standalone CLI options:
 
 To launch "AutoGen Assistant" from LetMeDoIt AI, run:
 
@@ -17,6 +29,24 @@ To launch "AutoGen Teachable" from LetMeDoIt AI, run:
 To launch "AutoGen Math" from LetMeDoIt AI, run:
 
 > !automath
+
+To launch "AutoGen Agent Builder" from LetMeDoIt AI, run:
+
+> autobuilder
+
+> autobuilder -h
+
+> autobuilder "write a dummpy PySide6 app" # specify a task
+
+> autobuilder -c "saved_building_config.json" # load saved building config file
+
+> autobuilder -a 5 # specify the maximum number of agents
+
+> autobuilder -r 12 # specify the maximum round of group chat
+
+> autobuilder -o true # enable OpenAI Assistant API
+
+> autobuilder -o false # disable OpenAI Assistant API
 
 Tips: Enter "!" to get related input suggestion
 
