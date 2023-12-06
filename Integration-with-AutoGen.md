@@ -48,7 +48,7 @@ To launch "AutoGen Agent Builder" from LetMeDoIt AI, run:
 
 > autobuilder -o false # disable OpenAI Assistant API
 
-Tips: Enter "!" to get related input suggestion
+Tips: Enter "!auto" to get related input suggestion
 
 # Screenshots
 
