@@ -14,41 +14,51 @@ We have created a few interactive chat powered by AutoGen:
 
 # Standalone CLI options:
 
+You can launch the following cli options directly from a LetMeDoIt prompt:
+
 To launch "AutoGen Assistant" from LetMeDoIt AI, run:
 
 > !autoassist
 
-To launch "AutoGen Retriever" from LetMeDoIt AI, run:
+To launch "AutoGen Retriever" from LetMeDoIt AI:
 
 > !autoretriever
 
-To launch "AutoGen Teachable" from LetMeDoIt AI, run:
+To launch "AutoGen Teachable" from LetMeDoIt AI:
 
 > !autoteachable
 
-To launch "AutoGen Math" from LetMeDoIt AI, run:
+To launch "AutoGen Math" from LetMeDoIt AI:
 
 > !automath
 
-To launch "AutoGen Agent Builder" from LetMeDoIt AI, run:
+To launch "AutoGen Agent Builder" from LetMeDoIt AI:
 
-> autobuilder
+> !autobuilder
 
-> autobuilder -h
+> !autobuilder -h
 
-> autobuilder "write a dummpy PySide6 app" # specify a task
+> !autobuilder "write a dummpy PySide6 app" # specify a task
 
-> autobuilder -c "saved_building_config.json" # load saved building config file
+> !autobuilder -c "saved_building_config.json" # load saved building config file
 
-> autobuilder -a 5 # specify the maximum number of agents
+> !autobuilder -a 5 # specify the maximum number of agents
 
-> autobuilder -r 12 # specify the maximum round of group chat
+> !autobuilder -r 12 # specify the maximum round of group chat
 
-> autobuilder -o true # enable OpenAI Assistant API
+> !autobuilder -o true # enable OpenAI Assistant API
 
-> autobuilder -o false # disable OpenAI Assistant API
+> !autobuilder -o false # disable OpenAI Assistant API
 
 Tips: Enter "!auto" to get related input suggestion
+
+# Integrated Plugins
+
+We have integrated AutoGen functionalities in two plugins:
+
+* [build agents](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/build%20agents.py) - create a team of AI assistants to accomplish a task
+
+* [analyze files](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/analyze%20files.py) - retrieve information from a file or directory
 
 # Screenshots
 
