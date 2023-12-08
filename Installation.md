@@ -34,6 +34,14 @@ Recommendation: We recommend installing the "LetMeDoIt AI" assistant with a virt
 
 Remarks: On Windows, Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
 
+1. Download Visual Studio Installer from https://visualstudio.microsoft.com/visual-cpp-build-tools/
+
+2. Install "Desktop development with C++
+
+<img width="960" alt="image" src="https://github.com/eliranwong/letmedoit/assets/25262722/8ebfb7cb-b4f8-45d7-8031-e355ba9f2474">
+
+3. Launch terminal application to install python package "letmedoit"
+
 > python -m venv letmedoit
 
 > .\letmedoit\Scripts\activate
