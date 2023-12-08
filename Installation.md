@@ -32,6 +32,8 @@ Recommendation: We recommend installing the "LetMeDoIt AI" assistant with a virt
 
 ## Windows Users
 
+Remarks: On Windows, Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
+
 > python -m venv letmedoit
 
 > .\letmedoit\Scripts\activate
