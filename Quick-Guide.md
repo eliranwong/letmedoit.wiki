@@ -52,7 +52,7 @@ print("Hello World!")<br>
 
 # Run System Command Directly
 
-Start with your entry with "!", e.g.:
+Prefix system commands with "!", e.g.:
 
 > !ls
 
