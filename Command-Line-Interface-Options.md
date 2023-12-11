@@ -12,6 +12,8 @@
 
 ## More
 
+<img width="994" alt="Screenshot 2023-12-11 at 10 46 22" src="https://github.com/eliranwong/letmedoit/assets/25262722/735844c4-30f1-43a4-899f-39b6a062aa3e">
+
 > letmedoit -h # display command line options
 
 > letmedoit "Hi!" # launch LetMeDoIt AI with default entry "Hi!"
