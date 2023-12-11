@@ -12,29 +12,23 @@ It is helpful to have auto-correction for code when a task fails to execute.
 
 # Examples
 
-Command execution helps:
+Command execution enables you to:
 
-1. to get the requested information, e.g.
+1. Retrieve the requested information from your device, e.g.
 
-> tell me the current time
+> list all my files
 
-2. to execute computing tasks on local device, e.g.
+2. Perform computing tasks on your device, e.g.
 
-> go to my Desktop
+> prefix all files located in "my_folder" with the current date
 
-> list all files with names started with "Screenshot"
+3. Interact with third-party applications, e.g.
 
-> delete them
+> play "my_recordings" with VLC player
 
-3. to interact with third-party applications, e.g.
+4. Construct anything that system commands and Python libraries are capable of executing, e.g.
 
-> open "my_music.mp3" with VLC player
-
-> open Safari and search for "ChatGPT"
-
-4. to interact with os assistant, e.g.
-
-> open Siri
+> join "one.mp3" and "two.mp3" into a single mp3 file
 
 # Disclaimer
 
@@ -43,34 +37,6 @@ Please be aware that LetMeDoIt AI is a virtual assistant that has the ability to
 The developer of LetMeDoIt AI cannot be held liable for any negative impact or consequences that may occur as a result of using the command execution feature inappropriately or without proper knowledge and understanding. It is recommended that you exercise caution and ensure you fully understand the implications of the commands you request LetMeDoIt AI to execute.
 
 By using the command execution feature of LetMeDoIt AI, you acknowledge and accept full responsibility for any potential risks or consequences that may arise from the execution of these commands.
-
-# Two Command Execution Mode
-
-LetMeDoIt AI has two modes of command execution, "enhanced" and "auto". The major difference between the two modes is that the "enhanced" mode always prioritizes command execution over a chat response.
-
-In the "enhanced" mode, command execution is given the highest priority. Whenever a user enters a request, LetMeDoIt AI screens for available commands and executes them if possible. This ensures that commands are executed promptly.
-
-In the "auto" mode, ChatGPT automatically decides whether command execution may be helpful. This means that LetMeDoIt AI uses its internal intelligence to determine if executing a command can provide assistance or additional information to the user.
-
-These two levels of command execution allow LetMeDoIt AI to effectively respond to user requests, both through chat-based interactions and by executing relevant commands when appropriate.
-
-## How to Change Command Execution Mode?
-
-To make a change:
-
-1. enter a "blank" entry, by pressing the "Enter" key
-
-2. select "change command execution mode
-
-3. select either "enhanced" or "auto"
-
-4. click "ok"
-
-<img width="705" alt="execution_mode" src="https://github.com/eliranwong/letmedoit/assets/25262722/ba016de2-dfeb-4508-a168-38e84bfe08ef">
-
-## Tips! Quick Swap between "Enhanced" and "Auto" Modes
-
-You can use keyboard shortcuts, "ctrl + e", to quickly swap between the "enhanced" and the "auto modes.
 
 # Confirmation Prompt Options for Command Execution
 
