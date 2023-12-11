@@ -1,24 +1,8 @@
 # Command Line Interface Options
 
+## Basic
+
 > letmedoit # launch LetMeDoIt AI
-
-> letmedoit "Hi!" # launch LetMeDoIt AI with default entry "Hi!"
-
-> letmedoit -r "Hi!" # launch LetMeDoIt AI and run default entry "Hi!"
-
-> etextedit # launched built-in text editor eTextEdit
-
-> etextedit "file.txt" # open "file.txt" with built-in text editor eTextEdit
-
-> autoassist # launch a simple chat built on "AutoGen Assistant"
-
-> automath # launch a simple chat built on "AutoGen MathChat"
-
-> autoretriever # launch a simple chat built on "AutoGen Retriever"
-
-> autoteachable # launch a simple chat built on "AutoGen Teachable"
-
-More ...
 
 > myhand # launch "MyHand Bot" if package "myhand" is installed
 
@@ -26,4 +10,45 @@ More ...
 
 > taskwiz # launch "TaskWiz AI" if package "taskwiz" is installed
 
-Remarks: "myhand", "cybertask" and "taskwiz" support the same arguments as "letmedoit"
+## More
+
+> letmedoit -h # display command line options
+
+> letmedoit "Hi!" # launch LetMeDoIt AI with default entry "Hi!"
+
+> letmedoit -r "Hi!" # launch LetMeDoIt AI and run default entry "Hi!"
+
+> letmedoit -f 'test.txt' # read file 'test.txt' as default entry
+
+> letmedoit -rf 'test.txt' # read file 'test.txt' as default entry and run
+
+> letmedoit -c "Let me Translate" -r "hello" # use -c flag to specify a predefined context
+
+> letmedoit -i false # launch LetMeDoIt AI with ip information excluded from system message
+
+> letmedoit -u false # launch LetMeDoIt AI without automatic update
+
+> letmedoit -n true # launch LetMeDoIt AI without initial completion check
+
+Remarks: "letmedoit", "myhand", "cybertask" and "taskwiz" support the same options listed above
+
+## Built-in text editor
+
+> etextedit # launched built-in text editor eTextEdit
+
+> etextedit "file.txt" # open "file.txt" with built-in text editor eTextEdit
+
+## Integrated AutoGen Assistants
+
+> autoassist # launch "AutoGen Assistant"
+
+> automath # launch "AutoGen MathChat"
+
+> autoretriever # launch "AutoGen Retriever"
+
+> autoteachable # launch "AutoGen Teachable"
+
+> autobuilder # launch "AutoGen Agent Builder"
+
+Read more about AutoGen Integration at: https://github.com/eliranwong/letmedoit/wiki/Integration-with-AutoGen
+
