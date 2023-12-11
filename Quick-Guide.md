@@ -1,5 +1,7 @@
 # Quick Start
 
+# Launch LetMeDoIt AI
+
 Double-click the desktop shortcut created when LetMeDoIt is first launched.
 
 Alternately, run in terminal:
@@ -11,6 +13,12 @@ When virtual environment is applied, e.g.
 > source letmedoit/bin/activate
 
 > letmedoit
+
+# Prompt Interface
+
+Simply enter your request in the prompt interface.
+
+<img width="857" alt="prompt" src="https://github.com/eliranwong/letmedoit/assets/25262722/cbf63cf3-29ec-4c75-9c6f-b08f5ea4f5b1">
 
 # CLI Options
 
