@@ -12,6 +12,10 @@ When virtual environment is applied, e.g.
 
 > letmedoit
 
+# CLI Options
+
+https://github.com/eliranwong/letmedoit/wiki/Command-Line-Interface-Options
+
 # Quick Actions
 
 * Enter "" (blank entry) to change open action menu
@@ -34,25 +38,35 @@ You can also use our built-in text editor "eTextEdit" to edit your entry by pres
 
 # Run Python Code Directly
 
-Simply enter python script and run, e.g.:
+You can enter python codes directly into LetMeDoIt prompts.
 
-> print("Hello World!")
+To evaluate, e.g.
+
+> 1 + 1
+
+> config.currentMessages
+
+To execute a python script, e.g.:
+
+> import pendulum; print(pendulum.now().to_date_string())
 
 Alternately, including triple backquote works as well (with auto-heal feature enabled), e.g.
 
 '''python<br>
-print("Hello World!")<br>
+import pendulum<br>
+print(pendulum.now().to_date_string())<br>
 '''
 
 or 
 
 '''<br>
-print("Hello World!")<br>
+import pendulum<br>
+print(pendulum.now().to_date_string())<br>
 '''
 
 # Run System Command Directly
 
-Prefix system commands with "!", e.g.:
+To run system command directly via LetMeDoIt prompts, prefix system commands with "!", e.g.:
 
 > !ls
 
