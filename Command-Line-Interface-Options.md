@@ -1,5 +1,7 @@
 # Command Line Interface Options
 
+<img width="994" alt="Screenshot 2023-12-11 at 10 46 22" src="https://github.com/eliranwong/letmedoit/assets/25262722/735844c4-30f1-43a4-899f-39b6a062aa3e">
+
 ## Basic
 
 > letmedoit # launch LetMeDoIt AI
@@ -11,8 +13,6 @@
 > taskwiz # launch "TaskWiz AI" if package "taskwiz" is installed
 
 ## More
-
-<img width="994" alt="Screenshot 2023-12-11 at 10 46 22" src="https://github.com/eliranwong/letmedoit/assets/25262722/735844c4-30f1-43a4-899f-39b6a062aa3e">
 
 > letmedoit -h # display command line options
 
