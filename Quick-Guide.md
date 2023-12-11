@@ -12,21 +12,13 @@ When virtual environment is applied, e.g.
 
 > letmedoit
 
-# Quick Operations
-
-* Enter "..." for options
-
-* Enter "" (blank entry) to change context quickly
-
-* Enter ".quit" to quit
-
-# Quick Operations
+# Quick Actions
 
 * Enter "" (blank entry) to change open action menu
 
-* Enter ".cancel" or press "ctrl+c" to cancel
+* Enter ".cancel" or press "ctrl+z" to cancel
 
-* Enter ".quit" or press "ctrl+q" to exit
+* Enter ".exit" or press "ctrl+q" to quit app or exit currently opened feature
 
 * Press "ctrl+k" to display keyboard shortcuts
 
@@ -38,11 +30,7 @@ Alternately, switch between single and multiline input by pressing "ctrl+l"
 
 In multiline input, press "escape+enter" to complete an entry.
 
-If you like our built-in text editor "eTextEdit", you may edit your entry by pressing "ctrl+o".  After you finish editing, press "ctrl+s" to save and "ctrl+q" to return to LetMeDoIt AI.
-
-# Enhanced Code Execution
-
-Swap between "enhanced" and "auto" code execution mode, by pressing "ctrl+e"
+You can also use our built-in text editor "eTextEdit" to edit your entry by pressing "ctrl+e".  After you finish editing, press "ctrl+s" to save and "ctrl+q" to return to LetMeDoIt AI prompt.
 
 # Run Python Code Directly
 
@@ -64,9 +52,11 @@ print("Hello World!")<br>
 
 # Run System Command Directly
 
-Start with your entry with "!", e.g. to run "ls":
+Start with your entry with "!", e.g.:
 
 > !ls
+
+> !pwd
 
 Alternately, use our full-featured integrated system command prompt by pressing "escape+t" or "escape+!" or running:
 
@@ -75,8 +65,6 @@ Alternately, use our full-featured integrated system command prompt by pressing 
 ![system_command_prompt](https://github.com/eliranwong/letmedoit/assets/25262722/3ddd1987-0304-4ee3-ab06-49ef5d2a65de)
 
 # Special Entries
-
-[NO_SCREENING] - run without enhanced screening even enhanced execution mode is enabled
 
 [NO_FUNCTION_CALL] - run without function call even function call is enabled
 
