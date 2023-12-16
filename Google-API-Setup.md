@@ -11,7 +11,7 @@ LetMeDoIt integrates the following Google API services:
 
 ![new_project](https://github.com/eliranwong/letmedoit/assets/25262722/e3c3a5f0-9155-414b-816a-b10bf7cfa839)
 
-2. Either "Select a project" or create "NEW PROJECT"
+2. Either "Select a project" or create "NEW PROJECT", enter, e.g.:
 
 Project name: letmedoitai
 
@@ -92,6 +92,8 @@ Remarks:
 * You may wonder why we need to make two different copies, "credentials_vertexai.json" and "credentials_tts.json".  It is designed in this way that users may enable only one of the features. LetMeDoIt AI enables gemini pro integration if "~/letmedoit/credentials_vertexai.json" exists. LetMeDoIt AI enables google cloud text-to-speech integration if "~/letmedoit/credentials_tts.json" exists.
 
 # Information about Pricing
+
+Please refer to the following information about pricing, charged by Google.
 
 ## Gemini Pro
 
