@@ -99,9 +99,15 @@ Please refer to the following information about pricing, charged by Google, depe
 
 ## Gemini Pro
 
-Reference: https://ai.google.dev/pricing
+Reference:
 
-Input will cost $0.00025 per character, while output will be priced at $0.00005 per character. At the time of writing, Google is offering a limited-time opportunity for developers to try Gemini Pro for free on Vertex AI until early next year, i.e. 2024.
+* https://ai.google.dev/pricing
+
+* https://cloud.google.com/vertex-ai/pricing
+
+With the Multimodal models in Vertex AI, you can input either text or media (images, video). Text input is charged by every 1,000 characters of input (prompt) and every 1,000 characters of output (response). Characters are counted by UTF-8 code points and white space is excluded from the count. Prediction requests that lead to filtered responses are charged for the input only. At the end of each billing cycle, fractions of one cent ($0.01) are rounded to one cent. Media input is charged per image or per second (video).
+
+At the time of writing, Google is offering a limited-time opportunity for developers to try Gemini Pro for free on Vertex AI until January 15, 2024.
 
 ![Screenshot from 2023-12-16 09-31-19](https://github.com/eliranwong/letmedoit/assets/25262722/36d1d113-6f88-412c-93f8-248c32be255f)
 
