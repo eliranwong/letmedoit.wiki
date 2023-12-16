@@ -67,7 +67,7 @@ Select JSON format and automatically download the file
 
 2. Click "ENABLE ALL RECOMMENDATED APIS"
 
-3. Copy the JSON file, downloaded in the previous step, to directory "~/letmedoit/" and rename it as "credentials_googleaistudio.json"
+3. Copy the JSON file, downloaded in the previous step, to directory "\~/letmedoit/" and rename it as "credentials_googleaistudio.json"
 
 ![gemini_pro_api](https://github.com/eliranwong/letmedoit/assets/25262722/78b2f78c-2823-45ad-9645-d924c07e4ef7)
 
@@ -79,7 +79,7 @@ Select JSON format and automatically download the file
 
 2. Click "ENABLE"
 
-3. Copy the JSON file, downloaded in the previous step, to directory "~/letmedoit/" and rename it as "credentials_tts.json"
+3. Copy the JSON file, downloaded in the previous step, to directory "\~/letmedoit/" and rename it as "credentials_tts.json"
 
 ![enable_tts](https://github.com/eliranwong/letmedoit/assets/25262722/8c61023f-f774-467a-b5dc-ae1cb92702d4)
 
@@ -87,11 +87,11 @@ Remarks:
 
 * The "~" in the copied path denotes user home directory
 
-* Copy to "~/myhand/", "~/taskwiz/", "~/cybertask/" if you also install packages myhand, taskwiz, cyber task
+* Copy to "\~/myhand/", "\~/taskwiz/", "\~/cybertask/" if you also install packages myhand, taskwiz, cyber task
 
-* In case you install our python package googleaistudio, copied the json file to "~/credentials_googleaistudio.json"
+* In case you install our python package googleaistudio, copied the json file to "\~/credentials_googleaistudio.json"
 
-* You may wonder why we need to make two different copies, "credentials_googleaistudio.json" and "credentials_tts.json".  It is designed in this way that users may enable only one of the features. LetMeDoIt AI enables gemini pro integration if "~/letmedoit/credentials_googleaistudio.json" exists. LetMeDoIt AI enables google cloud text-to-speech integration if "~/letmedoit/credentials_tts.json" exists.
+* You may wonder why we need to make two different copies, "credentials_googleaistudio.json" and "credentials_tts.json".  It is designed in this way that users may enable only one of the features. LetMeDoIt AI enables gemini pro integration if "\~/letmedoit/credentials_googleaistudio.json" exists. LetMeDoIt AI enables google cloud text-to-speech integration if "\~/letmedoit/credentials_tts.json" exists.
 
 # Information about Pricing
 
