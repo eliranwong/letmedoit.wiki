@@ -1,17 +1,21 @@
 # Google API Setup
 
-LetMeDoIt integrates use of Google APIs to run the following service:
+LetMeDoIt integrates the following Google API services:
 
 * Gemini Pro
-* Google Cloud Text-to-speech
+* Cloud Text-to-Speech
 
 # Set up your Google Cloud Platform project
 
 1. Go to https://console.cloud.google.com/
 
-2. Select a project > NEW PROJECT
+![new_project](https://github.com/eliranwong/letmedoit/assets/25262722/e3c3a5f0-9155-414b-816a-b10bf7cfa839)
+
+2. Either "Select a project" or create "NEW PROJECT"
 
 Project name: letmedoitai
+
+![project_name](https://github.com/eliranwong/letmedoit/assets/25262722/c9d99cf2-1e2f-410a-966e-cb62e3bd2867)
 
 3. Set up billing information
 
@@ -21,31 +25,71 @@ MENU > Billing > Payment method
 
 MENU > MORE PRODUCTS > IAM & ADMIN > Service Accounts
 
-Create service account
+![menu_service_account](https://github.com/eliranwong/letmedoit/assets/25262722/2ad81bb0-53c0-4958-b44c-20b00ab161a9)
 
-Service account name: letmedoitai
+Create service account, e.g.:
 
-Service account ID: letmedoitai
+* Service account name: letmedoitai
 
-Service account description: letmedoitai
+* Service account ID: letmedoitai
 
-CREATE AND CONTINUE
+* Service account description: letmedoitai
 
-Select a role > Owner > CONTINUE > DONE
+Click "CREATE AND CONTINUE"
 
-5. Download JSON file
+![create_service_account_button](https://github.com/eliranwong/letmedoit/assets/25262722/47a3647f-ad36-4c1e-acae-9d40127e6379)
 
-Actions (3-dot-button) > Manage keys > ADD KEY > Create new key > JSON
+![service_account_details](https://github.com/eliranwong/letmedoit/assets/25262722/5445d6e9-c609-4dd9-93c3-e9ce9d6efe73)
+
+* Select role > Owner > CONTINUE > DONE
+
+![role_owner](https://github.com/eliranwong/letmedoit/assets/25262722/1cb0db0d-9971-4ae4-994b-011708cd62e9)
+
+5. Download API key in JSON format
+
+Right next to the created service account, select the 3-dot action button > Manage keys
+
+![manage_keys](https://github.com/eliranwong/letmedoit/assets/25262722/73d32cc9-8fc0-4f2f-93bd-fa1acb42060a)
+
+ADD KEY > Create new key
+
+![create_new_key](https://github.com/eliranwong/letmedoit/assets/25262722/5ac459ad-6df1-4bb3-b2fc-88566fe73a53)
+
+Select JSON format and automatically download the file
+
+![json_format](https://github.com/eliranwong/letmedoit/assets/25262722/5fdf3d03-e263-45d6-8526-44c454450060)
 
 # Enable APIs
 
 ## Gemini Pro
 
-https://console.cloud.google.com/vertex-ai
+1. Go to https://console.cloud.google.com/vertex-ai
 
-## Text-to-speech
+2. Click "ENABLE ALL RECOMMENDATED APIS"
 
-https://console.cloud.google.com/speech/text-to-speech
+3. Copy the JSON file, downloaded in the previous step, to directory "~/letmedoit/" and rename it as "credentials_vertexai.json"
+
+![gemini_pro_api](https://github.com/eliranwong/letmedoit/assets/25262722/78b2f78c-2823-45ad-9645-d924c07e4ef7)
+
+![service_enabled](https://github.com/eliranwong/letmedoit/assets/25262722/eb9e9fa7-873c-48b8-8249-dce9a9812b31)
+
+## Cloud Text-to-speech
+
+1. Go to https://console.cloud.google.com/speech/text-to-speech
+
+2. Click "ENABLE"
+
+3. Copy the JSON file, downloaded in the previous step, to directory "~/letmedoit/" and rename it as "credentials_tts.json"
+
+![enable_tts](https://github.com/eliranwong/letmedoit/assets/25262722/8c61023f-f774-467a-b5dc-ae1cb92702d4)
+
+Remarks:
+
+* The "~" in the copied path denotes user home directory
+
+* Copy to "~/myhand/", "~/taskwiz/", "~/cybertask/" if you also install packages myhand, taskwiz, cyber task
+
+* You may wonder why we need to make two different copies, "credentials_vertexai.json" and "credentials_tts.json".  It is designed in this way that users may enable only one of the features. LetMeDoIt AI enables gemini pro integration if "~/letmedoit/credentials_vertexai.json" exists. LetMeDoIt AI enables google cloud text-to-speech integration if "~/letmedoit/credentials_tts.json" exists.
 
 # Information about Pricing
 
