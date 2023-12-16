@@ -95,7 +95,7 @@ Remarks:
 
 # Information about Pricing
 
-Please refer to the following information about pricing, charged by Google.
+Please refer to the following information about pricing, charged by Google, depending on your usage.
 
 ## Gemini Pro
 
