@@ -4,7 +4,7 @@
 [Installation](https://github.com/eliranwong/letmedoit/wiki/Installation)<br>
 [Install a Supported Python Version](https://github.com/eliranwong/letmedoit/wiki/Install-a-Supported-Python-Version)<br>
 [Install ffmpeg](https://github.com/eliranwong/letmedoit/wiki/Install-ffmpeg)<br>
-[Google API Setup](https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup)
+[Google API Setup](https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup)<br>
 [Android Support](https://github.com/eliranwong/letmedoit/wiki/Android-Support)<br>
 [Install LetMeDoIt AI on Android Termux App](https://github.com/eliranwong/letmedoit/wiki/Install-LetMeDoIt-AI-on-Android-Termux-App)
 [Automatic Upgrade Option](https://github.com/eliranwong/letmedoit/wiki/Automatic-Upgrade-Option)
