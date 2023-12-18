@@ -24,7 +24,7 @@ Install one of our packages:
 
 * googleaistudio
 
-You can run the multi-turn chats directly, by running on terminal:
+You can run the multi-turn chats directly on terminal, by running the following commands:
 
 > geminipro
 
