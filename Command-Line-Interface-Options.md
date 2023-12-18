@@ -54,3 +54,8 @@ Remarks: "letmedoit", "myhand", "cybertask" and "taskwiz" support the same optio
 
 Read more about AutoGen Integration at: https://github.com/eliranwong/letmedoit/wiki/Integration-with-AutoGen
 
+## Integrated Google AI Assistants
+
+> geminipro # launch Gemini Pro, built on Google Vertex AI platform
+
+> palm2 # launch PaLM 2, built on Google Vertex AI platform
