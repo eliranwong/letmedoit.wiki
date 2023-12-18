@@ -3,3 +3,59 @@
 LetMeDoIt AI integrates the use of Google AI tools, e.g. Gemini Pro and PaLM 2
 
 <img width="1440" alt="geminipro_palm2" src="https://github.com/eliranwong/letmedoit/assets/25262722/dc6f874e-ae11-4514-9ed0-3d22f2b1985c">
+
+# Features
+
+* Gemini Pro multi-turn chat 
+
+* PaLM 2 multi-turn chat 
+
+# Standalone Apps
+
+Install one of our packages:
+
+* letmedoit
+
+* myhand
+
+* taskwiz
+
+* cybertask
+
+* googleaistudio
+
+You can run the multi-turn chats directly, by running on terminal:
+
+> geminipro
+
+> palm2
+
+# Integration with LetMeDoIt Plugins
+
+We have integrated use of Gemini Pro and PaLM 2 with LetMeDoIt AI plugins in the following packages:
+
+* letmedoit
+
+* myhand
+
+* taskwiz
+
+* cybertask
+
+You can either:
+
+1) Launch standalone apps from LetMeDoIt AI assistants
+
+e.g. launch Gemini Pro standalone app:
+
+> !geminipro
+
+<img width="857" alt="geminipro_standalone" src="https://github.com/eliranwong/letmedoit/assets/25262722/0512eb6f-74c4-4ab1-a0de-3d4c07a5084c">
+
+2) Launch with LetMeDoIt AI plugins
+
+e.g. launch Gemini Pro by calling it from LetMeDoIt AI prompts:
+
+> ask Gemini Pro to calculate one plus one
+
+<img width="857" alt="geminipro_via_plugin" src="https://github.com/eliranwong/letmedoit/assets/25262722/c677099c-bbe4-4099-b9c6-83bd8d5efe6e">
