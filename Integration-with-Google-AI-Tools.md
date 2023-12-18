@@ -14,15 +14,15 @@ LetMeDoIt AI integrates the use of Google AI tools, e.g. Gemini Pro and PaLM 2
 
 Install one of our packages:
 
-* letmedoit
+* [letmedoit](https://github.com/eliranwong/letmedoit/wiki/Installation)
 
-* myhand
+* [myhand](https://github.com/eliranwong/letmedoit/wiki/Installation)
 
-* taskwiz
+* [taskwiz](https://github.com/eliranwong/letmedoit/wiki/Installation)
 
-* cybertask
+* [cybertask](https://github.com/eliranwong/letmedoit/wiki/Installation)
 
-* googleaistudio
+* [googleaistudio](https://github.com/eliranwong/googleaistudio)
 
 You can run the multi-turn chats directly on terminal, by running the following commands:
 
@@ -34,13 +34,13 @@ You can run the multi-turn chats directly on terminal, by running the following 
 
 We have integrated use of Gemini Pro and PaLM 2 with LetMeDoIt AI plugins in the following packages:
 
-* letmedoit
+* [letmedoit](https://github.com/eliranwong/letmedoit/wiki/Installation)
 
-* myhand
+* [myhand](https://github.com/eliranwong/letmedoit/wiki/Installation)
 
-* taskwiz
+* [taskwiz](https://github.com/eliranwong/letmedoit/wiki/Installation)
 
-* cybertask
+* [cybertask](https://github.com/eliranwong/letmedoit/wiki/Installation)
 
 You can either:
 
