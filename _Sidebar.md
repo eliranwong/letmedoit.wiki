@@ -32,6 +32,7 @@
 [LetMeDoIt Speaks](https://github.com/eliranwong/letmedoit/wiki/LetMeDoIt-Speaks)<br>
 [Python Code Auto‐heal Feature](https://github.com/eliranwong/letmedoit/wiki/Python-Code-Auto%E2%80%90heal-Feature)<br>
 [Integration with AutoGen](https://github.com/eliranwong/letmedoit/wiki/Integration-with-AutoGen)<br>
+[Integration with Google AI Tools](https://github.com/eliranwong/letmedoit/wiki/Integration-with-Google-AI-Tools)<br>
 [Integration with Open Interpreter](https://github.com/eliranwong/letmedoit/wiki/Integration-with-Open-Interpreter)<br>
 [Speak multi‐dialects](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Speak-multi%E2%80%90dialects)<br>
 [Create a map anytime](https://github.com/eliranwong/letmedoit/wiki/Create-Maps)<br>
