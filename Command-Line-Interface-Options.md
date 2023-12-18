@@ -59,3 +59,5 @@ Read more about AutoGen Integration at: https://github.com/eliranwong/letmedoit/
 > geminipro # launch Gemini Pro, built on Google Vertex AI platform
 
 > palm2 # launch PaLM 2, built on Google Vertex AI platform
+
+Read https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup for Vertex AI API setup.
