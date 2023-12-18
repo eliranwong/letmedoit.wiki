@@ -89,7 +89,7 @@ Remarks:
 
 * Copy to "\~/myhand/", "\~/taskwiz/", "\~/cybertask/" if you also install packages myhand, taskwiz, cyber task
 
-* In case you install our python package googleaistudio, copied the json file to "\~/credentials_googleaistudio.json"
+* In case you install our python package googleaistudio, copied the json file to "\~/googleaistudio/credentials_googleaistudio.json"
 
 * You may wonder why we need to make two different copies, "credentials_googleaistudio.json" and "credentials_tts.json".  It is designed in this way that users may enable only one of the features or both. LetMeDoIt AI enables gemini pro integration if "\~/letmedoit/credentials_googleaistudio.json" exists. LetMeDoIt AI enables google cloud text-to-speech integration if "\~/letmedoit/credentials_tts.json" exists.
 
