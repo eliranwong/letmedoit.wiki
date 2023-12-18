@@ -65,3 +65,17 @@ e.g. launch Gemini Pro by calling it from LetMeDoIt AI prompts:
 > ask Gemini Pro to calculate one plus one
 
 <img width="857" alt="geminipro_via_plugin" src="https://github.com/eliranwong/letmedoit/assets/25262722/c677099c-bbe4-4099-b9c6-83bd8d5efe6e">
+
+# CLI Options
+
+> !geminipro -h
+
+> !geminipro -t 0.5 -o 1024 "Hello!"
+
+> !palm2 -h
+
+> !palm2 -m "chat-bison" -t 0.5 -o 1024 "Hello!"
+
+> !codey -h
+
+> !codey -m "codechat-bison" -t 0.5 -o 1024 "How to use decorators in python?"
