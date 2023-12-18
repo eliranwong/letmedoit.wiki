@@ -10,6 +10,12 @@ LetMeDoIt AI integrates the use of Google AI tools, e.g. Gemini Pro and PaLM 2
 
 * PaLM 2 multi-turn chat 
 
+# Requirement
+
+Set up Google Vertex AI API keys
+
+Read https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup
+
 # Standalone Apps
 
 Install one of our packages:
