@@ -60,4 +60,20 @@ Read more about AutoGen Integration at: https://github.com/eliranwong/letmedoit/
 
 > palm2 # launch PaLM 2, built on Google Vertex AI platform
 
+> codey # launch Codey, built on Google Vertex AI platform
+
+More cli options:
+
+> geminipro -h
+
+> geminipro -t 0.5 -o 1024 "Hello!"
+
+> palm2 -h
+
+> palm2 -m "chat-bison" -t 0.5 -o 1024 "Hello!"
+
+> codey -h
+
+> codey -m "codechat-bison" -t 0.5 -o 1024 "How to use decorators in python?"
+
 Read https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup for Vertex AI API setup.
