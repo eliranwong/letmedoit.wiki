@@ -10,6 +10,8 @@ LetMeDoIt AI integrates the use of Google AI tools, e.g. Gemini Pro and PaLM 2
 
 * PaLM 2 multi-turn chat 
 
+* Codey multi-turn chat
+
 # Requirement
 
 Set up Google Vertex AI API keys
@@ -35,6 +37,8 @@ You can run the multi-turn chats directly on terminal, by running the following 
 > geminipro
 
 > palm2
+
+> codey
 
 # Integration with LetMeDoIt Plugins
 
