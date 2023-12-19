@@ -66,15 +66,21 @@ At this point, we finished downloading and installing apk files with Chrome, we 
 
 * Run on Termux App:
 
-> pkg install which git python rust binutils libxslt libjpeg-turbo libpng build-essential clang make pkg-config curl wget lynx w3m elinks vlc xclip xsel vim libxml2 libxslt python-apsw nano micro
+> pkg install which git python rust binutils libxslt libjpeg-turbo libpng build-essential clang make pkg-config curl wget lynx w3m elinks vlc xclip xsel vim libxml2 libxslt python-apsw nano micro python-numpy matplotlib
 
-Remarks: some packages above are required for installing some packages, e.g. rust is required for installing tiktoken on Termux
+Remarks: some packages above are essential for installing letmedoit dependencies, e.g. package 'rust' is required for installing python packages 'openai' 'tiktoken' on Termux
 
 9. Download and Set up LetMeDoIt AI
 
 * Run on Termux App:
 
-> pip install letmedoit
+> cd
+
+> python -m venv --system-site-packages letmedoit
+
+> source letmedoit/bin/activate
+
+> pip install letmedoit_android
 
 > letmedoit
 
