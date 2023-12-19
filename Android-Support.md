@@ -1,6 +1,6 @@
 # Android Support
 
-myHand.ai is tested on Android with [Termux terminal application](https://termux.dev/en/).
+We support running python package 'letmedoit_android' on Android with [Termux terminal application](https://termux.dev/en/).
 
 ![share_text_on_Android](https://github.com/eliranwong/myhand/assets/25262722/2a4189da-10c9-4356-aeb1-8e9bacd74561)
 
@@ -9,6 +9,10 @@ myHand.ai is tested on Android with [Termux terminal application](https://termux
 Install Termux and myHand.ai on Android, read:
 
 https://github.com/eliranwong/myhand/wiki/Install-myHand-AI-on-Android-Termux-App
+
+# Installation
+
+https://github.com/eliranwong/letmedoit/wiki/Install-LetMeDoIt-AI-on-Android-Termux-App
 
 # Termux API Integration
 
