@@ -5,15 +5,15 @@
 [Installation on Android](https://github.com/eliranwong/letmedoit/wiki/Install-LetMeDoIt-AI-on-Android-Termux-App)<br>
 [Install a Supported Python Version](https://github.com/eliranwong/letmedoit/wiki/Install-a-Supported-Python-Version)<br>
 [Install ffmpeg](https://github.com/eliranwong/letmedoit/wiki/Install-ffmpeg)<br>
-[Google API Setup](https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup)<br>
 [Android Support](https://github.com/eliranwong/letmedoit/wiki/Android-Support)<br>
 [Install LetMeDoIt AI on Android Termux App](https://github.com/eliranwong/letmedoit/wiki/Install-LetMeDoIt-AI-on-Android-Termux-App)
 [Automatic Upgrade Option](https://github.com/eliranwong/letmedoit/wiki/Automatic-Upgrade-Option)
 
 # Basics
 
-[ChatGPT API Key](https://github.com/eliranwong/letmedoit/wiki/ChatGPT-API-Key)<br>
 [Quick Guide](https://github.com/eliranwong/letmedoit/wiki/Quick-Guide)<br>
+[ChatGPT API Key](https://github.com/eliranwong/letmedoit/wiki/ChatGPT-API-Key)<br>
+[Google API Setup](https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup)<br>
 [Command Execution](https://github.com/eliranwong/letmedoit/wiki/Command-Execution)<br>
 [Developer Option](https://github.com/eliranwong/letmedoit/wiki/Developer-Option)<br>
 [Save Chart Content Locally](https://github.com/eliranwong/letmedoit/wiki/Save-Chart-Content-Locally)<br>
