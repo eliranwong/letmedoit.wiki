@@ -64,6 +64,8 @@ e.g. launch Gemini Pro standalone app:
 
 2) Launch with LetMeDoIt AI plugins
 
+Launching the Google AI models via plugins integrates any responses into the main message chain handled by LetMeDoIt AI.
+
 e.g. launch Gemini Pro by calling it from LetMeDoIt AI prompts:
 
 > ask Gemini Pro to calculate one plus one
