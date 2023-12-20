@@ -1,5 +1,15 @@
 # Quick Start
 
+# Installation
+
+https://github.com/eliranwong/letmedoit/wiki/Installation
+
+# Obtain API Keys
+
+OpenAI API: https://github.com/eliranwong/letmedoit/wiki/ChatGPT-API-Key
+
+Google Vertex AI API: https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup
+
 # Launch LetMeDoIt AI
 
 Double-click the desktop shortcut created when LetMeDoIt is first launched.
