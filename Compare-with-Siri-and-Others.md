@@ -18,6 +18,42 @@ Introducing LetMeDoIt, the ultimate AI assistant that surpasses all others in th
 
 Experience the next level of virtual assistance with LetMeDoIt, the AI companion that surpasses all expectations.
 
+# Comparison with ChatGPT
+
+LetMeDoIt offers advanced features beyond standard ChatGPT, including task execution on local devices and real-time access to the internet.
+
+Read https://github.com/eliranwong/letmedoit/wiki/Compare-with-ChatGPT
+
+# Comparison with ShellGPT
+
+[ShellGPT](https://github.com/TheR1D/shell_gpt) only supports platform that run shell command-prompt.  Therefore, ShellGPT does not support Windows.
+
+In most cases, LetMeDoIt run Python codes for task execution. This makes LetMeDoIt terms of platforms, LetMeDoIt was developed and tested on Windows, macOS, Linux, ChromeOS and Termux (Android).
+
+In addition, LetMeDoIt offers more options for risk managements:
+
+https://github.com/eliranwong/letmedoit/wiki/Command-Execution#confirmation-prompt-options-for-command-execution
+
+# Comparison with Open Interpreter
+
+Both LetMeDoIt AI and the [Open Interpreter](https://github.com/KillianLucas/open-interpreter) have the ability to execute code on a local device to accomplish specific tasks. Both platforms employ the same principle for code execution, which involves using ChatGPT function calls along with the Python exec() function.
+
+However, LetMeDoIt AI offers additional advantages, particularly in terms of [customization and extensibility through the use of plugins](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview). These plugins allow users to tailor LetMeDoIt AI to their specific needs and enhance its functionality beyond basic code execution.
+
+One key advantage of LetMeDoIt AI is the seamless integration with the Open Interpreter. You can conveniently launch the Open Interpreter directly from LetMeDoIt AI by running the command "!interpreter" [[read more](https://github.com/eliranwong/letmedoit/assets/25262722/4233b3c8-364e-466b-8218-c2dca7c134e5)]. This integration eliminates the need to choose between the two platforms; you can utilize both simultaneously.
+
+Additionally, LetMeDoIt integrates [AutoGen Assistants and Builder](https://github.com/eliranwong/letmedoit/wiki/Integration-with-AutoGen) and Google AI tools, like Gemini Pro, Gemini Pro Vision & PaLM 2, making it convenient to have all these powerful tools in one place.
+
+# Comparison with Siri and Others
+
+Unlike popular options such as Siri (macOS, iOS), Cortana (Windows), and Google Assistant (Android), LetMeDoIt offers enhanced power, customization, flexibility, and compatibility.
+
+Read https://github.com/eliranwong/letmedoit/wiki/Features
+
+# Integration with Google Gemini Pro
+
+https://github.com/eliranwong/letmedoit/wiki/Integration-with-Google-AI-Tools
+
 # Integration with AutoGen
 
 https://github.com/eliranwong/letmedoit/wiki/Integration-with-AutoGen
