@@ -8,7 +8,7 @@ We support running python package 'letmedoit_android' on Android with [Termux te
 
 Install Termux and myHand.ai on Android, read:
 
-https://github.com/eliranwong/myhand/wiki/Install-myHand-AI-on-Android-Termux-App
+https://github.com/eliranwong/letmedoit/wiki/Install-myHand-AI-on-Android-Termux-App
 
 # Installation
 
