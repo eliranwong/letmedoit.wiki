@@ -2,7 +2,7 @@
 
 We support running python package 'letmedoit_android' on Android with [Termux terminal application](https://termux.dev/en/).
 
-![share_text_on_Android](https://github.com/eliranwong/myhand/assets/25262722/2a4189da-10c9-4356-aeb1-8e9bacd74561)
+<img width="1215" alt="termux_api_command" src="https://github.com/eliranwong/letmedoit/assets/25262722/d5fcfd5f-cbf4-45d3-9e1f-d82ed9aa96a1">
 
 # Requirements:
 
