@@ -76,6 +76,10 @@ Remarks: some packages above are essential for installing letmedoit dependencies
 
 > cd
 
+> mkdir apps
+
+> cd apps
+
 > python -m venv --system-site-packages letmedoit
 
 > source letmedoit/bin/activate
