@@ -82,6 +82,8 @@ import pendulum<br>
 print(pendulum.now().to_date_string())<br>
 '''
 
+Remarks: Auto-healing feature is enabled with if you use ``` before and after your code.  Read https://github.com/eliranwong/letmedoit/wiki/Python-Code-Auto%E2%80%90heal-Feature#running-python-code-directly
+
 # Run System Command Directly
 
 To run system command directly via LetMeDoIt prompts, prefix system commands with "!", e.g.:
