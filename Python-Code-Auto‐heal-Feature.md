@@ -6,6 +6,20 @@ The auto-heal feature enables LetMeDoIt AI to automatically fix broken Python co
 
 ![code_management](https://github.com/eliranwong/myhand/assets/25262722/fc6c4527-cf0b-47fe-b1e6-3047baf4eb86)
 
+# Running Python Code Directly
+
+You can run python code directly with LetMeDoIt AI prompt.  To enable auto-healing feature, use ``` before and after your code.
+
+To illustrate the difference, see the screenshot below:
+
+<img width="996" alt="running_python_code_directly" src="https://github.com/eliranwong/letmedoit/assets/25262722/08332714-dc6e-43e3-9c9c-3fd15a4dac78">
+
+Case 1: Running python code directly without an error
+
+Case 2: The code is not running as it is broken
+
+Case 3: The code is not running in the first place, but executed with auto-healing feature.
+
 # Customise maximum number of auto-heal attempts
 
 To customise:
