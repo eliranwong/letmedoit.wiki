@@ -40,9 +40,17 @@ LetMeDoIt AI just got smarter with memory retention!
 
 2. Save the file in *.py extension
 
-3. Place the file in directory "~/letmedoit/plugins", where "~" is your home directory.
+3. Place the file in directory "\~/letmedoit/plugins", where "\~" is your home directory.
 
 LetMeDoIt AI executes enabled plugins when it starts and when plugin selection is changed.
+
+# How to Modify a Built-in Plugin?
+
+1. Copy the original plugin from package folder and save a copy in directory "\~/letmedoit/plugins"
+
+2. You may rename the plugins in "\~/letmedoit/plugins"
+
+3. Modify the content of the file to suit your needs.
 
 # Enable / Disable Individual Plugins
 
