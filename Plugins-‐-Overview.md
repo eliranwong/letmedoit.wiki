@@ -2,38 +2,6 @@
 
 Tailor LetMeDoIt AI to suit your unique needs and preferences. With support for Python plugins, you can extend and customize LetMeDoIt's functionalities. Build plugins that integrate with external services, automate repetitive tasks, or enhance specific features. The possibilities are endless, allowing you to create a truly personalized virtual assistant experience.
 
-# Recent Additions
-
-[Modify your images with simple words](https://github.com/eliranwong/letmedoit/wiki/Modify-your-images-with-simple-words)
-
-![Modify images](https://github.com/eliranwong/letmedoit/assets/25262722/0aff4481-9f72-41db-865f-36dc7fcc46ae)
-
-[Create a map anytime](https://github.com/eliranwong/letmedoit/wiki/Create-Maps)
-
-![Map Creation](https://github.com/eliranwong/letmedoit/assets/25262722/90971eef-4943-4ef2-8f2b-34e80ee1fd0e)
-
-LetMeDoIt AI just got smarter with memory retention!
-
-[Plugin - memory](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/memory.py)
-
-![memory_after_restarted](https://github.com/eliranwong/letmedoit/assets/25262722/6bd4a839-89fe-4691-b7af-8150209f082b)
-
-[Plugin - create statistical graphics](https://github.com/eliranwong/letmedoit/wiki/Create-Statistical-Graphics)
-
-![create_statistical_graphics](https://github.com/eliranwong/letmedoit/assets/25262722/3b7337ad-5eba-4761-8037-b245b9d78311)
-
-[Plugin - anaylze images](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Analyze-Images)
-
-![analyze_image_demo](https://github.com/eliranwong/letmedoit/assets/25262722/e8767d02-bcc7-47f7-8169-29a0325e9ef9)
-
-[Plugin - anaylze files](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Analyze-Files)
-
-![integration_autogen_retriever](https://github.com/eliranwong/letmedoit/assets/25262722/0e31735c-5126-41ac-881c-eb8abce2aace)
-
-[Speak in Multiple Dialects](https://github.com/eliranwong/letmedoit/tree/main/package/letmedoit/plugins/pronunce%20words.py)
-
-[![Watch the video](https://img.youtube.com/vi/XxZCYKk0E0Q/maxresdefault.jpg)](https://youtu.be/XxZCYKk0E0Q)
-
 # How to Create a Plugin?
 
 1. Write python code in a file
@@ -45,6 +13,8 @@ LetMeDoIt AI just got smarter with memory retention!
 LetMeDoIt AI executes enabled plugins when it starts and when plugin selection is changed.
 
 # How to Modify a Built-in Plugin?
+
+Built-in plugins are located in directory "[plugins](https://github.com/eliranwong/letmedoit/tree/main/package/letmedoit/plugins)" under package directory.
 
 1. Copy the original plugin from package folder and save a copy in directory "\~/letmedoit/plugins"
 
