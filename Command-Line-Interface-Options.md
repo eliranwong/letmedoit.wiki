@@ -68,6 +68,10 @@ More cli options:
 
 > geminipro -t 0.5 -o 1024 "Hello!"
 
+> geminiprovision -h
+
+> geminiprovision -f image.png -t 0.5 -o 1024 "Describe this image file"
+
 > palm2 -h
 
 > palm2 -m "chat-bison" -t 0.5 -o 1024 "Hello!"
