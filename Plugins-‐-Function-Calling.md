@@ -83,7 +83,7 @@ config.chatGPTApiAvailableFunctions["edit_text"] = edit_text
 
 # Another Example - Working with Both Required and Optional Arguments
 
-In our plugin "[add calendar event](https://github.com/eliranwong/letmedoit/blob/main/pip/letmedoit/plugins/add%20calendar%20event.py)", you can see there are both required and optional arguments specified in the function signature named "add_calendar_event". Required arguments are "calendar", "title", "description" and "start_time". Optional arguments are "url", "end_time" and "location". As all arguments are passed to the function method "add_calendar_event", developers can work with arguments with standard python dictionary methods.
+In our plugin "[add calendar event](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/add%20calendar%20event.py)", you can see there are both required and optional arguments specified in the function signature named "add_calendar_event". Required arguments are "calendar", "title", "description" and "start_time". Optional arguments are "url", "end_time" and "location". As all arguments are passed to the function method "add_calendar_event", developers can work with arguments with standard python dictionary methods.
 
 ```
 from letmedoit import config
@@ -198,7 +198,7 @@ Required and optional arguments are first specified in "functionSignature".
 
 They are passed to the called function as a dictionary.
 
-In the example above, in "[add calendar event](https://github.com/eliranwong/letmedoit/blob/main/pip/letmedoit/plugins/add%20calendar%20event.py)", required arguments are "calendar", "title", "description" and "start_time" and optional arguments are "url", "end_time" and "location".  They are first specified in "functionSignature", then passed to the function "add_calendar_event" as a dictionary "function_args".  The arguments are then handled in the called function:
+In the example above, in "[add calendar event](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/add%20calendar%20event.py)", required arguments are "calendar", "title", "description" and "start_time" and optional arguments are "url", "end_time" and "location".  They are first specified in "functionSignature", then passed to the function "add_calendar_event" as a dictionary "function_args".  The arguments are then handled in the called function:
 
 ```
 def add_calendar_event(function_args):
