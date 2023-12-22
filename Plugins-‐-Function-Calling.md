@@ -239,7 +239,7 @@ def integrate_google_searches(function_args):
 
 2. Return a notification about the completion of executing the function
 
-For example, in plugin [pronunce words](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/pronunce%20words.py), the function "pronunce_words" simply return "Finished! Speech engine closed!".
+For example, in plugin [pronunce words](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/pronounce%20words.py), the function "pronunce_words" simply return "Finished! Speech engine closed!".
 
 ```
 def pronunce_words(function_args):
@@ -254,7 +254,7 @@ def pronunce_words(function_args):
 
 Return "[INVALID]" is a function is called by mistake. The original message is then passed to ChatGPT without a function call.
 
-For example, in plugin "[download YouTube media](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/download%20youtube%20media.py)", the function "download_youtube_media" return "[INVALID]" if the given url is not a valid YouTube link.
+For example, in plugin "[download YouTube media](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/download%20youtube%20or%20web%20content.py)", the function "download_youtube_media" return "[INVALID]" if the given url is not a valid YouTube link.
 
 ```
         if is_youtube_url(url):
