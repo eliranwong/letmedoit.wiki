@@ -4,9 +4,13 @@ Tailor LetMeDoIt AI to suit your unique needs and preferences. With support for 
 
 # Recent Additions
 
+[Modify your images with simple words](https://github.com/eliranwong/letmedoit/wiki/Modify-your-images-with-simple-words)
+
 ![Modify images](https://github.com/eliranwong/letmedoit/assets/25262722/0aff4481-9f72-41db-865f-36dc7fcc46ae)
 
 [Create a map anytime](https://github.com/eliranwong/letmedoit/wiki/Create-Maps)
+
+![Map Creation](https://github.com/eliranwong/letmedoit/assets/25262722/90971eef-4943-4ef2-8f2b-34e80ee1fd0e)
 
 LetMeDoIt AI just got smarter with memory retention!
 
