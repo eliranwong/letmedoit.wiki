@@ -14,6 +14,7 @@
 [Quick Guide](https://github.com/eliranwong/letmedoit/wiki/Quick-Guide)<br>
 [ChatGPT API Key](https://github.com/eliranwong/letmedoit/wiki/ChatGPT-API-Key)<br>
 [Google API Setup](https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup)<br>
+[Command Line Interface Options](https://github.com/eliranwong/letmedoit/wiki/Command-Line-Interface-Options)<br>
 [Command Execution](https://github.com/eliranwong/letmedoit/wiki/Command-Execution)<br>
 [Developer Option](https://github.com/eliranwong/letmedoit/wiki/Developer-Option)<br>
 [Save Chart Content Locally](https://github.com/eliranwong/letmedoit/wiki/Save-Chart-Content-Locally)<br>
