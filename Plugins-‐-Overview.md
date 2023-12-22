@@ -4,6 +4,10 @@ Tailor LetMeDoIt AI to suit your unique needs and preferences. With support for 
 
 # Recent Additions
 
+![Modify images](https://github.com/eliranwong/letmedoit/assets/25262722/0aff4481-9f72-41db-865f-36dc7fcc46ae)
+
+[Create a map anytime](https://github.com/eliranwong/letmedoit/wiki/Create-Maps)
+
 LetMeDoIt AI just got smarter with memory retention!
 
 [Plugin - memory](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/memory.py)
