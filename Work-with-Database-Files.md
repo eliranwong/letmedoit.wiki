@@ -1,4 +1,4 @@
-# Work with Database
+# Work with Database Files
 
 The following examples show how to use [CALL_execute_python_code] to work with database with simple words.
 
@@ -8,4 +8,4 @@ The following examples show how to use [CALL_execute_python_code] to work with d
 
 # Update Database Records
 
-<img width="1440" alt="update_records" src="https://github.com/eliranwong/letmedoit/assets/25262722/83ccb87f-9b9d-474c-aa0b-b5ed8c303aad">
+<img width="1440" alt="update_records" src="https://github.com/eliranwong/letmedoit/assets/25262722/b54b919b-9e7a-442c-98bc-2330aaf7cbb5">
