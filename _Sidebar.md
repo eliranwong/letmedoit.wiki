@@ -39,6 +39,7 @@
 [Speak multi‐dialects](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Speak-multi%E2%80%90dialects)<br>
 [Create a map anytime](https://github.com/eliranwong/letmedoit/wiki/Create-Maps)<br>
 [Modify your images with simple words](https://github.com/eliranwong/letmedoit/wiki/Modify-your-images-with-simple-words)<br>
+[Work with Database Files](https://github.com/eliranwong/letmedoit/wiki/Work-with-Database-Files)<br>
 
 # Plugins<br>
 [Plugins ‐ Overview](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview)<br>
