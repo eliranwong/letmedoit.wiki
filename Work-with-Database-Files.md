@@ -12,6 +12,8 @@ The following examples show how to use [CALL_execute_python_code] to work with d
 
 # Plugin: Ask Sqlite
 
-If you work with SQLite file, you may also try our newly created plugin "[ask sqlite](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/ask%20sqlite.py)".
+If you work with SQLite files, you may also try our newly created plugin "[ask sqlite](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/ask%20sqlite.py)".
 
-<img width="1552" alt="ask_sqlite" src="https://github.com/eliranwong/letmedoit/assets/25262722/a2761792-fee3-4154-8b6f-30e2f264b055">
+![ask_sqlite1](https://github.com/eliranwong/letmedoit/assets/25262722/18def626-d9d9-4df9-bf32-4c92cb8eb498)
+
+![ask_sqlite2](https://github.com/eliranwong/letmedoit/assets/25262722/9321cc96-b33f-47cd-b4ba-ef020b218e03)
