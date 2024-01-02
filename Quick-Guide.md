@@ -24,6 +24,10 @@ When virtual environment is applied, e.g.
 
 > letmedoit
 
+# Enter your OpenAI API Key for the First Launch
+
+<img width="857" alt="EnterOpenAI_API_key" src="https://github.com/eliranwong/letmedoit/assets/25262722/5e57ee82-49eb-4ea2-a7f0-87df542fc5a0">
+
 # Prompt Interface
 
 Simply enter your request in the prompt interface.
