@@ -23,3 +23,7 @@ To obtain an OpenAI API key, you can follow these steps:
 Charges are applied based on usage:
 
 Read pricing at https://openai.com/pricing
+
+# Enter your OpenAI API Key for the First Launch
+
+<img width="857" alt="EnterOpenAI_API_key" src="https://github.com/eliranwong/letmedoit/assets/25262722/5e57ee82-49eb-4ea2-a7f0-87df542fc5a0">
