@@ -20,6 +20,40 @@ Alternately, you can enable our LetMeDoIt AI plugin "[create ai assistants](http
 
 > create a team of AI assistants to write a Christmas drama
 
+# Customisation
+
+You can customise:
+
+* Maximum number of agents to be created
+
+* Maximum round of group chat
+
+To work with plugin "create ai assistants", customise these settings by:
+
+1. Enter a blank entry "" into LetMeDoIt AI prompt to open the action menu
+
+2. Select the configuration you want to change
+
+3. Save your changes
+
+You can also do it with built-in CLI options, e.g.:
+
+Run from LetMeDoIt AI prompt
+
+> !autobuilder -h
+
+> !autobuilder "write a dummpy PySide6 app" # specify a task
+
+> !autobuilder -c "saved_building_config.json" # load saved building config file
+
+> !autobuilder -a 5 # specify the maximum number of agents
+
+> !autobuilder -r 12 # specify the maximum round of group chat
+
+> !autobuilder -o true # enable OpenAI Assistant API
+
+> !autobuilder -o false # disable OpenAI Assistant API
+
 # Re-use Agent Configurations
 
 Agents configurations are saved in directory \~//letmedoit/autogen/builder after a task is executed.
