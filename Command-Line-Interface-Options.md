@@ -34,6 +34,12 @@
 
 Remarks: "letmedoit", "myhand", "cybertask" and "taskwiz" support the same options listed above
 
+## A Simple ChatBot
+
+> chatgpt # a simple chatbot without function calling, it is created to work with other projects
+
+> chatgpt -h
+
 ## Built-in text editor
 
 > etextedit # launched built-in text editor eTextEdit
