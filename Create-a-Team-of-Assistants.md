@@ -6,9 +6,13 @@ LetMeDoIt AI integrates Microsoft AutoGen agents for task execution or problem s
 
 One of the integrated tools is autobuilder, which can create a team of AI assistants based on a requested task.
 
-You can run it standalone:
+You can run it directly from terminal:
 
 > autobuilder
+
+Or you can call a standalone instance from LetMeDoIt AI prompt, starting with "!":
+
+> ! autobuilder
 
 Alternately, you can enable our LetMeDoIt AI plugin "[create ai assistants](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/create%20ai%20assistants.py)" to seamlessly call autobuilder to execute your task, e.g.
 
