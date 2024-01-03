@@ -20,6 +20,8 @@ Alternately, you can enable our LetMeDoIt AI plugin "[create ai assistants](http
 
 Agents configurations are saved in directory \~//letmedoit/autogen/builder after a task is executed.
 
-You can simply re-use the configurations or modify it for further execution, by using -c flag, e.g.
+You can simply re-use the configurations or modify it for further execution, by using -c flag.
+
+Start your LetMeDoIt AI prompt with "!autobuilder -c", e.g.:
 
 > !autobuilder -c /Users/username/letmedoit/autogen/builder/2024-01-03_00_00_00_915135_demo.json
