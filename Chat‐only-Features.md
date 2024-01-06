@@ -6,7 +6,7 @@ Though LetMeDoIt AI has its strength to both chat and execute tasks, there may b
 
 2. Use less tokens, as chat-only features does not include any functions in the message chain.
 
-3. Use model with larger context window, e.g.
+3. Use models with larger context window, e.g.
 
 * geminipro - a multiturn chat bot built on Google [Gemini Pro & Gemini Pro Vision](https://cloud.google.com/vertex-ai/docs/generative-ai/multimodal/overview) (LLM: Gemini Pro)
 
