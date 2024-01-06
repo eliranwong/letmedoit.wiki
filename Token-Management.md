@@ -8,7 +8,7 @@ You can check token count for the current message chain:
 
 1. Manually, by pressing keyboard combo "escape + c"
 
-2. Dynamically (real-time), by enabling "dynamic token count" via action menu [Remarks: This feature may cause some delay for typing on low-end devices]
+2. Dynamically (real-time), by enabling "dynamic token count" via action menu [Remarks: This feature may cause delay for typing on low-end devices]
 
 # Related Settings
 
