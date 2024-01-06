@@ -22,6 +22,7 @@
 [Save Chart Content Locally](https://github.com/eliranwong/letmedoit/wiki/Save-Chart-Content-Locally)<br>
 [Work with Text Selection](https://github.com/eliranwong/letmedoit/wiki/Work-with-Text-Selection)<br>
 [Work with File Selection](https://github.com/eliranwong/letmedoit/wiki/Work-with-File-Selection)<br>
+[System Tray](https://github.com/eliranwong/letmedoit/wiki/System-Tray-for-Quick-Access)<br>
 
 # Selective Features
 
