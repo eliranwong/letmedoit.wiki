@@ -1,6 +1,6 @@
 # Chat-only Features
 
-Though LetMeDoIt AI has its advantage to both chat and execute tasks, there may be several reasons you want to use chat-only features in some cases, e.g.:
+Though LetMeDoIt AI has its strength to both chat and execute tasks, there may be several reasons you want to use chat-only features in some cases, e.g.:
 
 1. Focus on conversation without triggering a function call
 
