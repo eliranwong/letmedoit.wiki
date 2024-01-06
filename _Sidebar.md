@@ -14,6 +14,7 @@
 [Quick Guide](https://github.com/eliranwong/letmedoit/wiki/Quick-Guide)<br>
 [ChatGPT API Key](https://github.com/eliranwong/letmedoit/wiki/ChatGPT-API-Key)<br>
 [Google API Setup](https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup)<br>
+[Token Management](https://github.com/eliranwong/letmedoit/wiki/Token-Management)<br>
 [Command Line Interface Options](https://github.com/eliranwong/letmedoit/wiki/Command-Line-Interface-Options)<br>
 [Command Execution](https://github.com/eliranwong/letmedoit/wiki/Command-Execution)<br>
 [Chat-only Features](https://github.com/eliranwong/letmedoit/wiki/Chat%E2%80%90only-Features)<br>
