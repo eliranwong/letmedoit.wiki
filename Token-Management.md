@@ -12,6 +12,8 @@ You can check token count for the current message chain:
 
 # Related Settings
 
+Enter a blank entry to open the action menu for changes in related settings.
+
 You can:
 
 * select a right model, with a particular token limit
