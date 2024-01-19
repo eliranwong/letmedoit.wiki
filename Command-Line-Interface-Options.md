@@ -36,9 +36,13 @@ Remarks: "letmedoit", "myhand", "cybertask" and "taskwiz" support the same optio
 
 ## A Simple ChatBot
 
-> chatgpt # a simple chatbot without function calling, it is created to work with other projects
+> chatgpt # a simple chatbot without function calling, it is created to focus on conversation only
 
 > chatgpt -h
+
+## Built-in command prompt
+
+> commandprompt
 
 ## Built-in text editor
 
