@@ -26,8 +26,6 @@ You can customise:
 
 * Maximum number of agents to be created
 
-* Maximum round of group chat
-
 To work with plugin "create ai assistants", customise these settings by:
 
 1. Enter a blank entry "" into LetMeDoIt AI prompt to open the action menu
@@ -47,12 +45,6 @@ Run from LetMeDoIt AI prompt
 > !autobuilder -c "saved_building_config.json" # load saved building config file
 
 > !autobuilder -a 5 # specify the maximum number of agents
-
-> !autobuilder -r 12 # specify the maximum round of group chat
-
-> !autobuilder -o true # enable OpenAI Assistant API
-
-> !autobuilder -o false # disable OpenAI Assistant API
 
 # Re-use Agent Configurations
 
