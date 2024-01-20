@@ -48,7 +48,7 @@ Run from LetMeDoIt AI prompt
 
 # Re-use Agent Configurations
 
-Agents configurations are saved in directory \~//letmedoit/autogen/builder after a task is executed.
+Agents configurations are saved in directory \~/letmedoit/autogen/builder after a task is executed.
 
 You can simply re-use the configurations or modify it for further execution, by using -c flag.
 
