@@ -44,6 +44,7 @@
 [Modify your images with simple words](https://github.com/eliranwong/letmedoit/wiki/Modify-your-images-with-simple-words)<br>
 [Work with Database Files](https://github.com/eliranwong/letmedoit/wiki/Work-with-Database-Files)<br>
 [Create a Team of AI Assistants](https://github.com/eliranwong/letmedoit/wiki/Create-a-Team-of-Assistants)<br>
+[Search and Load Chat Records](https://github.com/eliranwong/letmedoit/wiki/Search-and-Load-Old-Conversations)<br>
 
 # Plugins<br>
 [Plugins ‐ Overview](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview)<br>
