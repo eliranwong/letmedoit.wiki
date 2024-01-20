@@ -51,7 +51,6 @@
 [Plugins ‐ Input Suggestions](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Input-Suggestions)<br>
 [Plugins ‐ Install Additional Packages](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Install-Additional-Packages)<br>
 [Plugins ‐ Predefined Contexts](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Predefined-Contexts)<br>
-[Plugins ‐ Predefined Instructions](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Predefined-Instructions)<br>
 [Plugins ‐ Transform Text Output](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Transform-Text-Output)<br>
 [Plugins ‐ Work with LetMeDoIt AI Configurations](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Work-with-LetMeDoIt-AI-Configurations)<br>
 [Plugins ‐ Function Calling](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Function-Calling)<br>
