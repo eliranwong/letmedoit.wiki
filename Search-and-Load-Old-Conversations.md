@@ -8,6 +8,12 @@ From version 2.0.93, you can:
 
 ![search_chat_records_0](https://github.com/eliranwong/letmedoit/assets/25262722/f2fb9c1c-d239-4723-b9ff-65634863d96f)
 
+# Enable Plugin "search chat records"
+
+This feature is offered via plugin "[search chat records](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/search%20chat%20records.py)".  Therefore, you need to make sure this plugin is enabled to use this feature.
+
+Read https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview#enable--disable-individual-plugins
+
 # Demo
 
 1. Start a conversation.
