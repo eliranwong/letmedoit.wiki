@@ -1,1 +1,29 @@
 # Action Menu
+
+![action_menu_0](https://github.com/eliranwong/letmedoit/assets/25262722/5519d920-94db-4575-b66f-0f4a7549544e)
+
+# Quick Actions
+
+Special entries that starts with a dot '.' trigger a quick action directly.
+
+For example, entering '.new' to start a new chat, '.exit' to exit the current feature or the app, etc.
+
+Press 'ctrl+k' and scroll to the bottom for a full list of quick actions
+
+![action_menu_3](https://github.com/eliranwong/letmedoit/assets/25262722/53b71a13-ce24-4efa-85ef-cf387ede5082)
+
+# Input suggestions
+
+You don't need to memorise all actions, you may simply type a keyword and get some suggestions, e.g. type "model"
+
+![action_menu_1](https://github.com/eliranwong/letmedoit/assets/25262722/0030aa56-8806-4ec7-b578-007202bc24ce)
+
+# Filter the Action Menu
+
+You can filter the action menu with a keyword.
+
+e.g. to filter options related to 'model', enter
+
+> .model
+
+![action_menu_2](https://github.com/eliranwong/letmedoit/assets/25262722/4e552377-7568-49e6-88ad-c7c6dc3a984e)
