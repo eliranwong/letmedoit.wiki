@@ -1,6 +1,10 @@
 # Command Line Interface Options
 
-<img width="994" alt="Screenshot 2023-12-11 at 10 46 22" src="https://github.com/eliranwong/letmedoit/assets/25262722/735844c4-30f1-43a4-899f-39b6a062aa3e">
+Run the following command to read all cli options:
+
+> letmedoit -h
+
+<img width="875" alt="cli_options" src="https://github.com/eliranwong/letmedoit/assets/25262722/2c80ca8c-5a4d-44ac-9cf1-37ddedaa9abd">
 
 ## Basic
 
