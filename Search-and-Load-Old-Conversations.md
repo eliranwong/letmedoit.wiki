@@ -61,3 +61,5 @@ e.g. launch LetMeDoIt AI and load previous saved chat records with a file path
 > letmedoit -l /home/username/letmedoit/chats/2024-01/2024-01-21_00_08_37.txt
 
 The option '-l' work only if plugin 'search chat records' is enabled.
+
+Remarks: Chat ID is the filename of the chat records saved in storage directory.
