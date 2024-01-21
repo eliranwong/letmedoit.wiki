@@ -30,7 +30,7 @@ Read https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview#ena
 
 2. Save the conversation
 
-Each conversation is automatically saved when you start a new chat or exit the app properly by pressing "ctrl+q" or entering ".exit".
+Each conversation is automatically saved when you start a new chat (by pressing "ctrl+n" or entering ".new") or exit the app properly (by pressing "ctrl+q" or entering ".exit").
 
 Alternately, you can manually save the conversation (use action menu or entering ".save").
 
@@ -41,6 +41,10 @@ Alternately, you can manually save the conversation (use action menu or entering
 4. Load an old chat with a chat ID
 
 ![search_chat_records_3](https://github.com/eliranwong/letmedoit/assets/25262722/181ca402-eaeb-4ab1-8955-3d093f076a87)
+
+# Where does Saved Conversations Locate?
+
+Depends on your configuration about "local storage", it is saved in "\~/letmedoit/chats" by default, where "\~" denotes home directory.
 
 # Launch LetMeDoIt AI and Lord Saved Chat Records
 
