@@ -33,3 +33,13 @@ Alternately, you can manually save the conversation (use action menu or entering
 4. Load an old chat with a chat ID
 
 ![search_chat_records_3](https://github.com/eliranwong/letmedoit/assets/25262722/181ca402-eaeb-4ab1-8955-3d093f076a87)
+
+# Launch LetMeDoIt AI and Lord Saved Chat Records
+
+You can launch LetMeDoIt AI and load a specific saved conversations via cli options
+
+> letmedoit -l 2024-01-21_00_08_37 # launch LetMeDoIt AI and load previous saved chat records with ID "2024-01-21_00_08_37"
+
+> letmedoit -l /home/username/letmedoit/chats/2024-01/2024-01-21_00_08_37.txt # launch LetMeDoIt AI and load previous saved chat records with a file path
+
+The option '-l' work only if plugin 'search chat records' is enabled.
