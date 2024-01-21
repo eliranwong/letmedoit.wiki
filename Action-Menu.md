@@ -1,6 +1,12 @@
 # Action Menu
 
+You can configure some settings or launch some actions via LetMeDoIt action menu.
+
 ![action_menu_0](https://github.com/eliranwong/letmedoit/assets/25262722/5519d920-94db-4575-b66f-0f4a7549544e)
+
+# Launch Action Menu
+
+Enter a blank entry '' in the LetMeDoIt prompt to launch the action menu.
 
 # Shortcut Keys
 
