@@ -12,6 +12,7 @@
 # Basics
 
 [Quick Guide](https://github.com/eliranwong/letmedoit/wiki/Quick-Guide)<br>
+[Action Menu](https://github.com/eliranwong/letmedoit/wiki/Action-Menu)<br>
 [ChatGPT API Key](https://github.com/eliranwong/letmedoit/wiki/ChatGPT-API-Key)<br>
 [Google API Setup](https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup)<br>
 [Token Management](https://github.com/eliranwong/letmedoit/wiki/Token-Management)<br>
