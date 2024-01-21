@@ -38,6 +38,8 @@
 
 Remarks: "letmedoit", "myhand", "cybertask" and "taskwiz" support the same options listed above
 
+Remarks: The option '-l' work only if plugin 'search chat records' is enabled. Read https://github.com/eliranwong/letmedoit/wiki/Search-and-Load-Old-Conversations
+
 ## A Simple ChatBot
 
 > chatgpt # a simple chatbot without function calling, it is created to focus on conversation only
