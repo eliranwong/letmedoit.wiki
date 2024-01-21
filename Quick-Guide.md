@@ -58,6 +58,10 @@ In multiline input, press "escape+enter" to complete an entry.
 
 You can also use our built-in text editor "eTextEdit" to edit your entry by pressing "ctrl+e".  After you finish editing, press "ctrl+s" to save and "ctrl+q" to return to LetMeDoIt AI prompt.
 
+# Action Menu
+
+https://github.com/eliranwong/letmedoit/wiki/Action-Menu
+
 # Run Python Code Directly
 
 You can enter python codes directly into LetMeDoIt prompts.
