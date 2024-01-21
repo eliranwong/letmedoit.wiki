@@ -18,6 +18,10 @@
 
 > letmedoit "Hi!" # launch LetMeDoIt AI with default entry "Hi!"
 
+> letmedoit -l 2024-01-21_00_08_37 # launch LetMeDoIt AI and load previous saved chat records with ID "2024-01-21_00_08_37"
+
+> letmedoit -l /home/username/letmedoit/chats/2024-01/2024-01-21_00_08_37.txt # launch LetMeDoIt AI and load previous saved chat records with a file path
+
 > letmedoit -r "Hi!" # launch LetMeDoIt AI and run default entry "Hi!"
 
 > letmedoit -f 'test.txt' # read file 'test.txt' as default entry
