@@ -2,9 +2,15 @@
 
 ![action_menu_0](https://github.com/eliranwong/letmedoit/assets/25262722/5519d920-94db-4575-b66f-0f4a7549544e)
 
-# Quick Actions
+# Shortcut Keys
 
-Special entries that starts with a dot '.' trigger a quick action directly.
+Some actions are assigned with shortcut keys, e.g. 'ctrl+n' to start a new start directly without launching the action menu.
+
+For a full list of key bindings, press 'ctrl+k' or enter '.keys' in LetMeDoIt prompt.
+
+# Shortcut Entries
+
+Shortcut entries that starts with a dot '.' trigger a quick action directly.
 
 For example, entering '.new' to start a new chat, '.exit' to exit the current feature or the app, etc.
 
