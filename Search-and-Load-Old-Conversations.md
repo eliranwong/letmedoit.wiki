@@ -10,7 +10,7 @@ From version 2.0.93, you can:
 
 # Use Case Examples
 
-For example,
+For examples,
 
 * research a topic with LetMeDoIt one day and continue it few days later by loading its conversations
 
