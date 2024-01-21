@@ -44,7 +44,9 @@ Alternately, you can manually save the conversation (use action menu or entering
 
 # Where does Saved Conversations Locate?
 
-Depends on your configuration about "local storage", it is saved in "\~/letmedoit/chats" by default, where "\~" denotes home directory.
+Depends on your configuration about "storage directory", it is saved in "\~/letmedoit/chats" by default, where "\~" denotes home directory.
+
+Remarks: You can change your "storage directory" via LetMeDoIt Action Menu, read https://github.com/eliranwong/letmedoit/wiki/Action-Menu
 
 # Launch LetMeDoIt AI and Lord Saved Chat Records
 
