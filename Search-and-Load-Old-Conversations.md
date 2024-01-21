@@ -42,7 +42,9 @@ Alternately, you can manually save the conversation (use action menu or entering
 
 ![search_chat_records_3](https://github.com/eliranwong/letmedoit/assets/25262722/181ca402-eaeb-4ab1-8955-3d093f076a87)
 
-# Where does Saved Conversations Locate?
+# Storage Directory
+
+Where does Saved Conversations Locate?
 
 Depends on your configuration about "storage directory", it is saved in "\~/letmedoit/chats" by default, where "\~" denotes home directory.
 
@@ -62,4 +64,4 @@ e.g. launch LetMeDoIt AI and load previous saved chat records with a file path
 
 The option '-l' work only if plugin 'search chat records' is enabled.
 
-Remarks: Chat ID is the filename of the chat records saved in storage directory.
+Remarks: Chat ID is the filename of the chat records saved in the storage directory.
