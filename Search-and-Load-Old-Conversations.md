@@ -52,8 +52,12 @@ Remarks: You can change your "storage directory" via LetMeDoIt Action Menu, read
 
 You can launch LetMeDoIt AI and load a specific saved conversations via cli options
 
-> letmedoit -l 2024-01-21_00_08_37 # launch LetMeDoIt AI and load previous saved chat records with ID "2024-01-21_00_08_37"
+e.g. launch LetMeDoIt AI and load previous saved chat records with ID "2024-01-21_00_08_37"
 
-> letmedoit -l /home/username/letmedoit/chats/2024-01/2024-01-21_00_08_37.txt # launch LetMeDoIt AI and load previous saved chat records with a file path
+> letmedoit -l 2024-01-21_00_08_37
+
+e.g. launch LetMeDoIt AI and load previous saved chat records with a file path
+
+> letmedoit -l /home/username/letmedoit/chats/2024-01/2024-01-21_00_08_37.txt
 
 The option '-l' work only if plugin 'search chat records' is enabled.
