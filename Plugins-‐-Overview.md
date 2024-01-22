@@ -12,9 +12,9 @@ Tailor LetMeDoIt AI to suit your unique needs and preferences. With support for 
 
 LetMeDoIt AI executes enabled plugins when it starts and when plugin selection is changed.
 
-## Full Example on how to create a custom plugin - a step-by-step Guide
+# How to Create a Plugin for Task Execution?
 
-To learn about how to create a custom plugin with a step-by-step guide, read:
+This is a step-by-step guide to demonstrate how to write a custom LetMeDoItAI plugin that supports function calling for task execution:
 
 https://github.com/eliranwong/letmedoit/wiki/How-to-Write-a-Custom-Plugin
 
