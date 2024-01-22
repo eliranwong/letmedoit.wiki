@@ -68,8 +68,6 @@ Remarks: The option '-l' work only if plugin 'search chat records' is enabled. R
 
 > autoretriever # launch "AutoGen Retriever"
 
-> autoteachable # launch "AutoGen Teachable"
-
 > autobuilder # launch "AutoGen Agent Builder"
 
 Read more about AutoGen Integration at: https://github.com/eliranwong/letmedoit/wiki/Integration-with-AutoGen
