@@ -6,7 +6,7 @@ You may refer to our original post at https://github.com/eliranwong/letmedoit/is
 
 # Decide what you want to do with the plugin
 
-In this demonstration, I am going to develop a LetMeDoIt AI plugin to check the latest news about something.
+In this demonstration, I am going to develop a LetMeDoIt AI plugin to check the latest news about anything.
 
 # STEP 1 - Research
 
