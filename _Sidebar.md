@@ -47,6 +47,7 @@
 [Work with Database Files](https://github.com/eliranwong/letmedoit/wiki/Work-with-Database-Files)<br>
 [Create a Team of AI Assistants](https://github.com/eliranwong/letmedoit/wiki/Create-a-Team-of-Assistants)<br>
 [Search and Load Chat Records](https://github.com/eliranwong/letmedoit/wiki/Search-and-Load-Old-Conversations)<br>
+[Search Weather Information](https://github.com/eliranwong/letmedoit/wiki/Search-Weather-Information)<br>
 
 # Plugins<br>
 [Plugins ‐ Overview](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview)<br>
@@ -62,7 +63,6 @@
 [Plugins ‐ Work with Non‐conversational Model](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Work-with-Non%E2%80%90conversational-Model)<br>
 [Plugins ‐ Integrate Text‐to‐speech Feature](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Integrate-Text%E2%80%90to%E2%80%90speech-Feature)<br>
 [Plugins ‐ Integrate Other Shared Utilities](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Integrate-Other-Shared-Utilities)<br>
-[Plugins ‐ Access Weather Information](https://github.com/eliranwong/letmedoit/wiki/Search-Weather-Information)<br>
 
 # Comparison
 
