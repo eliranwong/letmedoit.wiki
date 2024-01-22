@@ -20,6 +20,8 @@ You may enable developer option to activate advanced features designed for devel
 
 * file / folder names in the current directory are automatically loaded as input suggestions, so suggestions changes as users change to different directories
 
+* config attributes are added to input suggestions
+
 <img width="449" alt="filename_suggestions" src="https://github.com/eliranwong/letmedoit/assets/25262722/f0742c12-b1d1-45e9-a82a-ce861930684b">
 
 You may try:
