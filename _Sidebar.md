@@ -62,7 +62,7 @@
 [Plugins ‐ Work with Non‐conversational Model](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Work-with-Non%E2%80%90conversational-Model)<br>
 [Plugins ‐ Integrate Text‐to‐speech Feature](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Integrate-Text%E2%80%90to%E2%80%90speech-Feature)<br>
 [Plugins ‐ Integrate Other Shared Utilities](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Integrate-Other-Shared-Utilities)<br>
-[Access Weather Information](https://github.com/eliranwong/letmedoit/wiki/Search-Weather-Information)<br>
+[Plugins ‐ Access Weather Information](https://github.com/eliranwong/letmedoit/wiki/Search-Weather-Information)<br>
 
 # Comparison
 
