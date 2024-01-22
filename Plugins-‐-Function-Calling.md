@@ -267,7 +267,7 @@ For example, in plugin "[download YouTube media](https://github.com/eliranwong/l
 
 4. Return an empty string
 
-Return an empty string "" if you just want to function to be executed without extending the conversation.
+Return an empty string "" if you just want to function to be executed without a follow-up text response to be generated.
 
 In our plugin "[bible](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/bible.py)", the function "search_bible" returns "" after it is executed.  No further information is passed back to ChatGPT. The conversation with ChatGPT will not be extended unless the user enters a new 
 message.
