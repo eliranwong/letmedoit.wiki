@@ -116,6 +116,14 @@ Alternately, use our full-featured integrated system command prompt by pressing 
 
 Tips: enter "[" to display related input suggestions
 
+Shortcut entries that starts with ".", read https://github.com/eliranwong/letmedoit/wiki/Action-Menu#shortcut-entries
+
+Tips: enter "." to display related input suggestions
+
+# Developer Mode
+
+https://github.com/eliranwong/letmedoit/wiki/Developer-Option
+
 # Upgrade
 
 You can manually upgrade by running:
