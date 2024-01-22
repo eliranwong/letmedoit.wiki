@@ -6,8 +6,6 @@ We have created a few interactive chat powered by AutoGen:
 
 * "AutoGen Retriever": a simple chat to extract information from documents
 
-* "Autogen Teachable": a simple chat to interact with AutoGen teachable
-
 * "Autogen Math": a simple math chat
 
 * "AutoGen Agent Builder": build a group of AI assistants to accomplish a task
@@ -24,10 +22,6 @@ To launch "AutoGen Retriever" from LetMeDoIt AI:
 
 > !autoretriever
 
-To launch "AutoGen Teachable" from LetMeDoIt AI:
-
-> !autoteachable
-
 To launch "AutoGen Math" from LetMeDoIt AI:
 
 > !automath
@@ -43,6 +37,8 @@ To launch "AutoGen Agent Builder" from LetMeDoIt AI:
 > !autobuilder -c "saved_building_config.json" # load saved building config file
 
 > !autobuilder -a 5 # specify the maximum number of agents
+
+> !autobuilder -o True # use OpenAI Assistant API
 
 Tips: Enter "!auto" to get related input suggestion
 
