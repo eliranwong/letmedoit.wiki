@@ -22,7 +22,7 @@ You may enable developer option to activate advanced features designed for devel
 
 * config attributes are added to input suggestions
 
-<img width="449" alt="filename_suggestions" src="https://github.com/eliranwong/letmedoit/assets/25262722/f0742c12-b1d1-45e9-a82a-ce861930684b">
+![developer_mode](https://github.com/eliranwong/letmedoit/assets/25262722/02b47363-9942-45ec-a4dd-bc118939a5c5)
 
 You may try:
 
