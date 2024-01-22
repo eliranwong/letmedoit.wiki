@@ -12,6 +12,12 @@ Tailor LetMeDoIt AI to suit your unique needs and preferences. With support for 
 
 LetMeDoIt AI executes enabled plugins when it starts and when plugin selection is changed.
 
+## Full Example on how to create a custom plugin - a step-by-step Guide
+
+To learn about how to create a custom plugin with a step-by-step guide, read:
+
+https://github.com/eliranwong/letmedoit/wiki/How-to-Write-a-Custom-Plugin
+
 # How to Modify a Built-in Plugin?
 
 Built-in plugins are located in directory "[plugins](https://github.com/eliranwong/letmedoit/tree/main/package/letmedoit/plugins)" under package directory.
