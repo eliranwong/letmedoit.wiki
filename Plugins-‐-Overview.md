@@ -50,6 +50,12 @@ LetMeDoIt AI utilizes 'config' modules to interact with plugins. Developers can 
 
 * config.chatGPTApiAvailableFunctions [read more](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Function-Calling)
 
+# Enable a Plugin to Execute Task
+
+To enable a plugin to execute a task, instead of generating text only, integrate function calling feature in the plugin.
+
+Read https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Function-Calling
+
 # Install Additional Packages with Plugins
 
 https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Install-Additional-Packages
