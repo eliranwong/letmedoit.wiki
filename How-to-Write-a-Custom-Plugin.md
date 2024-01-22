@@ -64,7 +64,7 @@ def search_latest_news(keywords: str) -> None:
 
 As I want LetMeDoIt AI to extract the keywords from user input, which is natural language, I need to develop a function signature to work with ChatGPT model that supports [function calling](https://platform.openai.com/docs/guides/function-calling).
 
-I decide that I need only one variable in the signature, i.e. keyword
+I decided that I need only one variable in the signature, i.e. keyword
 
 Below is the signature that I prepared for the plugin:
 
@@ -93,10 +93,10 @@ Add the following lines to the plugin.  You may read the self-explanatory commen
 # Add the following line to tell LetMeDoIt AI that this plugin work with function calling feature.
 config.pluginsWithFunctionCall.append("search_latest_news")
 
-# The following line adds the function signature, that we prepared in STEP 3, to the full list of all function signatures that work with LetMeDoIt AI.
+# The following line adds the function signature, that I prepared in STEP 3, to the full list of all function signatures that work with LetMeDoIt AI.
 config.chatGPTApiFunctionSignatures.append(functionSignature)
 
-# The following line tells LetMeDoIt AI to call the method "search_latest_news" that we added in this plugin when the function signature "search_latest_news" is loaded.
+# The following line tells LetMeDoIt AI to call the method "search_latest_news" that I added in this plugin when the function signature "search_latest_news" is loaded.
 config.chatGPTApiAvailableFunctions["search_latest_news"] = search_latest_news
 
 # The following line is optional. It adds an input suggestion to LetMeDoIt AI user input prompt
@@ -105,9 +105,9 @@ config.inputSuggestions.append("Tell me the latest news about ")
 
 # STEP 5 - Modify the Task Execution Method
 
-In this step, we modified the task execution method we developed in STEP 2.
+In this step, I modified the task execution method I developed in STEP 2.
 
-As LetMeDoIt AI passes all arguments to the called function as a dictionary, we made the following changes:
+As LetMeDoIt AI passes all arguments to the called function as a dictionary, I made the following changes:
 
 1. change the argument type to dictionary and name the argument as "function_args".
 2. add a line, the first line, in the method to get the string "keywords" from the dictionary "function_args".
@@ -129,7 +129,7 @@ def search_latest_news(function_args: dict) -> str:
     return ""
 ```
 
-In this example, we make it simple to print all the information when the function method "search_latest_news" is called and return an empty string.
+In this example, I make it simple to print all the information when the function method "search_latest_news" is called and return an empty string.
 
 Depending on what you want, you can finish the function method differently.  For example, if you want to pass the retrieved information to ChatGPT to generate a response based on the retrieved information, instead of printing all information directly, you can modify the method like this one below:
 
@@ -231,10 +231,10 @@ functionSignature = {
 # Add the following line to tell LetMeDoIt AI that this plugin work with function calling feature.
 config.pluginsWithFunctionCall.append("search_latest_news")
 
-# The following line adds the function signature, that we prepared in STEP 3, to the full list of all function signatures that work with LetMeDoIt AI.
+# The following line adds the function signature, that I prepared in STEP 3, to the full list of all function signatures that work with LetMeDoIt AI.
 config.chatGPTApiFunctionSignatures.append(functionSignature)
 
-# The following line tells LetMeDoIt AI to call the method "search_latest_news" that we added in this plugin when the function signature "search_latest_news" is loaded.
+# The following line tells LetMeDoIt AI to call the method "search_latest_news" that I added in this plugin when the function signature "search_latest_news" is loaded.
 config.chatGPTApiAvailableFunctions["search_latest_news"] = search_latest_news
 
 # The following line is optional. It adds an input suggestion to LetMeDoIt AI user input prompt
@@ -247,13 +247,13 @@ Check if your plugin's dependencies are installed with LetMeDoIt AI package by d
 
 If not, activate your LetMeDoIt AI environment and install dependencies.
 
-In this case, we install package "feedparser", run in terminal:
+In this case, I install package "feedparser", run in terminal:
 
 > cd \~/apps/letmedoit/bin/activate
 
 > pip install feedparser
 
-Remarks: "\~/apps/letmedoit" is where we set up an environment for installing LetMeDoIt AI on our tested device.
+Remarks: "\~/apps/letmedoit" is where I set up an environment for installing LetMeDoIt AI on our tested device.
 
 # STEP 9 - Testing
 
@@ -275,7 +275,7 @@ To share your plugin with other users, submit a pull request to our repository a
 
 https://github.com/eliranwong/letmedoit/
 
-We finally uploaded this example plugin to:
+I finally uploaded this example plugin to:
 
 https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/search%20latest%20news.py
 
