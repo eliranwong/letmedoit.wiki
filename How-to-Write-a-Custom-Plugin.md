@@ -1,6 +1,6 @@
 # How to Write a Custom Plugin - Step-by-step Guide
 
-This is a step-by-step guide to demonstrate how to write a custom LetMeDoItAI plugin.
+This is a step-by-step guide to demonstrate how to write a custom LetMeDoItAI plugin that supports function calling for task execution.
 
 You may refer to our original post at https://github.com/eliranwong/letmedoit/issues/31
 
