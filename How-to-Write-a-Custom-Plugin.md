@@ -275,6 +275,10 @@ To share your plugin with other users, submit a pull request to our repository a
 
 https://github.com/eliranwong/letmedoit/
 
+We finally uploaded this example plugin to:
+
+https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/search%20latest%20news.py
+
 # Read more
 
 About LetMeDoIt AI plugins
