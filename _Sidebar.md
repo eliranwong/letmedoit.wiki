@@ -49,6 +49,7 @@
 
 # Plugins<br>
 [Plugins ‐ Overview](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview)<br>
+[Plugins - How to Write a Custom Plugin](https://github.com/eliranwong/letmedoit/wiki/How-to-Write-a-Custom-Plugin)<br>
 [Plugins ‐ Add Aliases](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Add-Aliases)<br>
 [Plugins ‐ Input Suggestions](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Input-Suggestions)<br>
 [Plugins ‐ Install Additional Packages](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Install-Additional-Packages)<br>
