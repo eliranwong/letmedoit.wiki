@@ -270,3 +270,7 @@ Below is the screenshot of the result.
 To share your plugin with other users, submit a pull request to our repository at:
 
 https://github.com/eliranwong/letmedoit/
+
+# Read more about Plugins with Function Call
+
+https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Function-Calling
