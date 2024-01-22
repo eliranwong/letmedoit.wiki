@@ -38,6 +38,8 @@ To launch "AutoGen Agent Builder" from LetMeDoIt AI:
 
 > !autobuilder -a 5 # specify the maximum number of agents
 
+> !autobuilder -r 10 # specify the maximum round of group chat
+
 > !autobuilder -o True # use OpenAI Assistant API
 
 Tips: Enter "!auto" to get related input suggestion
