@@ -271,6 +271,12 @@ To share your plugin with other users, submit a pull request to our repository a
 
 https://github.com/eliranwong/letmedoit/
 
-# Read more about Plugins with Function Call
+# Read more
+
+About LetMeDoIt AI plugins
+
+https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview
+
+About LetMeDoIt AI Plugins that support Function Calling
 
 https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Function-Calling
