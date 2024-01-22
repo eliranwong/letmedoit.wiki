@@ -1,6 +1,6 @@
 # Search Weather Information
 
-[Enable plugin](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview#enable--disable-individual-plugins) "search weather info" to access weather information about a particular area.
+[Enable plugin](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview#enable--disable-individual-plugins) "[search weather info](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/search%20weather%20info.py)" to access weather information about a particular area.
 
 # OpenWeatherMap API Key Setup
 
