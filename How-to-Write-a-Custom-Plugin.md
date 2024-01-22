@@ -267,6 +267,10 @@ Below is the screenshot of the result.
 
 # STEP 10 - Share Your Plugin With Other Users [OPTIONAL]
 
+All plugins that shared with other users are made available at:
+
+https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/
+
 To share your plugin with other users, submit a pull request to our repository at:
 
 https://github.com/eliranwong/letmedoit/
