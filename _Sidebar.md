@@ -48,6 +48,7 @@
 [Create a Team of AI Assistants](https://github.com/eliranwong/letmedoit/wiki/Create-a-Team-of-Assistants)<br>
 [Search and Load Chat Records](https://github.com/eliranwong/letmedoit/wiki/Search-and-Load-Old-Conversations)<br>
 [Search Weather Information](https://github.com/eliranwong/letmedoit/wiki/Search-Weather-Information)<br>
+[Search Financial Data](https://github.com/eliranwong/letmedoit/wiki/Search-Financial-Data)<br>
 
 # Plugins<br>
 [Plugins ‐ Overview](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Overview)<br>
