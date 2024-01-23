@@ -75,7 +75,7 @@ functionSignature = {
                 "description": "Package name",
             },
         },
-        "required": ["code"],
+        "required": ["package"],
     },
 }
 
