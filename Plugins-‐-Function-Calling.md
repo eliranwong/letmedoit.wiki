@@ -15,19 +15,75 @@ code based on traceback errors.
 
 Overall, the function calling features of ChatGPT in LetMeDoIt AI empower you to perform a wide range of tasks, automate workflows, access external resources, and leverage the power of Python programming. It combines the capabilities of a virtual assistant and a code execution environment, making it a powerful tool for both productivity and development purposes.
 
-# How to write a plugin with function calls?
+# How to write a custom plugin that supports function calls?
 
 To work with function calling, modify config.chatGPTApiFunctionSignatures and config.chatGPTApiAvailableFunctions in your plugins.
 
-We modified the official example at https://platform.openai.com/docs/guides/gpt/function-calling as an example to write a ChatGPT-GUI plugin that work with ChatGPT function calling.
+Each function call plugin has four essential elements:
 
-Each function call plugin has two essential elements:
+1. Import statement of letmedoit config
 
-1. Write a function signature and add to config.chatGPTApiFunctionSignatures
+> from letmedoit import config
 
-2. Write a function method and add to config.chatGPTApiAvailableFunctions
+2. A function method for task execution
 
-# For example
+3. A function signature to communicate with ChatGPT about when to use the plugin and what arguments the arguments required by the function method
+
+4. Integration of the function method and the function signature into LetMeDoIt AI:
+
+* Tell LetMeDoIt AI that the plugin works with function calling by adding it to config.pluginsWithFunctionCall
+
+* Integrate the function method by adding it to config.chatGPTApiAvailableFunctions
+
+* Integrate the function signature by adding it to config.chatGPTApiFunctionSignatures
+
+# Example 1 - install python package
+
+Our plugin "install python package" install python package into the environment that runs LetMeDoIt AI upon users' request.  
+
+This plugin is the simplest one among our built-in plugins. It contains the four basic elements we mentioned above:
+
+1. import statements to import letmedoit config object and to import the install method
+2. a function method to install a python package for users
+3. a function signature to communicate with ChatGPT about when to use
+4. three lines to integrate the function method and signature into LetMeDoIt AI
+
+```
+# import statement
+from letmedoit import config
+from letmedoit.utils.install import installmodule
+
+# Function method
+def install_package(function_args):
+    package = function_args.get("package") # required
+    if package:
+        install = installmodule(f"--upgrade {package}")
+        return "Installed!" if install else f"Failed to install '{package}'!"
+    return ""
+
+# Function Signature
+functionSignature = {
+    "name": "install_package",
+    "description": f'''Install python package''',
+    "parameters": {
+        "type": "object",
+        "properties": {
+            "package": {
+                "type": "string",
+                "description": "Package name",
+            },
+        },
+        "required": ["code"],
+    },
+}
+
+# Integrate the signature and method into LetMeDoIt AI
+config.pluginsWithFunctionCall.append("install_package")
+config.chatGPTApiFunctionSignatures.append(functionSignature)
+config.chatGPTApiAvailableFunctions["install_package"] = install_package
+```
+
+# Example 2 - edit text
 
 In our plugin "[edit text](https://github.com/eliranwong/letmedoit/tree/main/package/letmedoit/plugins/edit%20text.py)", we have a function signature named "edit_text" and a function method "edit_text". Function arguments, "filename" in this case, specified in the function signature are passed to the function method as a dictionary.
 
@@ -81,7 +137,7 @@ config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["edit_text"] = edit_text
 ```
 
-# Another Example - Working with Both Required and Optional Arguments
+# Example 3 - Working with Both Required and Optional Arguments
 
 In our plugin "[add calendar event](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/add%20calendar%20event.py)", you can see there are both required and optional arguments specified in the function signature named "add_calendar_event". Required arguments are "calendar", "title", "description" and "start_time". Optional arguments are "url", "end_time" and "location". As all arguments are passed to the function method "add_calendar_event", developers can work with arguments with standard python dictionary methods.
 
@@ -191,6 +247,12 @@ functionSignature = {
 config.chatGPTApiFunctionSignatures.append(functionSignature)
 config.chatGPTApiAvailableFunctions["add_calendar_event"] = add_calendar_event
 ```
+
+# A Step-by-step Guide
+
+We wrote a step-by-step guide at:
+
+https://github.com/eliranwong/letmedoit/wiki/How-to-Write-a-Custom-Plugin
 
 # Passing Arguments from ChatGPT to the called functions
 
