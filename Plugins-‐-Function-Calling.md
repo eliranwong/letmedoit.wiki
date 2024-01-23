@@ -17,7 +17,7 @@ Overall, the function calling features of ChatGPT in LetMeDoIt AI empower you to
 
 # How to write a custom plugin that supports function calls?
 
-<b>[NEW]</b> We wrote a step-by-step guide to help you walk through plugin development:
+<b>[NEW]</b> We wrote a step-by-step guide to help you walk through the plugin development process:
 
 https://github.com/eliranwong/letmedoit/wiki/How-to-Write-a-Custom-Plugin
 
