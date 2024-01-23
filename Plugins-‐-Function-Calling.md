@@ -21,8 +21,6 @@ Overall, the function calling features of ChatGPT in LetMeDoIt AI empower you to
 
 https://github.com/eliranwong/letmedoit/wiki/How-to-Write-a-Custom-Plugin
 
-To work with function calling, modify config.chatGPTApiFunctionSignatures and config.chatGPTApiAvailableFunctions in your plugins.
-
 Each function call plugin has four essential elements:
 
 1. Import statement of letmedoit config
