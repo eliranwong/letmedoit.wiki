@@ -1,6 +1,6 @@
 # Search / Analyze Financial Data
 
-With LetMeDoIt AI plugin "search financial data" enabled, you can search or analyze financial data with simple words.
+With LetMeDoIt AI plugin "[search financial data](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/search%20financial%20data.py)" enabled, you can search or analyze financial data with simple words.
 
 # Search
 
