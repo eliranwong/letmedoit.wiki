@@ -50,13 +50,15 @@ https://github.com/eliranwong/letmedoit/wiki/Command-Line-Interface-Options
 
 # Multiline Input
 
-Press "ctrl+r" to insert a linebreak
+You can toggle between "single-line" and "multi-line" entry modes by pressing "ctrl+l"
 
-Alternately, switch between single and multiline input by pressing "ctrl+l"
+"Enter" and "Escape+Enter" behave differently in these two entry modes.
 
-In multiline input, press "escape+enter" to complete an entry.
+In "single-line" entry mode, pressing "Enter" completes an entry whereas pressing "Escape+Enter" starts a new line.
 
-You can also use our built-in text editor "eTextEdit" to edit your entry by pressing "ctrl+e".  After you finish editing, press "ctrl+s" to save and "ctrl+q" to return to LetMeDoIt AI prompt.
+In "single-line" entry mode, pressing "Escape+Enter" completes an entry whereas pressing "Enter" starts a new line.
+
+To have more control over editing, you can also use our built-in text editor "eTextEdit" to edit your entry by pressing "ctrl+e".  After you finish editing, press "ctrl+s" to save and "ctrl+q" to return to LetMeDoIt AI prompt.
 
 # Action Menu
 
