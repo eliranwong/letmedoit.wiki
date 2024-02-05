@@ -35,6 +35,7 @@
 [Data Visualization](https://github.com/eliranwong/letmedoit/wiki/Create-Statistical-Graphics)<br>
 [Analyze Files](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Analyze-Files)<br>
 [Analyze Images](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Analyze-Images)<br>
+[Analyze Audio](https://github.com/eliranwong/letmedoit/wiki/Analyze-Audio)
 [Google and Outlook Calendars](https://github.com/eliranwong/letmedoit/wiki/Google-and-Outlook-Calendars)<br>
 [LetMeDoIt Speaks](https://github.com/eliranwong/letmedoit/wiki/LetMeDoIt-Speaks)<br>
 [Python Code Auto‐heal Feature](https://github.com/eliranwong/letmedoit/wiki/Python-Code-Auto%E2%80%90heal-Feature)<br>
