@@ -1,6 +1,6 @@
 # Analyze Audio
 
-Our latest LetMeDoIt plugin "analyze audio" allows you to:
+Our latest LetMeDoIt plugin "[analyze audio](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/analyze%20audio.py)" allows you to:
 
 1. Get the full transcript of the content of an audio file
 2. Get answers to your questions about the content
