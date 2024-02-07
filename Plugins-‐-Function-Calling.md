@@ -33,11 +33,7 @@ Each function call plugin has four essential elements:
 
 4. Integration of the function method and the function signature into LetMeDoIt AI:
 
-* Tell LetMeDoIt AI that the plugin works with function calling by adding it to config.pluginsWithFunctionCall
-
-* Integrate the function method by adding it to config.chatGPTApiAvailableFunctions
-
-* Integrate the function signature by adding it to config.chatGPTApiFunctionSignatures
+* use shared method "config.addFunctionCall" for the integration
 
 # Example 1 - install python package
 
