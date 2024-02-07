@@ -47,8 +47,8 @@ This plugin is the simplest one among our built-in plugins. It contains the four
 
 1. import statements to import letmedoit config object and to import the install method
 2. a function method to install a python package for users
-3. a function signature to communicate with ChatGPT about when to use
-4. three lines to integrate the function method and signature into LetMeDoIt AI
+3. a function signature to communicate with ChatGPT about when to call the function method
+4. a single line to integrate the function method and signature into LetMeDoIt AI
 
 ```
 # import statement
@@ -80,9 +80,7 @@ functionSignature = {
 }
 
 # Integrate the signature and method into LetMeDoIt AI
-config.pluginsWithFunctionCall.append("install_package")
-config.chatGPTApiFunctionSignatures.append(functionSignature)
-config.chatGPTApiAvailableFunctions["install_package"] = install_package
+config.addFunctionCall(name="install_package", signature=functionSignature, method=install_package)
 ```
 
 # Example 2 - edit text
@@ -135,8 +133,7 @@ functionSignature = {
     },
 }
 
-config.chatGPTApiFunctionSignatures.append(functionSignature)
-config.chatGPTApiAvailableFunctions["edit_text"] = edit_text
+config.addFunctionCall(name="edit_text", signature=functionSignature, method=edit_text)
 ```
 
 # Example 3 - Working with Both Required and Optional Arguments
@@ -246,8 +243,7 @@ functionSignature = {
     },
 }
 
-config.chatGPTApiFunctionSignatures.append(functionSignature)
-config.chatGPTApiAvailableFunctions["add_calendar_event"] = add_calendar_event
+config.addFunctionCall(name="add_calendar_event", signature=functionSignature, method=add_calendar_event)
 ```
 
 # A Step-by-step Guide
