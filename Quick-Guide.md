@@ -50,7 +50,7 @@ https://github.com/eliranwong/letmedoit/wiki/Command-Line-Interface-Options
 
 # Multiline Input
 
-You can toggle between "single-line" and "multi-line" entry modes by pressing "ctrl+l"
+You can toggle between "single-line" and "multi-line" entry modes by pressing "escape+l"
 
 "Enter" and "Escape+Enter" behave differently in these two entry modes.
 
