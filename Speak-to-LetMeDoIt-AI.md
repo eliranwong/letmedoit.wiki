@@ -9,7 +9,7 @@ You can speak to LetMeDoIt AI in two ways:
 
 Press the default built-in key binding 'Ctr+F' for voice typing.
 
-You can customize the key combo. [READ]
+You can customize the key combo. [READ](https://github.com/eliranwong/letmedoit/wiki/Custom-Key-Bindings)
 
 Requirement: Installation of 'PyAudio' is required. [READ](https://github.com/Uberi/speech_recognition#python)
 
