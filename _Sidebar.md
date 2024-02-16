@@ -37,11 +37,12 @@
 [Analyze Images](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Analyze-Images)<br>
 [Analyze Audio](https://github.com/eliranwong/letmedoit/wiki/Analyze-Audio)<br>
 [Google and Outlook Calendars](https://github.com/eliranwong/letmedoit/wiki/Google-and-Outlook-Calendars)<br>
-[LetMeDoIt Speaks](https://github.com/eliranwong/letmedoit/wiki/LetMeDoIt-Speaks)<br>
 [Python Code Auto‐heal Feature](https://github.com/eliranwong/letmedoit/wiki/Python-Code-Auto%E2%80%90heal-Feature)<br>
 [Integration with AutoGen](https://github.com/eliranwong/letmedoit/wiki/Integration-with-AutoGen)<br>
 [Integration with Google AI Tools](https://github.com/eliranwong/letmedoit/wiki/Integration-with-Google-AI-Tools)<br>
 [Integration with Open Interpreter](https://github.com/eliranwong/letmedoit/wiki/Integration-with-Open-Interpreter)<br>
+[Speak to LetMeDoIt AI](https://github.com/eliranwong/letmedoit/wiki/Speak-to-LetMeDoIt-AI)<br>
+[LetMeDoIt Speaks](https://github.com/eliranwong/letmedoit/wiki/LetMeDoIt-Speaks)<br>
 [Speak multi‐dialects](https://github.com/eliranwong/letmedoit/wiki/Plugins-%E2%80%90-Speak-multi%E2%80%90dialects)<br>
 [Create a map anytime](https://github.com/eliranwong/letmedoit/wiki/Create-Maps)<br>
 [Modify your images with simple words](https://github.com/eliranwong/letmedoit/wiki/Modify-your-images-with-simple-words)<br>
