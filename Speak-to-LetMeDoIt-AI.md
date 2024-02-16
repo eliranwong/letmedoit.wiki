@@ -15,6 +15,18 @@ Requirement: Installation of 'PyAudio' is required. [READ](https://github.com/Ub
 
 Remarks: LetMeDoIt plugin '000_check_pyaudio' checks if PyAudio is installed when LetMeDoIt is started. LetMeDoIt tries to install 'PyAudio' if it is not in place.
 
+## Configure Built-in Voice Typing
+
+Press keys "Escape" + "F" to change voice typing configurations.
+
+You can change model for voice typing:
+
+![voice_typing_config_1](https://github.com/eliranwong/letmedoit/assets/25262722/f15a3214-c4f7-44bf-94cc-c5beb79b721f)
+
+You can also specify the language for voice typing:
+
+![voice_typing_config_2](https://github.com/eliranwong/letmedoit/assets/25262722/e7d42248-830e-4bd9-80e3-7503ff6b253e)
+
 # Use Speech-to-text Engines Built-in with Your OS
 
 You can speak to LetMeDoIt AI via voice typing:
