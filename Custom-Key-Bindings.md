@@ -14,7 +14,7 @@ From version 2.1.26 onwards, you can customize key bindings for frequently used 
 
 5. Press 'Ctrl+Q' to return to LetMeDoIt AI prompt
 
-Remarks: Values key binding configs are lists of key sequences, e.g.
+Remarks: Values key binding configs are lists of strings, representing key sequences, e.g.
 
 * ['c-q'] means pressing 'control' key and 'q' together
 
