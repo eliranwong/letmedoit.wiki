@@ -31,9 +31,11 @@ You can also adjust ambient noise:
 
 ![voice_typing_config_3](https://github.com/eliranwong/letmedoit/assets/25262722/7128358a-1415-496c-ba9c-5256d75c5c6e)
 
+Troubleshooting: https://github.com/Uberi/speech_recognition#troubleshooting
+
 # Use Speech-to-text Engines Built-in with Your OS
 
-You can speak to LetMeDoIt AI via voice typing:
+You can also speak to LetMeDoIt AI via the voice typing tools built-in with your device OS:
 
 ## How to use voice typing on Windows?
 
