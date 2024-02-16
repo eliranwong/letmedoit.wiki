@@ -27,6 +27,10 @@ You can also specify the language for voice typing:
 
 ![voice_typing_config_2](https://github.com/eliranwong/letmedoit/assets/25262722/e7d42248-830e-4bd9-80e3-7503ff6b253e)
 
+You can also adjust ambient noise:
+
+![voice_typing_config_3](https://github.com/eliranwong/letmedoit/assets/25262722/7128358a-1415-496c-ba9c-5256d75c5c6e)
+
 # Use Speech-to-text Engines Built-in with Your OS
 
 You can speak to LetMeDoIt AI via voice typing:
