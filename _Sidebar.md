@@ -25,6 +25,7 @@
 [Work with Text Selection](https://github.com/eliranwong/letmedoit/wiki/Work-with-Text-Selection)<br>
 [Work with File Selection](https://github.com/eliranwong/letmedoit/wiki/Work-with-File-Selection)<br>
 [System Tray](https://github.com/eliranwong/letmedoit/wiki/System-Tray-for-Quick-Access)<br>
+[Custom Key Bindings](https://github.com/eliranwong/letmedoit/wiki/Custom-Key-Bindings)<br>
 
 # Selective Features
 
