@@ -1,6 +1,7 @@
 # Speak to LetMeDoIt AI
 
-You can speak to LetMeDoIt AI in two ways:
+You can speak to LetMeDoIt AI in two ways:<br>
+(both English and non-English languages are supported)
 
 1. Use LetMeDoIt Built-in Key Binding
 2. Use Speech-to-text Engines Built-in with Your OS
@@ -19,17 +20,21 @@ Remarks: LetMeDoIt plugin '000_check_pyaudio' checks if PyAudio is installed whe
 
 Press keys "Escape" + "F" to change voice typing configurations.
 
-You can change model for voice typing:
+Option: model for voice typing:
 
 ![voice_typing_config_1](https://github.com/eliranwong/letmedoit/assets/25262722/f15a3214-c4f7-44bf-94cc-c5beb79b721f)
 
-You can also specify the language for voice typing:
+Option: language for voice typing:
 
 ![voice_typing_config_2](https://github.com/eliranwong/letmedoit/assets/25262722/e7d42248-830e-4bd9-80e3-7503ff6b253e)
 
-You can also adjust ambient noise:
+Option: adjust ambient noise:
 
 ![voice_typing_config_3](https://github.com/eliranwong/letmedoit/assets/25262722/7128358a-1415-496c-ba9c-5256d75c5c6e)
+
+Option: audio notification when microphone is used:
+
+![voice_typing_config_4](https://github.com/eliranwong/letmedoit/assets/25262722/438d9e2f-261f-4863-a9be-0afe7f9fab28)
 
 Troubleshooting: https://github.com/Uberi/speech_recognition#troubleshooting
 
