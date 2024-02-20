@@ -6,7 +6,7 @@ From version 2.1.26 onwards, you can customize key bindings for frequently used 
 
 2. Locate entries that starts with 'hotkey_'
 
-![custom_key_bindings](https://github.com/eliranwong/letmedoit/assets/25262722/298333b9-ec13-4d7f-93bd-7d88d6e7bdd0)
+![hotkey](https://github.com/eliranwong/letmedoit/assets/25262722/ec168a88-90f8-49e6-a665-56c3881ae3ad)
 
 3. Edit values according to your preference.
 
