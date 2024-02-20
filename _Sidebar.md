@@ -9,6 +9,10 @@
 [Install LetMeDoIt AI on Android Termux App](https://github.com/eliranwong/letmedoit/wiki/Install-LetMeDoIt-AI-on-Android-Termux-App)
 [Automatic Upgrade Option](https://github.com/eliranwong/letmedoit/wiki/Automatic-Upgrade-Option)
 
+# Video Demonstration
+
+[Video Demo](https://github.com/eliranwong/letmedoit/wiki/LetMeDoIt-AI-Video-Demo)
+
 # Basics
 
 [Quick Guide](https://github.com/eliranwong/letmedoit/wiki/Quick-Guide)<br>
