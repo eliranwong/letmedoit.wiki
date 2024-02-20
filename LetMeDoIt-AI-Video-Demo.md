@@ -18,6 +18,10 @@ A collection of demonstration videos is documented on this wiki page.
 
 [![Watch the video](https://img.youtube.com/vi/h1NlCVYtVUM/maxresdefault.jpg)](https://youtu.be/h1NlCVYtVUM)
 
+# Modify Images
+
+[![Watch the video](https://img.youtube.com/vi/ETBFiE8JSY0/maxresdefault.jpg)](https://youtu.be/ETBFiE8JSY0)
+
 # Download YouTube and Convert into MP3
 
 [![Watch the video](https://img.youtube.com/vi/wM-OD6yjt9g/maxresdefault.jpg)](https://youtu.be/wM-OD6yjt9g)
