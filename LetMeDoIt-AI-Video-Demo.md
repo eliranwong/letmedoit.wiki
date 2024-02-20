@@ -4,7 +4,7 @@ A collection of demonstration videos is documented on this wiki page.
 
 # Self-introduction
 
-[![Watch the video](https://img.youtube.com/vi/C9K2oiLFSZ4/maxresdefault.jpg)](https://youtu.be/C9K2oiLFSZ4)
+[![Watch the video](https://img.youtube.com/vi/Eeat6h_ktbQ/maxresdefault.jpg)](https://youtu.be/Eeat6h_ktbQ)
 
 # Get Real-time Information
 
