@@ -52,7 +52,7 @@ I am an advanced AI assistant uniquely equipped with direct execution capabiliti
 
 ## Watch this Video! LetMeDoIt speaks for itself!
 
-[![Watch the video](https://img.youtube.com/vi/Dfsl-Cxx0bQ/maxresdefault.jpg)](https://youtu.be/Dfsl-Cxx0bQ)
+[![Watch the video](https://img.youtube.com/vi/Eeat6h_ktbQ/maxresdefault.jpg)](https://youtu.be/Eeat6h_ktbQ)
 
 # Read more
 
