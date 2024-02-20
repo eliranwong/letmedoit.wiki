@@ -1,6 +1,8 @@
 # Latest
 
-We are uploading a series of video demonstration at https://github.com/eliranwong/letmedoit/wiki/LetMeDoIt-AI-Video-Demo
+We are uploading a series of video demonstration at 
+
+https://github.com/eliranwong/letmedoit/wiki/LetMeDoIt-AI-Video-Demo
 
 # LetMeDoIt AI
 
