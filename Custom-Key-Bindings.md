@@ -4,7 +4,7 @@ From version 2.1.26 onwards, you can customize key bindings for frequently used 
 
 1. Select 'edit configuration settings' from LetMeDoIt action menu or enter '.editconfigs' directly into LetMeDoIt prompt, to edit configurations.
 
-2. Locate entries that starts with 'hotkey_'
+2. Locate entries that start with 'hotkey_'
 
 ![hotkey](https://github.com/eliranwong/letmedoit/assets/25262722/ec168a88-90f8-49e6-a665-56c3881ae3ad)
 
