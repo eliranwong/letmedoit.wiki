@@ -2,7 +2,7 @@
 
 LetMeDoIt integrates the following Google API services:
 
-* Gemini Pro
+* Vertex AI [Gemini Pro / Gemini Pro Vision / PaLM 2 / Codey]
 * Cloud Speech-to-Text
 * Cloud Text-to-Speech
 
