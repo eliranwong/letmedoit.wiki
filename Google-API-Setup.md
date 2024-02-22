@@ -61,7 +61,7 @@ Select JSON format and automatically download the file
 
 ![json_format](https://github.com/eliranwong/letmedoit/assets/25262722/5fdf3d03-e263-45d6-8526-44c454450060)
 
-# Enable APIs
+# Enable APIs in Google Console
 
 ## Gemini Pro
 
@@ -100,6 +100,14 @@ Remarks:
 * Copy to "\~/myhand/", "\~/taskwiz/", "\~/cybertask/" if you also install packages myhand, taskwiz, cyber task
 
 * In case you install our python package googleaistudio, copied the json file to "\~/googleaistudio/credentials_googleaistudio.json"
+
+# Enable Google API Service in LetMeDoIt
+
+You can enable none / some / all supported Google API Service in LetMeDoIt AI.
+
+Select "Change Google API Service" from action menu and select the service that you want from the dialog:
+
+<img width="857" alt="change_google_api_service" src="https://github.com/eliranwong/letmedoit/assets/25262722/7614ec71-d3c1-4010-a55f-a2d3a08b72b8">
 
 # Integration with LetMeDoIt Plugins
 
