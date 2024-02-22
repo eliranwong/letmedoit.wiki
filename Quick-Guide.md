@@ -52,11 +52,11 @@ https://github.com/eliranwong/letmedoit/wiki/Command-Line-Interface-Options
 
 You can toggle between "single-line" and "multi-line" entry modes by pressing "Escape+l"
 
-"Enter" and "Escape+Enter" behave differently in these two entry modes.
+"Enter" behave differently in these two entry modes.
 
-In "single-line" entry mode, pressing "Enter" completes an entry whereas pressing "Escape+Enter" starts a new line.
+In "single-line" entry mode, pressing "Enter" completes an entry whereas pressing "Tab" [configurable] starts a new line.
 
-In "single-line" entry mode, pressing "Escape+Enter" completes an entry whereas pressing "Enter" starts a new line.
+In "multi-line" entry mode, pressing "Escape+Enter" completes an entry whereas pressing "Enter" starts a new line.
 
 To have more control over editing, you can also use our built-in text editor "eTextEdit" to edit your entry by pressing "ctrl+e".  After you finish editing, press "ctrl+s" to save and "ctrl+q" to return to LetMeDoIt AI prompt.
 
