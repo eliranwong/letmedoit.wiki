@@ -20,6 +20,6 @@ You may enable developer option to activate advanced features designed for devel
 
 * file / folder names in the current directory are automatically loaded as input suggestions, so suggestions changes as users change to different directories
 
-* config attributes are added to input suggestions
+* config attributes are added to input suggestions, e.g. type config and use up / down arrow keys to check for available configs
 
 ![developer_mode](https://github.com/eliranwong/letmedoit/assets/25262722/02b47363-9942-45ec-a4dd-bc118939a5c5)
