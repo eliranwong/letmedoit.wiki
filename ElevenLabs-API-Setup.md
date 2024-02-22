@@ -1,6 +1,6 @@
 # ElevenLabs API Setup
 
-Available from version 2.1.47
+From version 2.1.47, you can select "ElevenLabs" as the text-to-speech engine.
 
 # Get Your ElevenLabs for FREE
 
