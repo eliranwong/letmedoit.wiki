@@ -10,7 +10,9 @@ You can speak to LetMeDoIt AI in two ways:<br>
 
 ## Requirement
 
-Installation of '[PyAudio](https://pypi.org/project/PyAudio/)' is required. [READ](https://github.com/Uberi/speech_recognition#python)
+Installation of python package '[PyAudio](https://pypi.org/project/PyAudio/)' is required.
+
+Before installing "PyAudio", macOS and Linux users need to install "portaudio".
 
 * On macOS
 
@@ -23,6 +25,26 @@ Installation of '[PyAudio](https://pypi.org/project/PyAudio/)' is required. [REA
 * On Fedora / CentOS
 
 > sudo dnf update && sudo dnf install portaudio-devel
+
+## Install PyAudio
+
+1. Activate your python environment
+
+> .\[your_letmedoit_environment_path]\Scripts\activate # Windows users
+
+> source [your_letmedoit_environment_path]/bin/activate # macOS / Linux users
+
+2. Install python package "PyAudio"
+
+> pip install PyAudio
+
+Alternately, which is easier, enter in LetMeDoIt AI prompt, provided that you have plugin '[install python package](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/install%20python%20package.py)' enabled:
+
+> Install python package "PyAudio"
+
+For trouble-shooting, read:
+
+https://github.com/Uberi/speech_recognition#python
 
 macOS users may also read https://github.com/eliranwong/letmedoit/issues/47
 
