@@ -64,6 +64,16 @@ To have more control over editing, you can also use our built-in text editor "eT
 
 https://github.com/eliranwong/letmedoit/wiki/Action-Menu
 
+# Use ChatGPT-4 Model
+
+By default, LetMeDoIt AI uses "gpt-3.5-turbo".  You can change to gpt-4 or gpt-4* models.
+
+1. Select "change function call model" from action menu.
+
+2. Select a gpt-4 model
+
+3. Select "OK"
+
 # Run Python Code Directly
 
 You can enter python codes directly into LetMeDoIt prompts.
