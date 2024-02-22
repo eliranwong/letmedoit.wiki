@@ -18,11 +18,15 @@ Remarks: LetMeDoIt plugin '000_check_pyaudio' checks if PyAudio is installed whe
 
 ## Configure Built-in Voice Typing
 
-Press keys "Escape" + "F" to change voice typing configurations.
+Enter a blank entry '' to launch the LetMeDoIt AI action menu.
+
+<img width="857" alt="voice_typing_option" src="https://github.com/eliranwong/letmedoit/assets/25262722/40ff6ab3-6cff-4f1b-8ed0-7de87d2a3ec7">
+
+Alternately, press keys "Escape" + "F" to change voice typing configurations.
 
 Option: model for voice typing:
 
-![voice_typing_config_1](https://github.com/eliranwong/letmedoit/assets/25262722/f15a3214-c4f7-44bf-94cc-c5beb79b721f)
+<img width="857" alt="change_voice_typing_config" src="https://github.com/eliranwong/letmedoit/assets/25262722/bfe40c3e-589a-48c4-b6c2-053c9f88636e">
 
 Option: language for voice typing:
 
@@ -35,6 +39,10 @@ Option: adjust ambient noise:
 Option: audio notification when microphone is used:
 
 ![voice_typing_config_4](https://github.com/eliranwong/letmedoit/assets/25262722/438d9e2f-261f-4863-a9be-0afe7f9fab28)
+
+Option: automatic entry when you finish speaking with microphone
+
+<img width="857" alt="automatic_audio_entry" src="https://github.com/eliranwong/letmedoit/assets/25262722/8e3c461e-4647-4b4e-9fc6-51dfdc2508c7">
 
 Troubleshooting: https://github.com/Uberi/speech_recognition#troubleshooting
 
