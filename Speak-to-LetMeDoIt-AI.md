@@ -12,9 +12,21 @@ You can speak to LetMeDoIt AI in two ways:<br>
 
 Installation of '[PyAudio](https://pypi.org/project/PyAudio/)' is required. [READ](https://github.com/Uberi/speech_recognition#python)
 
+* On macOS
+
+> brew install portaudio
+
+* On Ubuntu / Debian-based Linux
+
+> sudo apt update && sudo apt install portaudio19-dev
+
+* On Fedora / CentOS
+
+> sudo dnf update && sudo dnf install portaudio-devel
+
 macOS users may also read https://github.com/eliranwong/letmedoit/issues/47
 
-Remarks: LetMeDoIt plugin '000_check_pyaudio' checks if PyAudio is installed when LetMeDoIt is started. LetMeDoIt tries to install 'PyAudio' if it is not in place.
+Remarks: LetMeDoIt plugin '[000_check_pyaudio](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/000_check_pyaudio.py)' checks if PyAudio is installed when LetMeDoIt is started. LetMeDoIt tries to install 'PyAudio' if it is not in place.
 
 ## Activate Voice Typing
 
