@@ -22,13 +22,21 @@ LetMeDoIt AI can also speak as you enter your input. To toggle this feature, sel
 
 # Configurations
 
-Select "Change Text-to-Speech configurations" from action menu and follow the dialog and options, to choose text-to-speech engine and languages / voices.
+1. Select "Change Text-to-Speech configurations" from action menu.
 
 <img width="857" alt="text-to-speech_config" src="https://github.com/eliranwong/letmedoit/assets/25262722/c7f2d982-98b7-4b8b-8798-c814d06025e2">
 
+2. Follow the dialog and options, to choose text-to-speech engine and languages / voices.
+
+<img width="857" alt="text-to-speech_engine" src="https://github.com/eliranwong/letmedoit/assets/25262722/709cbb15-895f-46df-a663-5c276dceb0de">
+
+Availability of language / voice options depends no text-to-speech engine selection.
+
 # API Setup
 
+To use Google Cloud text-to-speech engine, read https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup
 
+To use ElevenLabs text-to-speech engine, read https://github.com/eliranwong/letmedoit/wiki/ElevenLabs-API-Setup
 
 # Custom Text-to-Speech Command [advanced]
 
