@@ -4,7 +4,7 @@ By default, LetMeDoIt AI uses "gpt-3.5-turbo".  You can change to gpt-4 or gpt-4
 
 <img width="857" alt="function_call_model" src="https://github.com/eliranwong/letmedoit/assets/25262722/479e7ccb-51eb-49ec-b15c-0b6e6dab8961">
 
-1. Select "change function call model" from action menu.
+1. Select "change function call model" from [action menu](https://github.com/eliranwong/letmedoit/wiki/Action-Menu).
 
 2. Select a gpt-4 model
 
