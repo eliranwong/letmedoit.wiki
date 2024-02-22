@@ -4,10 +4,14 @@
 
 All chat records are automatically saved, in directory "~/letmedoit/chats".
 
-If startup directory is specified, notes are saved in "\<startup_directory\>/chats" instead.
+If startup directory is specified, records are saved in "\<startup_directory\>/chats" instead.
 
-## Manual Saving
+## Search and re-load old chat records
 
-You may also manually saved chat content, by pressing "ctrl+s" or running:
+To search and re-load old chat records, read https://github.com/eliranwong/letmedoit/wiki/Search-and-Load-Old-Conversations
 
-> .share
+## Export Currently Loaded Chat Record
+
+To export the currently loaded chat record press default hotkey "ctrl+g" or run in LetMeDoIt AI prompt:
+
+> .export
