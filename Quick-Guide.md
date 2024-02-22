@@ -74,7 +74,7 @@ By default, LetMeDoIt AI uses "gpt-3.5-turbo".  You can change to gpt-4 or gpt-4
 
 3. Select "OK"
 
-Remarks: gpt-3* models are cheaper, but gpt-4 models are better in understanding and analysis in some cases. For example, gpt-4* models are better in calculating relative dates.
+Remarks: gpt-3* models are cheaper, but gpt-4* models are better in understanding and analysis in some cases. For example, gpt-4* models are better in calculating relative dates.
 
 # Run Python Code Directly
 
