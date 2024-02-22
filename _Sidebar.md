@@ -35,6 +35,7 @@
 
 # Selective Features
 
+[Examples](https://github.com/eliranwong/letmedoit#examples-of-plugin-features-selective-only)<br>
 [Features](https://github.com/eliranwong/letmedoit/wiki/Features)<br>
 [Change Assistant Name](https://github.com/eliranwong/letmedoit/wiki/Change-Assistant-Name)<br>
 [Setup Multiple LetMeDoIt Assistants](https://github.com/eliranwong/letmedoit/wiki/Setup-of-Multiple-Assistants)<br>
