@@ -69,11 +69,19 @@ Select JSON format and automatically download the file
 
 2. Click "ENABLE ALL RECOMMENDATED APIS"
 
-3. Copy the JSON file, downloaded in the previous step, to directory "\~/letmedoit/" and rename it as "credentials_googleaistudio.json"
+3. Copy the JSON file, downloaded in the previous step, to directory "\~/letmedoit/" and rename it as "credentials_google_cloud.json"
 
 ![gemini_pro_api](https://github.com/eliranwong/letmedoit/assets/25262722/78b2f78c-2823-45ad-9645-d924c07e4ef7)
 
 ![service_enabled](https://github.com/eliranwong/letmedoit/assets/25262722/eb9e9fa7-873c-48b8-8249-dce9a9812b31)
+
+## Cloud Speech-to-text
+
+1. Go to https://cloud.google.com/speech-to-text
+
+2. Click "ENABLE"
+
+3. Copy the JSON file, downloaded in the previous step, to directory "\~/letmedoit/" and rename it as "credentials_google_cloud.json"
 
 ## Cloud Text-to-speech
 
@@ -81,7 +89,7 @@ Select JSON format and automatically download the file
 
 2. Click "ENABLE"
 
-3. Copy the JSON file, downloaded in the previous step, to directory "\~/letmedoit/" and rename it as "credentials_tts.json"
+3. Copy the JSON file, downloaded in the previous step, to directory "\~/letmedoit/" and rename it as "credentials_google_cloud.json"
 
 ![enable_tts](https://github.com/eliranwong/letmedoit/assets/25262722/8c61023f-f774-467a-b5dc-ae1cb92702d4)
 
@@ -92,8 +100,6 @@ Remarks:
 * Copy to "\~/myhand/", "\~/taskwiz/", "\~/cybertask/" if you also install packages myhand, taskwiz, cyber task
 
 * In case you install our python package googleaistudio, copied the json file to "\~/googleaistudio/credentials_googleaistudio.json"
-
-* You may wonder why we need to make two different copies, "credentials_googleaistudio.json" and "credentials_tts.json".  It is designed in this way that users may enable only one of the features or both. LetMeDoIt AI enables gemini pro integration if "\~/letmedoit/credentials_googleaistudio.json" exists. LetMeDoIt AI enables google cloud text-to-speech integration if "\~/letmedoit/credentials_tts.json" exists.
 
 # Integration with LetMeDoIt Plugins
 
@@ -114,6 +120,10 @@ For example, pricing for Gemini Pro:
 With the Multimodal models in Vertex AI, you can input either text or media (images, video). Text input is charged by every 1,000 characters of input (prompt) and every 1,000 characters of output (response). Characters are counted by UTF-8 code points and white space is excluded from the count. Prediction requests that lead to filtered responses are charged for the input only. At the end of each billing cycle, fractions of one cent ($0.01) are rounded to one cent. Media input is charged per image or per second (video).
 
 At the time of writing, Google is offering a limited-time opportunity for developers to try Gemini Pro for free on Vertex AI until January 15, 2024.
+
+## Speech-to-text
+
+Reference: https://cloud.google.com/speech-to-text
 
 ## Text-to-speech
 
