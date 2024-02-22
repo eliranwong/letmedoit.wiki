@@ -6,29 +6,7 @@ LetMeDoIt AI can speak to response.
 
 # Video Demonstration
 
-[![Watch the video](https://img.youtube.com/vi/Dfsl-Cxx0bQ/maxresdefault.jpg)](https://youtu.be/Dfsl-Cxx0bQ)
-
-# Requirements
-
-On Windows / macOS / Linux
-
-> pip3 istall gTTS google-cloud-texttospeech pygame
-
-On Termux (Android)
-
-> pip3 istall gTTS google-cloud-texttospeech
-
-## Install VLC player
-
-VLC player is required on Termux (Android) and optional on Windows / macOS / Linux, as [pygame](https://pypi.org/project/pygame/) is used audio playing but pygame is not available on Termux.
-
-With VLC player, you can control speaking rate via setting 'vlcSpeed' in config.py
-
-To install on Termux (Android), run:
-
-> pkg install which vlc
-
-For other platforms, read https://www.videolan.org/vlc/
+[![Watch the video](https://img.youtube.com/vi/Eeat6h_ktbQ/maxresdefault.jpg)](https://youtu.be/Eeat6h_ktbQ)
 
 # Input and Response Audio
 
@@ -36,33 +14,25 @@ For other platforms, read https://www.videolan.org/vlc/
 
 ## Response Audio
 
-LetMeDoIt AI can speak as chat responses are streamed. To enable / disable this feature, go to action menu and select "toggle response audio".
+LetMeDoIt AI utilizes text-to-speech feature to speak, as chat responses are streamed. To toggle this feature, select "toggle response audio" from action menu or press 'ctrl+y'.
 
 ## Input Audio
 
-LetMeDoIt AI can speak as you enter your input. To enable / disable this feature, go to action menu and select "toggle input audio".
+LetMeDoIt AI can also speak as you enter your input. To toggle this feature, select "toggle input audio" from action menu or press 'escape+y'.
 
-# Text-to-Speech Engine
+# Configurations
 
-You can choose a text-to-speech engine for the audio features.
+Select "Change Text-to-Speech configurations" from action menu and follow the dialog and options, to choose text-to-speech engine and languages / voices.
 
-LetMeDoIt AI uses [gTTS](https://pypi.org/project/gTTS/) by default for text-to-speech engine.
+<img width="857" alt="text-to-speech_config" src="https://github.com/eliranwong/letmedoit/assets/25262722/c7f2d982-98b7-4b8b-8798-c814d06025e2">
 
-There are two other options:
+# API Setup
 
-1. Official Google Cloud Text-to-speech, which offers more language support and allows speed control.
 
-2. Customised text-to-speech command, which supports offline text-to-speech engine that may run faster than the cloud-based ones.
 
-## Setup of official Google Cloud Text-to-speech
+# Custom Text-to-Speech Command [advanced]
 
-1. Create a credential key for Google Cloud text-to-speech service and download it. Read for details at https://cloud.google.com/text-to-speech/docs/before-you-begin
-
-2. Rename the credential key file to "credentials_GoogleCloudTextToSpeech.json"
-
-3. Place the credential key file "credentials_GoogleCloudTextToSpeech.json" in 'LetMeDoIt AI' folder.
-
-## Setup of Customised Text-to-speech Command
+You can use custom text-to-speech command, supported on your local devices.
 
 1. Press 'Enter' to enter a blank entry.
 
@@ -97,12 +67,16 @@ Command:<br>
 Suffix:<br>
 > )
 
-Notes:
+# Install VLC player for Audio Playback
 
-* default tts engine is used when both google-cloud tts engine or customised tts command is blank.
+VLC player is required on Termux (Android) and optional on Windows / macOS / Linux.
 
-* google-cloud tts engine is used if 'credentials_GoogleCloudTextToSpeech.json' is in place and tts command is blank.
+[pygame](https://pypi.org/project/pygame/) is used for audio playback by default but pygame is not available on Termux.
 
-* customised tts command is used if it is set up and 'credentials_GoogleCloudTextToSpeech.json' does not exist.
+With VLC player, you can also control the audio playback rate.
 
-* google-cloud tts is used if google-cloud tts engine and customised tts command are set up
+To install on Termux (Android), run:
+
+> pkg install which vlc
+
+For other platforms, read https://www.videolan.org/vlc/
