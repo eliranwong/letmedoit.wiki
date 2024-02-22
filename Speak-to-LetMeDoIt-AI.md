@@ -10,7 +10,7 @@ You can speak to LetMeDoIt AI in two ways:<br>
 
 ## Requirement
 
-Installation of 'PyAudio' is required. [READ](https://github.com/Uberi/speech_recognition#python)
+Installation of '[PyAudio](https://pypi.org/project/PyAudio/)' is required. [READ](https://github.com/Uberi/speech_recognition#python)
 
 macOS users may also read https://github.com/eliranwong/letmedoit/issues/47
 
