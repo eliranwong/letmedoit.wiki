@@ -8,13 +8,19 @@ You can speak to LetMeDoIt AI in two ways:<br>
 
 # Use LetMeDoIt Built-in Key Binding
 
-Press the default built-in key binding 'Ctr+F' for voice typing.
+## Requirement
 
-You can customize the key combo. [READ](https://github.com/eliranwong/letmedoit/wiki/Custom-Key-Bindings)
+Installation of 'PyAudio' is required. [READ](https://github.com/Uberi/speech_recognition#python)
 
-Requirement: Installation of 'PyAudio' is required. [READ](https://github.com/Uberi/speech_recognition#python)
+macOS users may also read https://github.com/eliranwong/letmedoit/issues/47
 
 Remarks: LetMeDoIt plugin '000_check_pyaudio' checks if PyAudio is installed when LetMeDoIt is started. LetMeDoIt tries to install 'PyAudio' if it is not in place.
+
+## Activate Voice Typing
+
+Press the default built-in key binding 'Ctr+S' for voice typing.
+
+You can customize the key combo. [READ](https://github.com/eliranwong/letmedoit/wiki/Custom-Key-Bindings)
 
 ## Configure Built-in Voice Typing
 
@@ -22,7 +28,7 @@ Enter a blank entry '' to launch the LetMeDoIt AI action menu.
 
 <img width="857" alt="voice_typing_option" src="https://github.com/eliranwong/letmedoit/assets/25262722/40ff6ab3-6cff-4f1b-8ed0-7de87d2a3ec7">
 
-Alternately, press keys "Escape" + "F" to change voice typing configurations.
+Alternately, press keys "Escape" + "S" to change voice typing configurations.
 
 Option: model for voice typing:
 
