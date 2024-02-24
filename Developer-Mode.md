@@ -1,6 +1,6 @@
-# Developer Option
+# Developer Mode
 
-You may enable developer option to activate advanced features designed for developers.
+You may enable developer mode to activate advanced features designed for developers.
 
 # How to Enable Developer Mode
 
