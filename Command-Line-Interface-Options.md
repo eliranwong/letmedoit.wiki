@@ -104,6 +104,10 @@ Read more about AutoGen Integration at: https://github.com/eliranwong/letmedoit/
 
 > codellama
 
+All ollama chat commands listed above supports default entry, e.g.
+
+> llama2 "Tell me a joke"
+
 More cli options:
 
 > geminipro -h
