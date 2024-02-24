@@ -27,7 +27,7 @@
 [Command Line Interface Options](https://github.com/eliranwong/letmedoit/wiki/Command-Line-Interface-Options)<br>
 [Command Execution](https://github.com/eliranwong/letmedoit/wiki/Command-Execution)<br>
 [Chat-only Features](https://github.com/eliranwong/letmedoit/wiki/Chat%E2%80%90only-Features)<br>
-[Developer Mode](https://github.com/eliranwong/letmedoit/wiki/Developer-Option)<br>
+[Developer Mode](https://github.com/eliranwong/letmedoit/wiki/Developer-Mode)<br>
 [Save Chart Content Locally](https://github.com/eliranwong/letmedoit/wiki/Save-Chart-Content-Locally)<br>
 [Work with Text Selection](https://github.com/eliranwong/letmedoit/wiki/Work-with-Text-Selection)<br>
 [Work with File Selection](https://github.com/eliranwong/letmedoit/wiki/Work-with-File-Selection)<br>
