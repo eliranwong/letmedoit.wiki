@@ -14,6 +14,8 @@ You may enable developer mode to activate advanced features designed for develop
 
 # Developer Features
 
+* python playground [read next session]
+
 * display detailed errors, where applicable
 
 * display Python code before task execution
@@ -23,3 +25,35 @@ You may enable developer mode to activate advanced features designed for develop
 * config attributes are added to input suggestions, e.g. type config and use up / down arrow keys to check for available configs
 
 ![developer_mode](https://github.com/eliranwong/letmedoit/assets/25262722/02b47363-9942-45ec-a4dd-bc118939a5c5)
+
+# Python Playground
+
+With developer mode enabled, you can evaluate or run Python code directly via LetMeDoIt AI prompt.
+
+You can enter python codes directly into LetMeDoIt prompts.
+
+To evaluate, e.g.
+
+> 1 + 1
+
+> config.currentMessages
+
+To execute a python script, e.g.:
+
+> import pendulum; print(pendulum.now().to_date_string())
+
+Alternately, including triple backquote works as well (with auto-heal feature enabled), e.g.
+
+'''python<br>
+import pendulum<br>
+print(pendulum.now().to_date_string())<br>
+'''
+
+or 
+
+'''<br>
+import pendulum<br>
+print(pendulum.now().to_date_string())<br>
+'''
+
+Remarks: Auto-healing feature is enabled with if you use ``` before and after your code.  Read https://github.com/eliranwong/letmedoit/wiki/Python-Code-Auto%E2%80%90heal-Feature#running-python-code-directly
