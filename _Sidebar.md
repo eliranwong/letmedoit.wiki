@@ -22,6 +22,7 @@
 [Google API Setup](https://github.com/eliranwong/letmedoit/wiki/Google-API-Setup)<br>
 [ElevenLabs API Setup](https://github.com/eliranwong/letmedoit/wiki/ElevenLabs-API-Setup)<br>
 [OpenWeatherMap API Setup](https://github.com/eliranwong/letmedoit/wiki/OpenWeatherMap-API-Setup)<br>
+[Run Local LLM Offline](https://github.com/eliranwong/letmedoit/wiki/Run-Local-LLM-Offline)<br>
 [Token Management](https://github.com/eliranwong/letmedoit/wiki/Token-Management)<br>
 [Command Line Interface Options](https://github.com/eliranwong/letmedoit/wiki/Command-Line-Interface-Options)<br>
 [Command Execution](https://github.com/eliranwong/letmedoit/wiki/Command-Execution)<br>
