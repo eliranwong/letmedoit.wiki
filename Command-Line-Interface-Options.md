@@ -80,6 +80,30 @@ Read more about AutoGen Integration at: https://github.com/eliranwong/letmedoit/
 
 > codey # launch Codey, built on Google Vertex AI platform
 
+## Integrated Ollama Chat
+
+> ollamachat
+
+> ollamachat -m [specify_a_model_here]
+
+> mistral
+
+> llama2
+
+> llama213b
+
+> llama270b
+
+> gemma2b
+
+> gemma7b
+
+> llava
+
+> vicuna
+
+> codellama
+
 More cli options:
 
 > geminipro -h
