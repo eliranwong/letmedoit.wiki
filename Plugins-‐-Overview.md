@@ -28,6 +28,8 @@ Built-in plugins are located in directory "[plugins](https://github.com/eliranwo
 
 3. Modify the content of the file to suit your needs.
 
+For example, you can copy plugin "[ask gemma](https://github.com/eliranwong/letmedoit/blob/main/package/letmedoit/plugins/ask%20gemma.py)" to "\~/letmedoit/plugins" and edit the model name from "gemma:7b" to "gemma:2b".
+
 # Enable / Disable Individual Plugins
 
 1. Enter a blank entry '' to launch action menu.
