@@ -32,7 +32,7 @@ With developer mode enabled, you can evaluate or run Python code directly via Le
 
 You can enter python codes directly into LetMeDoIt prompts.
 
-To evaluate, e.g.
+To evaluate, for examples, enter in LetMeDoIt AI prompt:
 
 > 1 + 1
 
@@ -43,6 +43,8 @@ To execute a python script, e.g.:
 > import pendulum; print(pendulum.now().to_date_string())
 
 Alternately, including triple backquote works as well (with auto-heal feature enabled), e.g.
+
+Remarks: Use TAB key to insert a new line.
 
 '''python<br>
 import pendulum<br>
