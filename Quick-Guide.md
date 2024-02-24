@@ -138,7 +138,7 @@ Tips: enter "." to display related input suggestions
 
 # Developer Mode
 
-https://github.com/eliranwong/letmedoit/wiki/Developer-Option
+https://github.com/eliranwong/letmedoit/wiki/Developer-Mode
 
 # Upgrade
 
