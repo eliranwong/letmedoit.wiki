@@ -78,36 +78,6 @@ By default, LetMeDoIt AI uses "gpt-3.5-turbo".  You can change to gpt-4 or gpt-4
 
 Remarks: gpt-3* models are cheaper, but gpt-4* models are better in understanding and analysis in some cases. For example, gpt-4* models are better in calculating relative dates.
 
-# Run Python Code Directly
-
-You can enter python codes directly into LetMeDoIt prompts.
-
-To evaluate, e.g.
-
-> 1 + 1
-
-> config.currentMessages
-
-To execute a python script, e.g.:
-
-> import pendulum; print(pendulum.now().to_date_string())
-
-Alternately, including triple backquote works as well (with auto-heal feature enabled), e.g.
-
-'''python<br>
-import pendulum<br>
-print(pendulum.now().to_date_string())<br>
-'''
-
-or 
-
-'''<br>
-import pendulum<br>
-print(pendulum.now().to_date_string())<br>
-'''
-
-Remarks: Auto-healing feature is enabled with if you use ``` before and after your code.  Read https://github.com/eliranwong/letmedoit/wiki/Python-Code-Auto%E2%80%90heal-Feature#running-python-code-directly
-
 # Run System Command Directly
 
 To run system command directly via LetMeDoIt prompts, prefix system commands with "!", e.g.:
@@ -137,6 +107,8 @@ Shortcut entries that starts with ".", read https://github.com/eliranwong/letmed
 Tips: enter "." to display related input suggestions
 
 # Developer Mode
+
+Developer mode offers python playground and some developer options for advanced users.
 
 https://github.com/eliranwong/letmedoit/wiki/Developer-Mode
 
