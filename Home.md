@@ -36,7 +36,7 @@ Quick-Guide: https://github.com/eliranwong/letmedoit/wiki/Quick-Guide
 
 Wiki: https://github.com/eliranwong/letmedoit/wiki
 
-Support this project: https://www.paypal.me/MarvelBible
+Support this project: https://www.paypal.me/letmedoitai
 
 # An Interview
 
