@@ -40,7 +40,7 @@ Check your SHELL by running:
 
 > echo $SHELL
 
-Copy the following lines at the end of file '.bashrc' if your shell is bash; '.zshrc' if your shell is zsh:
+Copy the following lines at the end of file '.bashrc' if your shell is bash; '.zprofile' if your shell is zsh:
 
 > export PYENV_ROOT="$HOME/.pyenv"<br>
 > command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"<br>
