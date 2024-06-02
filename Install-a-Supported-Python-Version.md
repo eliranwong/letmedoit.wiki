@@ -10,17 +10,31 @@ Remarks: Python version 3.12 is yet to be fully supported, as v3.12 has issues w
 
 Overview: Use [scoop](https://scoop.sh/) to install Python version 3.11.6
 
-To install scoop, open PowerShell terminal app and run:
+To install scoop, open NON-admin PowerShell terminal app and run:
 
-> Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 
-> irm get.scoop.sh | iex
+> Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
 
 To install Python 3.11.6, open PowerShell terminal app and run:
+
+> scoop install git
 
 > scoop bucket add versions
 
 > scoop install python311
+
+## on Windows 11 via UTM on macOS
+
+Admin Terminal does not work with scoop by default. Use [chocolatey](https://chocolatey.org/install) instead.
+
+Read: https://getutm.app/ for setup of Windows 11 on macOS via UTM
+
+Overview: Use [chocolatey](https://chocolatey.org/install) to install [Python version 3.11.9](https://community.chocolatey.org/packages/python311)
+
+> Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+
+> choco install python311
 
 ## on macOS
 
