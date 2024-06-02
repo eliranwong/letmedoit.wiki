@@ -4,7 +4,7 @@ myHand AI currently support python version 3.8 - 3.11.  This wiki page describes
 
 Remarks: Python version 3.12 is yet to be fully supported, as v3.12 has issues with package "openai" and "tiktoken".  You may still run letmedoit with python 3.12, but some features may not work.
 
-# Example: Install Python 3.11.6
+# Example: Install Python 3.11.6 or 3.11.9
 
 ## on Windows
 
